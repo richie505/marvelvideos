@@ -1,0 +1,8 @@
+node_modules/
+video/out/
+# comic art and audio stay local (copyrighted / large): only code and beats files are committed
+video/public/*
+!video/public/.gitkeep
+pages/
+panels/
+__pycache__/
