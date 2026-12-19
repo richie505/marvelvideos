@@ -1,9 +1,11 @@
 import { Composition, staticFile } from "remotion";
 import { ComicVideo, ComicProps, ShotsFile } from "./ComicVideo";
+import { ComicShort, ShortFile, ShortProps } from "./Short";
 
 const FPS = 30;
 
 export const Root: React.FC = () => (
+  <>
   <Composition
     id="ComicVideo"
     component={ComicVideo}
@@ -21,4 +23,19 @@ export const Root: React.FC = () => (
       };
     }}
   />
+  <Composition
+    id="ComicShort"
+    component={ComicShort}
+    fps={FPS}
+    width={1080}
+    height={1920}
+    durationInFrames={FPS * 10}
+    defaultProps={{ project: "demo" } as ShortProps}
+    calculateMetadata={async ({ props }) => {
+      const res = await fetch(staticFile(`${props.project}/shots.json`));
+      const data: ShortFile = await res.json();
+      return { durationInFrames: Math.ceil((data.duration + 0.4) * FPS), props: { ...props, data } };
+    }}
+  />
+  </>
 );
