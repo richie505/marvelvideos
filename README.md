@@ -5,8 +5,10 @@ filling a 1920x1080 frame, switched on the exact word the narration reaches it.
 
 ## Steps
 
-1. **Pages** – put the issue's pages in `pages/<project>/` named `01.jpg`, `02.jpg`, ...
-   (as large as you have them: 2000px+ tall).
+1. **Pages** – screen-record yourself paging through the issue in the Marvel app
+   (full screen, single-page view, ~2 seconds per page), then:
+   `python3 tools/pages_from_recording.py recording.mp4 pages/<project> --debug`
+   Check `_contact.jpg` for order and missing pages. (Or drop screenshots in `pages/<project>/` as `01.png`, `02.png`, ...)
 2. **Panels** – `python3 tools/extract_panels.py pages/<project> panels/<project> --debug`
    Check the `_debug_*.jpg` previews; fix any odd crop by hand.
 3. **Beats** – write `projects/<project>.beats.txt`: one line per shot, `panel | motion | narration`.

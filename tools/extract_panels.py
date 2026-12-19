@@ -78,7 +78,8 @@ def main():
     ap.add_argument("--pad", type=int, default=6)
     a = ap.parse_args()
 
-    pages = sorted(p for p in Path(a.pages_dir).iterdir() if p.suffix.lower() in IMG_EXT)
+    pages = sorted(p for p in Path(a.pages_dir).iterdir()
+                   if p.suffix.lower() in IMG_EXT and not p.name.startswith("_"))
     if not pages:
         sys.exit(f"no page images in {a.pages_dir}")
     out = Path(a.out_dir)
