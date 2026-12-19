@@ -4,6 +4,10 @@
 Usage:
     ELEVENLABS_API_KEY=... python3 tools/make_voice.py <beats.txt> <art_dir> <out_dir> --voice <voice_id>
     python3 tools/make_voice.py <beats.txt> <art_dir> <out_dir> --dry-run   # no API: silent audio, estimated timings
+    python3 tools/make_voice.py <beats.txt> <art_dir> <out_dir> --takes DIR  # use takes made elsewhere
+--takes: DIR holds para_00.mp3, para_01.mp3, ... (one per paragraph, in order) and
+para_NN.json word timings [{"text","start","end"}, ...] as the ElevenLabs app/connector returns
+them, or as tools/align_words.py makes them from the audio.
 
 Beats file: one beat per line, "shot | motion | narration".
     p01_02          | push | [quietly] He ran from America with his face destroyed.
@@ -114,6 +118,46 @@ def fake_tts(text, wpm):
     return None, starts, t
 
 
+def norm(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def take_starts(text, words):
+    """Per-character start times for text, from a take's word timings (matched by word)."""
+    import difflib
+    words = [w for w in words if not TAG.fullmatch(w["text"].strip()) and norm(w["text"])]
+    clean = list(text)
+    for m in TAG.finditer(text):
+        clean[m.start():m.end()] = " " * (m.end() - m.start())
+    clean = "".join(clean)
+    toks = [(m.start(), norm(m.group())) for m in re.finditer(r"\S+", clean) if norm(m.group())]
+    sm = difflib.SequenceMatcher(None, [t for _, t in toks], [norm(w["text"]) for w in words], autojunk=False)
+    tok_time = [None] * len(toks)
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            tok_time[blk.a + k] = words[blk.b + k]["start"]
+    # fill unmatched words by interpolating between matched neighbours
+    known = [k for k, t in enumerate(tok_time) if t is not None]
+    if not known:
+        sys.exit("take does not match the script text")
+    for k in range(len(toks)):
+        if tok_time[k] is None:
+            prev = max((j for j in known if j < k), default=None)
+            nxt = min((j for j in known if j > k), default=None)
+            if prev is None:
+                tok_time[k] = tok_time[nxt]
+            elif nxt is None:
+                tok_time[k] = tok_time[prev]
+            else:
+                tok_time[k] = tok_time[prev] + (tok_time[nxt] - tok_time[prev]) * (k - prev) / (nxt - prev)
+    starts, ti = [], 0
+    for c in range(len(text)):
+        while ti + 1 < len(toks) and toks[ti + 1][0] <= c:
+            ti += 1
+        starts.append(tok_time[ti] if c >= toks[0][0] else 0.0)
+    return starts, len(known) / len(toks)
+
+
 def duration(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "csv=p=0", str(path)], capture_output=True, text=True)
@@ -132,10 +176,11 @@ def main():
     ap.add_argument("--style", type=float, default=0.3)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--wpm", type=float, default=165)
+    ap.add_argument("--takes", help="folder of para_NN.mp3 + para_NN.json made elsewhere")
     a = ap.parse_args()
 
     key = os.environ.get("ELEVENLABS_API_KEY", "")
-    if not a.dry_run and not (key and a.voice):
+    if not a.dry_run and not a.takes and not (key and a.voice):
         sys.exit("need ELEVENLABS_API_KEY and --voice (or use --dry-run)")
 
     paras = parse(a.beats)
@@ -163,6 +208,12 @@ def main():
             _, starts, length = fake_tts(text, a.wpm)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
                             "anullsrc=r=44100:cl=mono", "-t", f"{length:.3f}", "-q:a", "9", str(f)], check=True)
+        elif a.takes:
+            src = Path(a.takes) / f"para_{i:02d}"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src) + ".mp3", "-ac", "1",
+                            "-ar", "44100", "-b:a", "192k", str(f)], check=True)
+            starts, matched = take_starts(text, json.loads(Path(str(src) + ".json").read_text()))
+            print(f"paragraph {i + 1}/{len(paras)}: {matched:.0%} of words matched")
         else:
             print(f"paragraph {i + 1}/{len(paras)}: {len(text)} chars")
             audio, starts = tts(text, a.voice, key, settings)
