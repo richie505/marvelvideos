@@ -6,3 +6,4 @@ video/public/*
 pages/
 panels/
 __pycache__/
+models/

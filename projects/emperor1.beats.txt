@@ -1,0 +1,131 @@
+# Doom: The Emperor Returns #1 (2002) — Chuck Dixon (writer), Leonardo Manco (art)
+# Format: shot | motion | narration     (shot = PAGE@x,y,w,h as fractions of that page)
+# Lines marked "# YOUR TAKE" are my placeholder opinions: swap in your own reaction.
+# Blank line = new paragraph (short breath).
+
+01_cover@0.3,0.28,0.55,0.4 | push | [serious] Doctor Doom has conquered an entire planet.
+02@0.15,0.1,0.65,0.5 | cut | And his own soldiers want him dead.
+03_spread@0.35,0,0.65,0.55 | pan | Bombs are falling on his city. His army has turned on him.
+01_cover@0,0,1,1 | pan | And Doom's answer to all of it? [beat] He goes underground... to make a deal with a child.
+03_spread@0.5,0.44,0.5,0.42 | hold | This is Doom: The Emperor Returns, issue one, from 2002, by Chuck Dixon and Leonardo Manco.
+02@0,0.45,1,0.5 | auto | And trust me, it ends on one of the creepiest Doom moments I've ever read.
+
+# context
+04@0.25,0,0.75,0.45 | push | Okay, quick bit of context first, because this world is weird.
+04@0.25,0,0.75,0.8 | push | Doom isn't on our Earth here.
+05@0.4,0,0.58,0.48 | auto | He's on a copy of it. A whole planet sitting in the same orbit, on the opposite side of the sun.
+04@0.3,0.45,0.7,0.35 | cut | And that planet was imagined into existence by a kid.
+14@0.75,0,0.22,0.29 | push | Franklin Richards. The son of Reed Richards and Sue Storm. Yes, the son of Doom's greatest enemy.
+04@0.3,0.2,0.42,0.35 | auto | Doom ended up stuck on this world, and he did what Doom always does. He took it over. He even calls it Planet Doom.
+
+# the mutiny
+03_spread@0,0,0.45,0.75 | pan | [bitter] But now, his own army is fighting back.
+03_spread@0,0.5,0.45,0.5 | cut | Doom narrates it like he's the victim. He offered them a planet at peace. A peace overseen by, quote, the benevolence of Doom.
+03_spread@0,0,1,1 | pull | [wry] And they mutinied anyway. "I sometimes wonder why I bother."
+03_spread@0.35,0,0.65,0.55 | cut | Honestly, that line is so Doom. # YOUR TAKE
+
+04@0.68,0.2,0.32,0.42 | push | Standing next to him is Lancer, his right hand, and she does not sugarcoat anything.
+04@0.25,0.8,0.75,0.2 | pan | The rebels are the S.H.I.E.L.D. Brigade, the Maggia, and the Iron Men. One big army.
+04@0.55,0.55,0.45,0.27 | cut | And the worst part? Doom trained them.
+05@0,0,0.66,0.5 | pan | Doom tries to get philosophical about living on a fake planet. Lancer just says, I'm not that existential, can we deal with the war?
+05@0.6,0.5,0.36,0.27 | cut | [sighs] Doom's complaint is simple. He builds a great army, conquers a planet, and the moment he wins, they try to unseat him.
+05@0.48,0.78,0.48,0.22 | push | No gratitude. [beat] Most vexing.
+
+# the dome & deepcore
+06@0,0,1,0.18 | pan | [tense] Meanwhile, the energy dome protecting Doom's city is failing. Half power. One more attack and it's gone.
+06@0,0.18,1,0.2 | cut | Lancer says, move power to the dome. Doom says there is no more power... unless one of his contingencies pays off.
+06@0,0.38,0.52,0.48 | auto | So he calls Deepcore One. A drilling crew he sent deep underground.
+06@0.53,0.4,0.43,0.27 | push | And they say they've hit "complications." Complications they can't even describe.
+06@0.5,0.72,0.48,0.28 | push | So Doom decides to go down there himself, and he leaves Lancer to hold the city. Because she has, quote, the rarest of commodities. His trust.
+
+07@0,0,1,0.23 | pan | The crew drilled straight through the mantle. A shaft one hundred miles deep, toward the planet's core.
+07@0,0.24,0.34,0.76 | pan | Doom's plan was geothermal energy. Tap the core, power the dome, save the city.
+07@0.34,0.24,0.66,0.5 | cut | [cold] And when the crew chief starts hedging, Doom tells him: you equivocate. I punish equivocation.
+07@0.33,0.72,0.67,0.28 | cut | Then the guy finally gets it out. We found an anomaly.
+08@0,0,1,1 | pan | [awed] And then Manco just gives us this. The whole inside of the planet is covered in machinery. It's not a planet. It's a machine.
+08@0.4,0.55,0.6,0.45 | push | And when the crew chief starts guessing what it is, Doom shuts him down. Do not share your feeble imaginings with Doom.
+
+# battle above
+09@0,0,1,0.42 | pan | Up top, things are falling apart. A S.H.I.E.L.D. dreadnought has smashed through the outer defenses.
+09@0,0.35,0.65,0.5 | auto | They're dropping field disruptors tuned to the dome's frequency.
+09@0.64,0.48,0.33,0.33 | push | Lancer asks how long they have. The answer? Minutes? Seconds? Who knows.
+09@0.48,0.8,0.48,0.2 | cut | [shouting] And she's screaming for Doom. Where are you?
+
+# the reality engine
+10@0,0,0.65,0.6 | push | [awed] Down below, Doom gets it. Planet Doom is artificial in every way, and its brain is right here at the core.
+10@0.63,0,0.33,0.28 | cut | A giant electronic mind. A reality engine that controls every part of this world.
+10@0.62,0.3,0.34,0.31 | push | The crew chief asks, is it... God?
+10@0.18,0.6,0.64,0.4 | auto | [cold] Doom says no. It's a masterless brain, keeping the illusion of this world alive. Masterless... until today.
+11@0,0,0.8,0.22 | cut | So Doom plugs himself straight into it. If he links with this mind, the planet will truly be his.
+11@0.34,0.44,0.62,0.12 | push | Now I will know all.
+11@0,0.5,0.68,0.5 | cut | [shouting] And the planet fights back. He's woken up its defenses.
+11@0.53,0.56,0.43,0.21 | push | You are a machine, he yells. You cannot best Doom...
+11@0.58,0.8,0.38,0.18 | hold | [quietly] And he goes down.
+
+# Iron Men
+12_spread@0,0,0.5,0.36 | pan | [tense] Up top, the dome is down. Doom's soldiers can't hold the avenue.
+12_spread@0,0.36,0.5,0.13 | pan | And Lancer has one thought. If Doom were here, even he'd see this is suicide. What crazy tangent is he chasing while his whole world burns?
+12_spread@0.5,0,0.5,1 | push | [ominous] And then the bombing stops... because they're sending in the Iron Men.
+12_spread@0,0,1,1 | pull | Honestly, this spread is one of my favourite pages in the issue. # YOUR TAKE
+
+# inside the mind
+13@0.04,0,0.5,0.16 | cut | [intense] Inside the machine, Doom wakes up somewhere strange. I will not be toyed with, he says. I am Doom!
+13@0.1,0.15,0.9,0.6 | auto | [wry] And a little voice answers... You are Doody.
+13@0.1,0.45,0.35,0.35 | push | It's my place. My world.
+13@0.3,0.68,0.7,0.32 | push | [quietly] And Doom knows exactly who that is. The child. The son of Richards.
+14@0,0,0.75,0.3 | pan | Franklin Richards. And he does not want Doom here. I didn't ask you to come. Go away.
+14@0,0.3,1,0.35 | cut | Doom realises the mind of this planet is Franklin's mind. Or a copy of it.
+14@0,0.35,1,0.65 | push | [wry] And Franklin just says, uh huh, gotta go, past my bedtime.
+15@0,0,0.68,0.55 | push | [shouting] And hands Doom over to "Mr. Celestial." Yeah. A giant cosmic god, as a kid's toy.
+15@0.66,0.36,0.32,0.36 | auto | Doom warns him: destroy me and the world you made is lost. Franklin, dressed as Spider-Man, doesn't care. It's my world. I make the rules. It's all pretend.
+15@0.4,0.76,0.58,0.24 | cut | [creepy] It just feels real to you. Like when Mr. Celestial chews you up.
+15@0,0.56,0.4,0.22 | push | That is genuinely one of the scariest things a kid has ever said in a comic. # YOUR TAKE
+
+# city falls
+16@0,0,1,0.31 | pan | [fast] Back in the city, the Iron Men are already calling it. This rebellion is over.
+16@0,0.32,1,0.22 | cut | And Lancer flies in and says, over for you, tinheads. This is still Doom's city.
+16@0,0.52,1,0.48 | pan | She tears through them. Am I being too rough? You're lucky the Doctor's not in.
+17@0,0.12,1,0.3 | cut | But then something grabs her.
+17@0,0.18,0.72,0.66 | push | [ominous] Mechanical arms. Spiked armour. And a very polite introduction.
+17@0.66,0.66,0.32,0.26 | push | My name... is General Otto Octavius.
+17@0,0.75,0.68,0.25 | cut | Yep. On this world, Doctor Octopus is a general. And Lancer goes down.
+
+# the deal
+18@0,0,0.68,0.38 | cut | [calm] Meanwhile, Doom has stopped fighting Franklin... and starts talking to him.
+18@0.66,0,0.32,0.34 | push | The world you made is in chaos, he says. Only I can save it.
+18@0.66,0.34,0.32,0.33 | cut | Franklin throws him a ball. Catch!
+18@0.1,0.36,0.58,0.34 | push | And Doom catches it. And keeps it.
+18@0,0.8,1,0.2 | pan | Peace through order, Doom says. And Franklin pushes back. You can't run everything. This is my pretend. Gimme the ball back.
+19@0.04,0,0.31,0.49 | cut | Gimme! Gimme! He's literally jumping for it.
+19@0.36,0,0.31,0.49 | push | [cold] Doom tells him his pretend is a cruel, soulless place. Made by a powerful, god-like child... but still a child.
+19@0.67,0,0.3,0.49 | push | I could complete your vision. A happy pretend.
+19@0.04,0.5,0.31,0.5 | cut | But first, surrender control of this planet. Then you get your ball back.
+19@0.36,0.5,0.31,0.5 | push | Franklin's not stupid. You're a bad man. My dad says so. Uncle Ben says you're the baddest guy ever.
+19@0.67,0.5,0.3,0.5 | push | [quietly] And Doom asks him... have you ever done anything bad, Franklin?
+
+20@0.04,0,0.3,0.32 | push | [quietly] Something you were sorry for? Something you wanted forgiven?
+20@0.36,0,0.3,0.32 | cut | Sure, he says. Like it's nothing.
+20@0.36,0.33,0.3,0.32 | push | [soft] Look at me, Franklin. Look at my face. I have been punished for my sins. Now let me redeem myself.
+20@0.67,0.33,0.3,0.32 | cut | And Franklin asks... will there be ponies?
+20@0.04,0.66,0.3,0.34 | push | [soft] If you wish. There will be ponies.
+20@0.36,0.66,0.3,0.34 | cut | Okay. You can run things.
+20@0.67,0.66,0.3,0.34 | push | [creepy] You're not as bad as Mom and Dad said you were.
+20@0,0,1,1 | pull | And that's the scariest part of this issue for me. No fight. No machine. He just... talks a kid into giving him the planet. # YOUR TAKE
+
+# the ending
+21@0,0,1,0.13 | cut | [fast] Up top, Octavius is celebrating. It's done. Planet Doom is ours!
+21@0,0.12,1,0.33 | push | Doom is nowhere to be found. Let him cower, Octavius says.
+21@0,0.44,1,0.13 | cut | And then, on the horizon...
+21@0,0.56,1,0.3 | push | [ominous] some kind of energy field, sweeping toward them. Is this the work of Doom? Is this... [quietly] the end?
+22@0.04,0,0.3,0.48 | push | All the knowledge. All the power of a world. Only one of my intellect could survive that, Doom says.
+22@0.36,0,0.3,0.48 | push | It's gonna be a real happy place, right? 'Cause you promised.
+22@0.66,0,0.3,0.5 | push | [wry] I can't wait to see what you did, Mister Doom. [beat] And I am called... Doctor Doom.
+22@0,0.64,1,0.36 | push | Incredible, Doom says. And for once, I think he actually means it.
+23@0,0,1,1 | pan | [awed] And then we see it. A castle on a mountain. A village below. This is Planet Doom, as it was always meant to be.
+23@0.3,0.55,0.5,0.35 | push | [slow] As the world would be, under the stewardship of Victor von Doom. Perfection.
+23@0,0,0.93,0.45 | pull | And Franklin's reaction? [beat] Cool.
+
+# outro
+05@0.48,0.78,0.48,0.22 | push | So that's issue one. Doom loses his army, loses his city... and wins the whole planet anyway, with a soccer ball and a promise of ponies.
+20@0.67,0.66,0.3,0.34 | cut | Is Doom actually going to keep that promise? Tell me what you think in the comments.
+01_cover@0.3,0.28,0.55,0.4 | push | Subscribe for issue two, and I'll see you in the next one.

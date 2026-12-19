@@ -2,17 +2,20 @@
 """Turn a beats file into narration audio plus a timed shot list for Remotion.
 
 Usage:
-    ELEVENLABS_API_KEY=... python3 tools/make_voice.py <beats.txt> <panels_dir> <out_dir> --voice <voice_id>
-    python3 tools/make_voice.py <beats.txt> <panels_dir> <out_dir> --dry-run   # no API: silent audio, estimated timings
+    ELEVENLABS_API_KEY=... python3 tools/make_voice.py <beats.txt> <art_dir> <out_dir> --voice <voice_id>
+    python3 tools/make_voice.py <beats.txt> <art_dir> <out_dir> --dry-run   # no API: silent audio, estimated timings
 
-Beats file: one beat per line, "panel | motion | narration".
-    p01_02 | push | [quietly] He ran from America with his face destroyed.
-    p01_03 | cut  | And he thought the worst was behind him.
+Beats file: one beat per line, "shot | motion | narration".
+    p01_02          | push | [quietly] He ran from America with his face destroyed.
+    10@0,0,0.65,0.6 | cut  | And he thought the worst was behind him.
+A shot is either a panel id from <art_dir>/panels.json, or a region of a page:
+PAGE@x,y,w,h with fractions of the page (0-1), PAGE being the page file's name without
+extension (e.g. 10 or 03_spread). Regions are cut from the page images in <art_dir>.
 A blank line starts a new paragraph (a new request to ElevenLabs, and a short breath).
 Lines starting with # are comments. Motion: cut, push, pull, pan, hold, auto.
 Text in [square brackets] is an Eleven v3 audio tag: it shapes delivery and is not spoken.
 
-Writes <out_dir>/voice.mp3 and <out_dir>/shots.json; copies the panels used into <out_dir>/panels/.
+Writes <out_dir>/voice.mp3 and <out_dir>/shots.json; puts every shot's image in <out_dir>/panels/.
 """
 import argparse
 import base64
@@ -28,6 +31,36 @@ from pathlib import Path
 API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128"
 MOTIONS = {"cut", "push", "pull", "pan", "hold", "auto"}
 TAG = re.compile(r"\[[^\]]*\]")
+REGION = re.compile(r"^(\S+?)@([\d.]+),([\d.]+),([\d.]+),([\d.]+)$")
+IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
+
+
+def resolve_shot(spec, art_dir, manifest, panels_out, cache={}):
+    """Return (file name inside panels_out, width, height) for a panel id or page region."""
+    if spec in manifest:
+        p = manifest[spec]
+        shutil.copy(art_dir / p["file"], panels_out / p["file"])
+        return p["file"], p["width"], p["height"]
+    m = REGION.match(spec)
+    if not m:
+        sys.exit(f"unknown shot '{spec}': not a panel id and not PAGE@x,y,w,h")
+    page = m.group(1)
+    x, y, w, h = (float(v) for v in m.groups()[1:])
+    if page not in cache:
+        found = [art_dir / (page + e) for e in IMG_EXT if (art_dir / (page + e)).exists()]
+        if not found:
+            sys.exit(f"no page image '{page}' in {art_dir}")
+        import cv2
+        cache[page] = cv2.imread(str(found[0]))
+    import cv2
+    img = cache[page]
+    H, W = img.shape[:2]
+    x0, y0 = int(round(x * W)), int(round(y * H))
+    x1, y1 = min(W, int(round((x + w) * W))), min(H, int(round((y + h) * H)))
+    name = "r_" + re.sub(r"[^0-9A-Za-z]+", "_", spec).strip("_") + ".png"
+    crop = img[y0:y1, x0:x1]
+    cv2.imwrite(str(panels_out / name), crop)
+    return name, crop.shape[1], crop.shape[0]
 GAP = 0.45  # seconds of silence between paragraphs
 
 
@@ -42,6 +75,7 @@ def parse(path):
                 paras.append(cur)
                 cur = []
             continue
+        line = line.split(" # ")[0].rstrip()  # trailing "# note" is a note, not narration
         parts = [p.strip() for p in line.split("|", 2)]
         if len(parts) != 3 or parts[1] not in MOTIONS or not parts[2]:
             sys.exit(f"line {n}: expected 'panel | motion | text', got: {raw}")
@@ -89,7 +123,7 @@ def duration(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("beats")
-    ap.add_argument("panels_dir")
+    ap.add_argument("art_dir", help="folder with page images and/or panels.json")
     ap.add_argument("out_dir")
     ap.add_argument("--voice")
     ap.add_argument("--model", default="eleven_v3")
@@ -105,13 +139,13 @@ def main():
         sys.exit("need ELEVENLABS_API_KEY and --voice (or use --dry-run)")
 
     paras = parse(a.beats)
-    panels_dir, out = Path(a.panels_dir), Path(a.out_dir)
-    manifest = {p["id"]: p for p in json.loads((panels_dir / "panels.json").read_text())}
-    for para in paras:
-        for b in para:
-            if b["panel"] not in manifest:
-                sys.exit(f"unknown panel {b['panel']} (see {panels_dir}/panels.json)")
+    art_dir, out = Path(a.art_dir), Path(a.out_dir)
+    mf = art_dir / "panels.json"
+    manifest = {p["id"]: p for p in json.loads(mf.read_text())} if mf.exists() else {}
     (out / "panels").mkdir(parents=True, exist_ok=True)
+    for para in paras:  # check every shot before spending anything on narration
+        for b in para:
+            b["file"], b["width"], b["height"] = resolve_shot(b["panel"], art_dir, manifest, out / "panels")
     tmp = out / "_chunks"
     tmp.mkdir(exist_ok=True)
     settings = {"model": a.model, "stability": a.stability, "similarity": a.similarity, "style": a.style}
@@ -155,9 +189,7 @@ def main():
         shots[k]["end"] = shots[k + 1]["start"]
     shots[-1]["end"] = round(offset, 3)
     for s in shots:
-        p = manifest[s["panel"]]
-        shutil.copy(panels_dir / p["file"], out / "panels" / p["file"])
-        s.update(file=f"panels/{p['file']}", width=p["width"], height=p["height"])
+        s["file"] = f"panels/{s['file']}"
         s["text"] = TAG.sub("", s["text"]).strip()
     (out / "shots.json").write_text(json.dumps({"duration": round(offset, 3), "shots": shots}, indent=2))
     shutil.rmtree(tmp)
