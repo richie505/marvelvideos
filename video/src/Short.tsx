@@ -3,8 +3,8 @@ import { Shot, ShotsFile } from "./ComicVideo";
 
 const ease = Easing.bezier(0.45, 0, 0.25, 1);
 const BOX_W = 1000; // panel area between the hook and the captions
-const BOX_H = 1040;
-const BOX_CY = 900;
+const BOX_H = 980;
+const BOX_CY = 930;
 
 // One panel in the vertical frame: whole, over a blurred copy. Very wide panels are shown larger and panned.
 const ShortPanel: React.FC<{ shot: Shot; index: number; frames: number; project: string }> = ({ shot, index, frames, project }) => {
@@ -108,7 +108,7 @@ export const ComicShort: React.FC<ShortProps> = ({ project, data }) => {
           textAlign: "center",
           fontFamily: FONT,
           fontWeight: 900,
-          fontSize: 92,
+          fontSize: 78,
           lineHeight: 1.05,
           color: "#FFD600",
           WebkitTextStroke: "5px black",
