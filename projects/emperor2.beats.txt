@@ -1,0 +1,114 @@
+# Doom: The Emperor Returns #2 (2002) - Chuck Dixon / Leonardo Manco
+# shot | motion | narration     (blank line = new paragraph / new voice take)
+# "# YOUR TAKE" marks an opinion line for you to replace with your own.
+
+# --- HOOK ---
+14@0,0.54,1,0.46 | push | [serious] Doctor Doom finally gets everything he ever wanted. A perfect Latveria. A world that worships him. His mother, back from the dead.
+16@0.2,0.35,0.8,0.65 | push | [quietly] And by the end of this issue, he's on the floor of his castle... alone... whispering for his mother.
+01_cover@0.3,0.22,0.62,0.4 | push | This is Doom: The Emperor Returns, issue two. Chuck Dixon and Leonardo Manco again. And this one is less about war, and more about what happens when Doom actually wins.
+
+# --- PREVIOUSLY ---
+03_spread@0.3,0,0.7,0.75 | pan | Quick recap. Last issue, Doom plugged himself into the brain of Planet Doom, a fake Earth dreamed up by Franklin Richards.
+04@0.03,0.36,0.32,0.38 | cut | And he talked Franklin into handing him the controls... by promising him ponies.
+02@0,0,0.75,0.55 | push | [intense] So this issue opens inside that moment. All the knowledge of a world, pouring into his mind in seconds.
+02@0.6,0.05,0.4,0.55 | cut | And Doom's review of the pain? [beat] Exquisite.
+03_spread@0.52,0.73,0.35,0.27 | push | Franklin's just standing there watching. You look kinda sick, Mister Doom.
+04@0.03,0,0.48,0.33 | cut | Do you feel real smart now? [cold] My intelligence is increased a hundredfold. Yes.
+04@0.5,0,0.47,0.33 | push | The world is mine, Doom says. To mold as I see fit. And Franklin's only question... and ponies?
+04@0.33,0.36,0.67,0.64 | pull | [awed] A world of Doom. Incredible.
+
+# --- LATVERIA REBORN ---
+05_spread@0,0,1,1 | pan | [awed] And then Manco hits us with this. Doom's castle, sitting on a mountain carved like his own face. Airships in the sky. A perfect little village.
+05_spread@0.55,0.45,0.45,0.55 | push | Franklin's reaction is basically mine. Wow. This place is awesome. # YOUR TAKE
+05_spread@0.38,0.45,0.35,0.3 | cut | And Doom says, it is Latveria. Not as it was... as I wished it to be.
+05_spread@0.7,0.78,0.3,0.22 | push | [quietly] A feeling wells up in him that he hasn't felt in an age. It's good, he says, that my tear ducts were seared away years ago. [beat] Doom does not shed tears.
+
+06@0,0,1,0.2 | cut | Then Lancer finds him. And she's not the soldier from issue one. New uniform, new attitude.
+06@0,0.2,0.55,0.8 | pan | Von Doom, I've been looking for you. The people are concerned when their liege is absent.
+06@0.55,0.22,0.43,0.24 | push | I had duties elsewhere, Lancer. I return now to the service of my citizens.
+06@0.5,0.5,0.48,0.27 | cut | And Franklin, now dressed as a little cowboy, says, just a minute, Mister Doom. What about your promise?
+06@0.5,0.78,0.48,0.22 | push | [warm] I have not forgotten. And there they are. Ponies. Oh boy!
+
+07@0,0,1,0.17 | push | [cold] I made a promise to the boy.
+07@0,0.17,1,0.24 | cut | And Doom keeps his promises.
+07@0,0.4,1,0.3 | hold | [beat] And then he blasts the field.
+07@0.38,0.7,0.6,0.3 | push | [quietly] When the smoke clears, all that's left is a burnt cowboy hat... and a horseshoe. The comic never shows it outright, but it's pretty clear what just happened to Franklin.
+07@0,0.7,0.38,0.3 | cut | [wry] And Lancer just goes, there are some minor administrative matters, should you have the time. And Doom says, I have nothing pressing on my schedule.
+07@0.38,0.7,0.6,0.3 | pull | It is good to be home. At last. [beat] Honestly, that's the coldest thing he's done in this whole series. # YOUR TAKE
+
+# --- THE PERFECT KINGDOM ---
+08@0,0,0.58,0.75 | pan | [upbeat] So Doom walks through his village, and everyone is cheering. Doom! Doom! Doom! Flowers raining from the windows.
+08@0.57,0.28,0.43,0.5 | cut | [wry] And then you notice the guard with the spiked mace, telling the crowd... more enthusiasm. More happiness.
+08@0,0.8,1,0.2 | push | Lancer says, you speak as though you've never seen the castle before. And Doom says, in many ways... I have not.
+09@0,0,1,0.5 | pan | In the throne room, Lancer reports. Everything runs in order. The world is at peace, under the guidance of Doom's Book of Laws.
+09@0,0.5,1,0.17 | cut | A copy is in every home in the world. Every single one.
+09@0.04,0.67,0.47,0.33 | push | And his enemies? Enemies? There is no one who wishes you ill. [beat] It is unthinkable.
+09@0.52,0.67,0.22,0.33 | cut | A paradise, then.
+09@0.73,0.67,0.25,0.33 | push | [soft] And then Lancer says... there is another who missed you, liege.
+
+# --- MOTHER ---
+10@0,0,0.5,0.42 | push | [soft] It's his mother. Cynthia von Doom. Alive.
+10@0.5,0,0.45,0.18 | push | And this is the one thing Doom has wanted his entire life. I dared not hope, he says. Still I doubted I could restore you.
+10@0.48,0.18,0.5,0.34 | push | [quietly] But she just stares at him. Mother? Do you not know me?
+10@0.5,0.53,0.45,0.18 | cut | It is as though her soul was absent. [cold] It is absent... and I know where it resides.
+10@0.04,0.77,0.92,0.23 | push | [intense] In hell!
+
+# --- REED ---
+11@0,0,1,0.5 | pan | So Doom storms into his lab. His scientists have been working on an experiment for him, and they've got nothing.
+11@0,0.48,1,0.17 | cut | [shouting] No! He smashes the equipment. You are the greatest minds in this world, equal nearly to my own.
+11@0.04,0.65,0.37,0.35 | cut | And then one of them interrupts him. Who interrupts Doom?
+11@0.4,0.63,0.6,0.37 | push | [wry] And it's Reed Richards. On this world, Mister Fantastic is just... one of Doom's lab assistants.
+12@0,0,1,0.31 | push | [cold] Doom grabs him by the throat. Still arrogant. Still defiant.
+12@0,0.32,1,0.2 | push | You do not wish my mother restored to health. Even now, even here, you thwart my desires.
+12@0,0.53,1,0.47 | pull | [cold] And then... Dead. Then you may bear a message to my mother. Tell her I will have her away from the grasp of the damned.
+12@0.03,0.64,0.32,0.36 | cut | Reed was never the problem, of course. This whole world runs on Doom's wishes. If his mother has no soul, that's on him. # YOUR TAKE
+
+# --- INTO HELL ---
+12@0.42,0.8,0.55,0.2 | push | [ominous] Science did not hold the answer. So Doom opens a different kind of book.
+13@0,0,1,1 | pan | Doom is a master of more than the physical plane. His family line goes back to the shadowy origins of the Romani. Beginnings shrouded in mystery and dark magic.
+14@0.03,0.04,0.27,0.3 | push | [soft] He reaches into the bowels of hell. Mother? It is I.
+14@0.3,0.22,0.23,0.26 | cut | And a voice answers. Victor?
+14@0.53,0.14,0.21,0.3 | push | Come to me, Mother. I am here. Take my hand.
+14@0.74,0.24,0.24,0.26 | cut | [ominous] And something takes it.
+14@0,0.54,1,0.46 | push | [intense] Who are you? I shall teach you my name, Doom. You will bark it in the deepest ring of Gehenna.
+15@0,0,1,0.33 | pan | [creepy] Your mother howls for you. Did you think to bring her soul to this empty place? So much easier to bring you to her.
+15@0,0.34,1,0.32 | push | And then the demon says the line that matters. Almost a pity to take you from this hollow fantasy you have created. It is a torment we would never have conceived of.
+15@0.43,0.38,0.53,0.27 | cut | [intense] Doom fights back with a spell, and banishes it.
+15@0.66,0.64,0.34,0.36 | push | [creepy] You win for now, the demon says. But eternity is ours.
+16@0.2,0.35,0.8,0.65 | hold | [quietly] And then Doom is just... on the floor. Pages everywhere. Mother. [beat] For me, this is the best page in the issue. One word, and almost the whole page is black. # YOUR TAKE
+
+# --- HOLLOW WORLD ---
+17@0,0,1,0.5 | pan | Later, Doom stands on his balcony with a glass of wine. All is as I wish it. All is Doom.
+17@0.04,0.52,0.23,0.26 | cut | From the earliest age, the children are taught only his word. Doom is truth. Doom is peace. Doom is knowledge.
+17@0.27,0.52,0.23,0.48 | cut | The slightest defiance is met with proper force.
+17@0.5,0.52,0.23,0.48 | cut | Billions work to serve him.
+17@0.73,0.52,0.27,0.48 | push | [quietly] But the demon did not lie. This is a hollow world. A self-indulgent illusion.
+18@0.03,0,0.32,0.3 | push | Lancer says, you appear troubled, my liege. And Doom says, I do not know this place. I do not know you.
+18@0.33,0,0.32,0.3 | push | [cold] Blindly loyal. Fearful, rather than willing. A shadow of the Lancer I knew. You are useless to me as a slave.
+18@0.65,0,0.33,0.3 | cut | It has given me a bitter taste of what might be.
+18@0.03,0.31,0.32,0.33 | push | So he decides to go home. His true home, on the other side of the solar system. The real Latveria.
+18@0.35,0.31,0.63,0.33 | pan | He has a teleportation gateway to Earth Prime. Lancer doesn't understand. And Doom says, you cannot understand.
+18@0.03,0.66,0.73,0.34 | pan | [quietly] It is beyond your ability to grasp. [beat] How lonely is a god. [beat] I should be teleporting by now.
+18@0.74,0.66,0.24,0.34 | cut | [shouting] Again I am thwarted!
+
+# --- MEANWHILE, ON EARTH ---
+19@0,0,1,0.31 | pan | [fast] Because on the real Earth, in the real Latveria, things are going very wrong. The seismograph is approaching nine. The castle is shaking apart.
+19@0.03,0.32,0.5,0.28 | cut | And the Doom giving orders there gets hit... and he's a robot. The master was a robot!
+19@0.5,0.32,0.5,0.4 | push | [intense] The castle comes down. And Doom's gateway on the other end goes with it.
+19@0,0.55,1,0.3 | pan | What calamity has befallen my beloved Latveria?
+19@0.4,0.85,0.55,0.15 | push | [cold] The fools.
+
+# --- THE NEGATIVE ZONE ---
+20@0.03,0,0.32,0.55 | pan | There is but one recourse left to him. A pathway fraught with peril. Lancer asks... Doom knows fear?
+20@0.35,0,0.63,0.25 | push | I do not fear anything, he says. But beyond this portal lie forces that might delay me. And Doom does not tolerate delay.
+20@0.35,0.25,0.63,0.3 | push | [ominous] It's a portal to the Negative Zone. And there's another portal open in the Baxter Building on Earth Prime. Get through, and he comes out in the lair of his enemies.
+20@0.03,0.55,0.27,0.27 | cut | Lancer asks, we will travel there? [cold] Only I, Lancer.
+20@0.47,0.55,0.51,0.27 | push | You will remain in this vapid monument to my vanity. I travel to the land of my birth. From there, I might yet pluck my mother from the fires of perdition.
+20@0.66,0.6,0.32,0.22 | push | And will you return? [quietly] Perhaps. Doom may have use of you again... even though you are already a pale memory to me.
+20@0,0.82,1,0.18 | pan | [ominous] A strange and dangerous reality lies between here and home.
+21@0,0,1,1 | push | And on the last page, two armed figures are waiting for him out there. And pity to any who stand in the way of Doom.
+
+# --- OUTRO ---
+05_spread@0.4,0,0.5,0.55 | push | So that's issue two. Doom builds the perfect world... and realizes a world that can't say no to him is worthless.
+16@0.2,0.35,0.8,0.65 | push | I think this is the most human Doom has been in this whole series, and it's all about his mother. # YOUR TAKE
+10@0.04,0.77,0.92,0.23 | cut | Do you think he can actually save her? Tell me in the comments. Subscribe for the final issue, and I'll see you in the next one.
