@@ -1,0 +1,124 @@
+# Doom: The Emperor Returns #3 (2002) - Chuck Dixon / Leonardo Manco
+# shot | motion | narration     (blank line = new paragraph / new voice take)
+# "# YOUR TAKE" marks an opinion line for you to replace with your own.
+
+# --- HOOK ---
+21@0.17,0.82,0.66,0.18 | push | [serious] Doctor Doom crossed a whole dimension to bring his mother home. And at the very end of this issue... he watches her get deleted.
+21@0,0,0.25,0.18 | cut | [quietly] Not killed. Deleted. By a little kid who lives inside his armor.
+01_cover@0.05,0.02,0.9,0.5 | push | This is Doom: The Emperor Returns, issue three. The final issue. Chuck Dixon and Leonardo Manco one last time. And this one gets weird.
+
+# --- PREVIOUSLY ---
+02@0.15,0.25,0.6,0.35 | pan | Quick recap. Last issue, Doom got his perfect world... and hated it. A kingdom that worshipped him, and a mother with no soul.
+02@0,0.1,0.35,0.25 | cut | So he left. Through the Negative Zone, heading for the portal in the Baxter Building, and the real Earth.
+02@0.2,0.25,0.55,0.75 | pull | And he brought his mother's body with him, frozen in stasis. [beat] The Negative Zone has other plans. Nothing may stay Doom from his course! Nothing!
+
+# --- THE WORM ---
+03_spread@0,0,0.6,1 | pull | [awed] And then Manco drops this on us. A creature two kilometers long, hiding in a ring of space junk.
+03_spread@0.55,0.35,0.3,0.4 | push | Delay my journey at your peril!
+03_spread@0,0.65,0.25,0.35 | cut | It means to eat his ship... and the frozen body of his mother.
+03_spread@0.52,0.7,0.17,0.3 | cut | [intense] Though I be ensnared...
+03_spread@0.69,0.7,0.31,0.3 | push | Mother will be free! So he fires her pod off into space. And then the worm swallows him.
+04@0.05,0,0.9,0.38 | cut | [wry] Vile thing, you will find Doom an unpleasant repast.
+04@0.05,0.37,0.28,0.2 | push | Most unpleasant!
+
+# --- HELLSCOUTS ---
+04@0.25,0.7,0.75,0.3 | pan | And watching all this are two guys in space helmets. The stranger is consumed. Aye. He be food for the worm and no more.
+05@0.15,0,0.85,0.48 | push | [wry] Yeah, they talk like that. They find the pod. A humanoid, in some kind of life suspension. A living soul, Gornkai?
+05@0.05,0.5,0.9,0.25 | cut | These two are Hellscouts. And they decide to follow it.
+05@0.6,0.75,0.4,0.25 | cut | [ominous] We cannot abide Satan, no matter what his form.
+06@0.05,0,0.9,0.5 | pull | [cold] Meanwhile, the worm is having a bad day.
+06@0.05,0.5,0.95,0.5 | push | Doom blasts his way out of its body. Mindless vermin. Doom means death to those who thwart his will... for no matter how brief a time.
+
+# --- PILGRIM ROCK ---
+07@0,0,1,0.42 | pan | The pod ends up here. Pilgrim Rock. A colony of pilgrims, living in the Negative Zone.
+07@0.05,0.48,0.4,0.16 | push | They look at his mother, and they know something is wrong. This poor woman liveth not as thou livest. A spell or incantation holds her thus.
+07@0.45,0.46,0.55,0.36 | cut | And the Hellscout, Kenneth Tennyson, gets an earful for bringing this mystery to their door. We did what we thought best. The danger be gone, rotting within the worm's belly.
+08@0.03,0.03,0.62,0.3 | push | Then the father of the colony arrives. He's blind. But he can sense things.
+08@0.67,0,0.33,0.3 | cut | Kenneth explains. The Hellscouts have watched the gateway to hell for six hundred years.
+08@0.25,0.03,0.25,0.14 | push | [creepy] And the blind man says the creepiest line in the issue. No evil, and no good. Without a soul she be.
+08@0.2,0.55,0.8,0.45 | cut | [intense] And right on cue... Doom. Pilgrim Rock is under attack! As I foretold, evil begets evil.
+
+# --- DOOM ARRIVES ---
+09@0,0,1,0.27 | pan | [cold] He followed the energy signature of the stasis chamber. Why they brought it here? Reasons irrelevant to me.
+09@0,0.27,1,0.3 | push | If they have broken the seals on the chamber... they will die.
+09@0.05,0.57,0.9,0.43 | pull | Stand and be recognized, stranger. I am Doom. [beat] Be that thy name... or be that thy nature?
+10@0.1,0,0.85,0.3 | cut | [cold] I may be both. Then taste my steel, masked one.
+10@0,0.28,1,0.37 | push | [wry] It goes about how you'd expect. Doom shatters the sword and blasts two of them across the room. Ignorant children. You would stand in the way of Doom? Fools.
+10@0,0.66,0.4,0.34 | cut | [soft] But all he cares about is the chamber. The seal remains in place. Mother is not harmed.
+10@0.4,0.66,0.6,0.34 | push | His mother? Stay thy hand, friend. I would know what acts here.
+
+# --- THE LIE ---
+11@0,0,1,0.48 | push | Back! Not a step closer. Sayest thou ye be the child of yon woman?
+11@0,0.5,0.27,0.25 | cut | [soft] And Doom says something he almost never says. I am her son. I am Victor von Doom. Though I have failed her. You see her thus through my fault.
+11@0.5,0.5,0.25,0.25 | cut | My vessel was destroyed by some space-going beast.
+11@0.74,0.55,0.26,0.25 | push | And they're actually moved. How might we help thee find thy way? We be not without compassion.
+12@0,0,0.64,0.33 | cut | You have ships? I seek to leave this accursed plane, to return to Earth.
+12@0.64,0,0.36,0.33 | cut | Twas our homeland as well, before we were charged by God to guard this gateway.
+12@0,0.3,0.6,0.42 | push | [quietly] And then he tells them the truth. Kind of. I was exiled here against my will, and my mother's soul torn from her to make my torment greater. Surely men as pious as yourselves will have empathy?
+12@0.55,0.33,0.45,0.35 | cut | Aid thee we will.
+
+12@0,0.72,0.75,0.28 | push | [ominous] But the blind old man isn't buying it. I say thou tellest lies. I have looked into thy soul... and found Satan.
+13@0.03,0,0.97,0.3 | cut | [cold] I assure you... I speak only the truth. And Doom takes his hand.
+13@0.03,0.32,0.95,0.32 | pan | The old one falls ill. A seizure, perhaps? He was wishing me well on my journey when he collapsed.
+13@0.68,0.66,0.32,0.34 | push | [wry] Rest while the toxins I injected into his wrist wear off. [beat] Of course he did.
+13@0,0.6,0.68,0.4 | cut | Honestly, poisoning the one guy who saw right through him? That's peak Doom. # YOUR TAKE
+
+# --- FRANKLIN RETURNS ---
+14@0,0,0.58,0.3 | cut | [cold] Utter fools. They believe me to be as pious and righteously sanctimonious as themselves. But I will use them, and their ship, to serve Doom's purpose.
+14@0.58,0,0.42,0.3 | push | And then a voice. I saw what you did. Eh?
+14@0.5,0.48,0.5,0.52 | push | [ominous] It's Franklin Richards. In a little devil costume. The kid Doom blew up last issue.
+14@0.02,0.45,0.25,0.18 | cut | You are a bad man. And you know what happens to bad men. They go to...
+14@0.72,0.45,0.28,0.25 | cut | [wry] Well, Mommy won't let me say that word. You tricked me, and then you blew up me and the ponies.
+15@0,0,1,0.33 | cut | I destroyed you. Part of me. I saw your corpse. I'm not really real, Mister Doom.
+15@0.05,0.34,0.6,0.32 | push | [creepy] I'm like software. Like a video game. You absorbed me with the rest of the database on Planet Doom.
+15@0.6,0.34,0.4,0.32 | push | I'm in your armor's system. You'd have to reboot to get rid of me. [beat] And that might kill both of us, right?
+15@0,0.66,1,0.34 | cut | [shouting] Be gone!
+
+16@0,0,1,0.33 | cut | But to the pilgrims, it looks like Doom just shot at a child. Thou wouldst murder a child? This is no child! It is a demon!
+16@0.58,0.33,0.42,0.33 | push | And now Franklin is a little pilgrim kid, telling on him. He just wants to steal your ship. And he'll kill you too, Mister Pilgrim.
+16@0.3,0.65,0.7,0.35 | cut | The boy's words damn you.
+16@0,0.65,0.4,0.18 | push | [intense] It's not a boy! It's an electronic construct! [beat] Doom is finally telling the truth... and nobody believes him.
+
+# --- THE FIGHT ---
+17@0,0,1,0.6 | push | [intense] So Doom fights his way out. Gornkai takes a blast to the chest.
+17@0,0.6,0.32,0.4 | cut | Thou art a betrayer! Thou willst die!
+17@0.32,0.68,0.25,0.14 | cut | [cold] Not likely, Hellscout. My personal defense field is impenetrable to that antique of yours.
+17@0.58,0.62,0.2,0.18 | cut | [creepy] And what if I shut it off, Mister Doom?
+17@0.76,0.66,0.24,0.16 | push | My armor... it is malfunctioning! I told you I was part of your system.
+18@0.05,0,0.95,0.42 | pull | And Kenneth gets a shot in. Good shot, Mister Pilgrim!
+18@0.03,0.43,0.35,0.57 | push | [shouting] Nothing that lives can deny Doom! No matter the force arrayed against me, I will triumph!
+18@0.38,0.5,0.62,0.3 | cut | He blasts Kenneth off his feet.
+18@0.42,0.8,0.58,0.2 | push | [creepy] Where are you rushing off to, Mister Doom? Is your mommy calling you?
+
+# --- ESCAPE ---
+19@0,0,1,0.3 | pan | [cold] It is the work of instants to deceive these simple folk. Load my mother's chamber aboard. Quickly. I must be off. I shall pilot myself!
+19@0.05,0.35,0.35,0.2 | cut | Aside! Stand in Doom's path at your peril!
+19@0.42,0.33,0.55,0.22 | push | As though Doom would need assistance with so primitive a craft. Set coordinates for the dimensional rift.
+19@0.42,0.55,0.55,0.25 | cut | We're too late! He's taken the ship! There is no halting his progress to Earth now.
+19@0.05,0.82,0.9,0.18 | push | [creepy] You guys give up way too easy. He can't get away from me.
+
+# --- FILES PURGED ---
+20@0.05,0,0.95,0.19 | cut | So, on the ship, Doom runs a diagnostic on his armor. Locate files containing franklin richards.
+20@0.05,0.19,0.95,0.17 | push | [awed] Almost two quadrillion files located. Purge all files. I'll not return to Earth with that virus in my system.
+20@0.05,0.37,0.95,0.15 | cut | Doom... What?
+20@0.1,0.5,0.9,0.5 | pull | [creepy] It'll take time for all of my files to be deleted, Mister Doom. And I'm not going to let you go home. You're a bad guy, like Daddy and Uncle Benjy say.
+21@0,0.05,0.25,0.15 | cut | You won't go back to Earth and make trouble for them!
+21@0.25,0,0.27,0.4 | cut | [intense] You ignorant child! It's not only me you destroy, but my mother!
+21@0.52,0,0.48,0.4 | push | [quietly] And here's the twist. She's not your mommy. She's no more real than I am. By erasing my files, you're erasing her too!
+21@0,0.42,0.27,0.2 | cut | She is secure only under my protection!
+21@0.27,0.4,0.2,0.42 | cut | Silly Mister Doom. You always want what you can never have.
+21@0.47,0.4,0.2,0.42 | cut | Listen to me!
+21@0.67,0.4,0.33,0.42 | push | [creepy] My mommy says not to listen to strangers. Didn't your mommy ever tell you that?
+21@0.05,0.82,0.95,0.18 | push | [quietly] No... no... Mother... [beat] Files purged.
+
+# --- AFTERMATH ---
+22@0,0,1,0.28 | push | [quietly] Mother... lost to me again. The child sought to deceive me. I sought to deceive myself. She was but another construct, a product of Planet Doom.
+22@0.6,0.2,0.35,0.08 | hold | And yet... and yet...
+22@0,0.28,1,0.27 | cut | [cold] Bah! Such thoughts are unworthy of me. Doom still finds himself lost. [beat] Then, in the Baxter Building... Dimensional anomaly alert. Negative Zone portal breached.
+22@0,0.55,1,0.45 | push | For weeks... months... in the harshness of the Negative Zone. But inevitably, as all things must...
+23@0,0,1,0.6 | pull | [intense] This universe yields to Doom! In the heart of my greatest enemies' lair... [beat] Doom is home.
+
+# --- OUTRO ---
+23@0.1,0.1,0.8,0.4 | pull | So that's the end of Doom: The Emperor Returns. Doom makes it home... but he loses his mother twice in two issues. And the one who takes her is a little kid.
+21@0.17,0.82,0.66,0.18 | push | I think the ending is great. That last no... Mother... is the most human Doom has been in this whole series. # YOUR TAKE
+01_cover@0.05,0.02,0.9,0.5 | pull | So what did you think of the series? Tell me in the comments. And subscribe, because there's a lot more Doom coming. See you in the next one.
