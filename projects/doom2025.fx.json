@@ -1,8 +1,1 @@
-[
-  {"match": "This is Doom, issue one", "type": "cover3d", "title": "DOOM #1", "subtitle": "2025 · BRING ON THE BAD GUYS"},
-  {"match": "I am Doom. And Doom is above all", "type": "stamp", "text": "I AM DOOM", "atWord": "I"},
-  {"match": "six Lords of Darkness were drawn", "type": "counter", "from": 1, "to": 6, "label": "DARK LORDS", "atWord": "six"},
-  {"match": "Lucifus was Mephisto the whole time", "type": "stamp", "text": "TRAITOR!", "at": 0.3},
-  {"match": "Five daggers, laid out on a slab", "type": "counter", "from": 0, "to": 5, "label": "SOUL DAGGERS", "atWord": "Five"},
-  {"match": "expands that power tenfold", "type": "counter", "from": 1, "to": 10, "prefix": "×", "label": "POWER", "atWord": "tenfold"}
-]
+[{"match": "This is Doom, issue one", "type": "cover3d"}]

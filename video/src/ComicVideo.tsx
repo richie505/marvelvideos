@@ -5,12 +5,13 @@ import {
   Img,
   Sequence,
   interpolate,
+  spring,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
 import { noise2D } from "@remotion/noise";
-import { Counter, Cover3D, Fx, LeakBurst, SectionCard, Stamp, Vignette, wipeClip } from "./Fx";
+import { Cover3D, Fx, LeakBurst, wipeClip } from "./Fx";
 
 export type Motion = "cut" | "push" | "pull" | "pan" | "hold" | "auto";
 
@@ -23,13 +24,13 @@ export type Shot = {
   file: string;
   width: number;
   height: number;
-  section?: string;
-  sectionIndex?: number;
-  sectionStart?: boolean;
+  mood?: string; // narrator's tone tag on this line
+  wps?: number; // speaking pace, words per second
+  pause?: number; // seconds of silence before the line
   fx?: Fx[];
 };
 
-export type ShotsFile = { duration: number; shots: Shot[] };
+export type ShotsFile = { duration: number; shots: Shot[]; env?: number[] };
 
 export type ComicProps = {
   project: string;
@@ -59,23 +60,34 @@ const FOCUS: [number, number][] = [
 ];
 
 // Organic handheld drift from Perlin-style noise, so held shots breathe.
-const Drift: React.FC<{ seed: number; children: React.ReactNode }> = ({ seed, children }) => {
+// Organic handheld drift from noise; faster narration moves the camera faster.
+// Loud, hot delivery adds a little shake; the voice's loudness gives a slight breathing push.
+const Drift: React.FC<{ seed: number; pace: number; shake: number; voice: number; extra?: string; children: React.ReactNode }> = ({
+  seed,
+  pace,
+  shake,
+  voice,
+  extra = "",
+  children,
+}) => {
   const frame = useCurrentFrame();
-  const k = frame / 90;
-  const x = noise2D(`x${seed}`, k, 0) * 9;
-  const y = noise2D(`y${seed}`, k, 0) * 7;
+  const k = (frame / 90) * pace;
+  const x = noise2D(`x${seed}`, k, 0) * 9 * pace + noise2D(`sx${seed}`, frame / 2.5, 0) * shake;
+  const y = noise2D(`y${seed}`, k, 0) * 7 * pace + noise2D(`sy${seed}`, frame / 2.5, 0) * shake;
   const r = noise2D(`r${seed}`, k * 0.7, 0) * 0.25;
+  const z = 1.03 + 0.012 * voice;
   return (
-    <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) rotate(${r}deg) scale(1.025)` }}>{children}</AbsoluteFill>
+    <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) rotate(${r}deg) scale(${z}) ${extra}` }}>{children}</AbsoluteFill>
   );
 };
 
-const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: string; maxUpscale: number }> = ({
+const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: string; maxUpscale: number; pace?: number }> = ({
   shot,
   index,
   frames,
   project,
   maxUpscale,
+  pace = 1,
 }) => {
   const frame = useCurrentFrame();
   const { width: W, height: H, fps } = useVideoConfig();
@@ -139,7 +151,7 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
     x = tall ? (W - baseW) / 2 : interpolate(t, [0, 1], [0, W - baseW]);
     y = tall ? interpolate(t, [0, 1], [0, H - baseH]) : (H - baseH) / 2;
   } else {
-    const amount = Math.min(0.12, 0.03 * seconds);
+    const amount = Math.min(0.14, 0.03 * seconds * pace);
     if (motion === "push") z = 1 + amount * t;
     else if (motion === "pull") z = 1 + amount * (1 - t);
     else if (motion === "cut") z = 1 + 0.02 * t; // barely-there drift so the frame never looks frozen
@@ -159,53 +171,114 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
   );
 };
 
-const XF = 6; // crossfade frames between shots
-const WIPE = 12; // wipe frames at a section change
+const HOT = new Set(["dramatic", "intense"]);
+const DARK = new Set(["ominous", "menacing", "grim"]);
+const WRY = new Set(["wry", "dismissive"]);
+const SOFT = new Set(["storyteller", "quietly", "serious"]);
+const isBig = (s: Shot) => HOT.has(s.mood ?? "") || DARK.has(s.mood ?? "");
+
+// How the shot comes in, from the narrator's pause before the line.
+type Trans = { kind: "cut" | "fade" | "wipe"; len: number };
+const transIn = (s: Shot, first: boolean): Trans => {
+  const p = s.pause ?? 0;
+  if (first || p < 0.2) return { kind: "cut", len: 0 };
+  if (p < 0.6) return { kind: "fade", len: 5 };
+  return isBig(s) ? { kind: "wipe", len: 12 } : { kind: "fade", len: 12 };
+};
 
 const ShotLayer: React.FC<{
   shot: Shot;
   index: number;
   frames: number;
+  from: number;
+  env: number[];
   project: string;
   maxUpscale: number;
   fxOn: boolean;
   first: boolean;
-}> = ({ shot, index, frames, project, maxUpscale, fxOn, first }) => {
+}> = ({ shot, index, frames, from, env, project, maxUpscale, fxOn, first }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const voice = env[Math.min(env.length - 1, from + frame)] ?? 0;
+  const mood = shot.mood ?? "neutral";
   const cover = fxOn ? shot.fx?.find((f) => f.type === "cover3d") : undefined;
+
   let style: React.CSSProperties = {};
-  if (fxOn && !first) {
-    if (shot.sectionStart) {
-      const p = interpolate(frame, [0, WIPE], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
-      if (p < 1) style = { clipPath: wipeClip(p) };
-    } else {
-      style = { opacity: interpolate(frame, [0, XF], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) };
-    }
+  const tr = transIn(shot, first);
+  if (fxOn && tr.kind !== "cut") {
+    const p = interpolate(frame, [0, tr.len], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+    if (tr.kind === "wipe") style = p < 1 ? { clipPath: wipeClip(p) } : {};
+    else style = { opacity: p };
   }
-  const body =
-    cover && cover.type === "cover3d" ? (
-      <Cover3D
-        src={staticFile(`${project}/${shot.file}`)}
-        width={shot.width}
-        height={shot.height}
-        title={cover.title}
-        subtitle={cover.subtitle}
-        frames={frames}
-      />
-    ) : fxOn ? (
-      <Drift seed={index}>
-        <Panel shot={shot} index={index} frames={frames} project={project} maxUpscale={maxUpscale} />
-      </Drift>
-    ) : (
-      <Panel shot={shot} index={index} frames={frames} project={project} maxUpscale={maxUpscale} />
+
+  if (cover) {
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden", ...style }}>
+        <Cover3D src={staticFile(`${project}/${shot.file}`)} width={shot.width} height={shot.height} frames={frames} />
+      </AbsoluteFill>
     );
-  return <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden", ...style }}>{body}</AbsoluteFill>;
+  }
+  if (!fxOn) {
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
+        <Panel shot={shot} index={index} frames={frames} project={project} maxUpscale={maxUpscale} />
+      </AbsoluteFill>
+    );
+  }
+
+  const pace = Math.min(1.5, Math.max(0.6, (shot.wps ?? 2.6) / 2.6));
+  let extra = "";
+  let filter = "";
+  let shake = 0;
+  if (HOT.has(mood)) {
+    // punch in on the line's first hit, then shake with the voice
+    const punch = spring({ frame, fps, config: { damping: 12, mass: 0.6 } });
+    extra = `scale(${interpolate(punch, [0, 1], [1.09, 1])})`;
+    shake = 5 * voice;
+    filter = "contrast(1.08) saturate(1.1)";
+  } else if (DARK.has(mood)) {
+    filter = "saturate(0.8) contrast(1.12) brightness(0.9)";
+  } else if (WRY.has(mood)) {
+    const snap = spring({ frame, fps, config: { damping: 10, mass: 0.5 } });
+    extra = `rotate(${interpolate(snap, [0, 1], [-1.8, 0])}deg) scale(${interpolate(snap, [0, 1], [1.035, 1])})`;
+  } else if (SOFT.has(mood)) {
+    filter = "sepia(0.18) brightness(0.97)";
+  }
+  const flash = HOT.has(mood) ? interpolate(frame, [0, 4], [0.45, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
+  const redTint = DARK.has(mood) ? 0.16 + 0.14 * voice : 0;
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden", ...style }}>
+      <AbsoluteFill style={{ filter: filter || undefined }}>
+        <Drift seed={index} pace={pace} shake={shake} voice={voice} extra={extra}>
+          <Panel shot={shot} index={index} frames={frames} project={project} maxUpscale={maxUpscale} pace={pace} />
+        </Drift>
+      </AbsoluteFill>
+      {redTint ? <AbsoluteFill style={{ backgroundColor: "#7a0008", mixBlendMode: "multiply", opacity: redTint }} /> : null}
+      {flash ? <AbsoluteFill style={{ backgroundColor: "#fff", opacity: flash }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+// Vignette that breathes with the narrator: tighter in the quiet, opening up as he speaks.
+const VoiceVignette: React.FC<{ env: number[] }> = ({ env }) => {
+  const frame = useCurrentFrame();
+  const v = env[Math.min(env.length - 1, frame)] ?? 0;
+  return (
+    <AbsoluteFill
+      style={{
+        background: `radial-gradient(ellipse at center, rgba(0,0,0,0) ${50 + 10 * v}%, rgba(0,0,0,${0.7 - 0.25 * v}) 100%)`,
+        pointerEvents: "none",
+      }}
+    />
+  );
 };
 
 export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, maxUpscale, fx = true, data }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   if (!data) return null;
+  const env = data.env ?? [];
 
   const fade = interpolate(frame, [0, 12, durationInFrames - 18, durationInFrames], [0, 1, 1, 0], {
     extrapolateLeft: "clamp",
@@ -218,50 +291,43 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
     return { from, frames: Math.max(1, to - from) };
   });
 
+  // light leaks only on the narrator's big beats (hot or dark lines after a real pause), never too often
+  const leaks: number[] = [];
+  if (fx)
+    data.shots.forEach((s, i) => {
+      if (i > 0 && isBig(s) && (s.pause ?? 0) >= 0.1 && (!leaks.length || spans[i].from - spans[leaks[leaks.length - 1]].from > fps * 15))
+        leaks.push(i);
+    });
+
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <AbsoluteFill style={{ opacity: fade }}>
         {data.shots.map((shot, i) => {
           const { from, frames } = spans[i];
           const last = i === data.shots.length - 1;
-          const tail = fx && !last ? (data.shots[i + 1].sectionStart ? WIPE : XF) : 0;
+          const tail = fx && !last ? transIn(data.shots[i + 1], false).len : 0;
           return (
             <Sequence key={i} from={from} durationInFrames={frames + tail} layout="none">
-              <ShotLayer shot={shot} index={i} frames={frames} project={project} maxUpscale={maxUpscale} fxOn={fx} first={i === 0} />
+              <ShotLayer
+                shot={shot}
+                index={i}
+                frames={frames}
+                from={from}
+                env={env}
+                project={project}
+                maxUpscale={maxUpscale}
+                fxOn={fx}
+                first={i === 0}
+              />
             </Sequence>
           );
         })}
-        {fx ? <Vignette /> : null}
-        {fx
-          ? data.shots.map((shot, i) => {
-              const { from, frames } = spans[i];
-              const items: React.ReactNode[] = [];
-              if (shot.sectionStart && i > 0) {
-                items.push(
-                  <Sequence key={`leak${i}`} from={Math.max(0, from - 12)} durationInFrames={40} layout="none">
-                    <LeakBurst seed={i} />
-                  </Sequence>,
-                );
-                if (shot.section && shot.sectionIndex)
-                  items.push(
-                    <Sequence key={`card${i}`} from={from + 8} durationInFrames={Math.round(fps * 3.2)} layout="none">
-                      <SectionCard index={shot.sectionIndex} title={shot.section} />
-                    </Sequence>,
-                  );
-              }
-              (shot.fx ?? []).forEach((f, j) => {
-                if (f.type === "cover3d") return;
-                const at = from + Math.round((f.at ?? 0.2) * fps);
-                const len = Math.min(Math.round(fps * 4), Math.max(Math.round(fps * 2.4), frames - (at - from)));
-                items.push(
-                  <Sequence key={`fx${i}_${j}`} from={at} durationInFrames={len} layout="none">
-                    {f.type === "counter" ? <Counter fx={f} frames={len} /> : <Stamp text={f.text} frames={len} />}
-                  </Sequence>,
-                );
-              });
-              return items;
-            })
-          : null}
+        {fx ? <VoiceVignette env={env} /> : null}
+        {leaks.map((i) => (
+          <Sequence key={`leak${i}`} from={Math.max(0, spans[i].from - 12)} durationInFrames={40} layout="none">
+            <LeakBurst seed={i} dark={DARK.has(data.shots[i].mood ?? "")} />
+          </Sequence>
+        ))}
       </AbsoluteFill>
       <Audio src={staticFile(`${project}/voice.mp3`)} />
       {music ? (
