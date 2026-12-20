@@ -38,7 +38,7 @@ p08@0,0.82,1,0.18 | pan | And Doom lets Blonsky walk away. Not out of fear. Ther
 p09@0,0,0.41,0.42 | cut | Sister Sorrow, though? She clocks him immediately.
 p09@0.42,0,0.58,0.4 | push | I seem to have caught the eye of none other than Victor von Doom. [beat] So Doom is known to you. Good. Your fear will save us both precious time.
 p09@0,0.41,1,0.18 | push | Give me the dagger.
-p09@0,0.6,1,0.19 | cut | And why would I want to do that? [beat] To, I imagine, prolong your life.
+p09@0,0.6,1,0.19 | swap | And why would I want to do that? [beat] To, I imagine, prolong your life.
 p09@0,0.79,1,0.21 | push | Doom points out that she's working for someone else, so this doesn't concern her. And her inner voice says: if only that were true.
 
 p10@0,0,1,0.15 | cut | If it concerns my master, it concerns me. I don't have to be happy about it. But there it is.

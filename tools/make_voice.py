@@ -33,7 +33,7 @@ import urllib.request
 from pathlib import Path
 
 API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128"
-MOTIONS = {"cut", "push", "pull", "pan", "hold", "auto"}
+MOTIONS = {"cut", "push", "pull", "pan", "hold", "auto", "swap"}
 TAG = re.compile(r"\[[^\]]*\]")
 REGION = re.compile(r"^(\S+?)@([\d.]+),([\d.]+),([\d.]+),([\d.]+)$")
 IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")

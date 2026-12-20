@@ -13,7 +13,7 @@ import {
 import { noise2D } from "@remotion/noise";
 import { Counter, Cover3D, Fx, LeakBurst, Stamp, wipeClip } from "./Fx";
 
-export type Motion = "cut" | "push" | "pull" | "pan" | "hold" | "auto";
+export type Motion = "cut" | "push" | "pull" | "pan" | "hold" | "auto" | "swap";
 
 export type Shot = {
   panel: string;
@@ -147,7 +147,21 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
   const clampX = (v: number, iw: number) => Math.min(0, Math.max(W - iw, v));
   const clampY = (v: number, ih: number) => Math.min(0, Math.max(H - ih, v));
 
-  if (motion === "pan") {
+  if (motion === "swap") {
+    // two characters facing off across a wide panel: shot / reverse-shot. Hold on the left
+    // speaker for the first sentence, glide across as the second line starts, hold on the right one.
+    const words = shot.text.replace(/\[[^\]]*\]/g, "").trim().split(/\s+/);
+    const firstEnd = words.findIndex((w) => /[.?!]["”]?$/.test(w));
+    const split = firstEnd < 0 ? 0.5 : (firstEnd + 1) / words.length;
+    const at = split * frames;
+    const g = interpolate(frame, [at - 9, at + 9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+    z = 1 + 0.03 * t;
+    const iw = baseW * z;
+    const ih = baseH * z;
+    const tall = baseH - H > baseW - W;
+    x = tall ? clampX(W / 2 - iw * fx, iw) : interpolate(g, [0, 1], [0, W - iw]);
+    y = tall ? interpolate(g, [0, 1], [0, H - ih]) : clampY(H / 2 - ih * fy, ih);
+  } else if (motion === "pan") {
     // slow travel along the long side, centred on the subject so it never slides out of frame
     const tall = baseH - H > baseW - W;
     const d = interpolate(t, [0, 1], [-0.08, 0.08]);
