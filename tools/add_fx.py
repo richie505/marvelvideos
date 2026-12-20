@@ -4,8 +4,8 @@
   per shot:  mood  - the narrator's tone tag on that line ([dramatic], [ominous], [wry], ...)
              wps   - speaking pace of the line, words per second
              pause - seconds of silence before the line starts
-             fx    - optional extras from fx.json (only {"match", "type": "cover3d"})
-No text is put on screen; ComicVideo turns these into camera, grade and transition choices.
+             scene - true where a new scene ("# --- NAME ---" in the beats) starts; no title is shown
+             fx    - text overlays from fx.json: cover3d title, counter, stamp ({"match": narration words, ...})
 
 Usage: python3 tools/add_fx.py <beats.txt> <project dir with shots.json + voice.mp3> [--fx x.fx.json]
 """
@@ -20,11 +20,14 @@ shots_path = f"{a.project}/shots.json"
 
 # --- moods from the beats file, carried within each paragraph (voice take)
 TAG = re.compile(r"\[([a-z ]+)\]")
-moods = []
+moods, scene_starts, new_scene = [], [], False
 for line in open(a.beats):
     line = line.strip()
+    if re.match(r"#\s*---", line):
+        new_scene = True; continue
     if not line or line.startswith("#"):
         continue
+    scene_starts.append(new_scene); new_scene = False
     tags = [t for t in TAG.findall(line.split("|", 2)[2]) if t != "beat"]  # [beat] is a pause, not a tone
     moods.append(tags[-1] if tags else "neutral")
 
@@ -49,9 +52,11 @@ if len(shots) != len(moods):
     raise SystemExit(f"{len(shots)} shots but {len(moods)} beat lines")
 
 norm = lambda t: re.sub(r"[^a-z0-9 ]", "", TAG.sub("", t.lower()))
-for s, mood in zip(shots, moods):
-    for k in ("section", "sectionStart", "sectionIndex", "fx"):
+for i, (s, mood) in enumerate(zip(shots, moods)):
+    for k in ("section", "sectionStart", "sectionIndex", "fx", "scene"):
         s.pop(k, None)
+    if scene_starts[i] and i > 0:
+        s["scene"] = True  # a new scene starts here: gets a wipe + light leak, never a title card
     s["mood"] = mood
     s["wps"] = round(len(norm(s["text"]).split()) / max(0.5, s["end"] - s["start"]), 2)
     # silence run that ends around the shot start
@@ -67,7 +72,12 @@ if a.fx:
     for f in json.load(open(a.fx)):
         f = dict(f); key = norm(f.pop("match"))
         hit = next(s for s in shots if key in norm(s["text"]))
+        if "atWord" in f:  # place the overlay where that word falls, by its share of the line
+            words = norm(hit["text"]).split(); w = norm(f.pop("atWord")).split()[0]
+            i = words.index(w) if w in words else 0
+            f["at"] = round(max(0.1, i / max(1, len(words)) * (hit["end"] - hit["start"]) - 0.2), 2)
         hit.setdefault("fx", []).append(f)
+        print("fx", f["type"], "->", hit["text"][:50])
 
 data["env"] = [round(float(e), 2) for e in env]
 json.dump(data, open(shots_path, "w"))

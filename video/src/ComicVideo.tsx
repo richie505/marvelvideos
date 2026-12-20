@@ -11,7 +11,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { noise2D } from "@remotion/noise";
-import { Cover3D, Fx, LeakBurst, wipeClip } from "./Fx";
+import { Counter, Cover3D, Fx, LeakBurst, Stamp, wipeClip } from "./Fx";
 
 export type Motion = "cut" | "push" | "pull" | "pan" | "hold" | "auto";
 
@@ -27,6 +27,8 @@ export type Shot = {
   mood?: string; // narrator's tone tag on this line
   wps?: number; // speaking pace, words per second
   pause?: number; // seconds of silence before the line
+  scene?: boolean; // a new scene starts here
+  focus?: [number, number]; // panel point to aim at (tools/focus.py): figures, faces, bubbles
   fx?: Fx[];
 };
 
@@ -137,7 +139,7 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
   const baseH = shot.height * cover;
   const overflow = Math.max(baseW / W, baseH / H);
   const motion = resolveMotion(shot, index, overflow, seconds);
-  const [fx, fy] = FOCUS[index % FOCUS.length];
+  const [fx, fy] = shot.focus ?? FOCUS[index % FOCUS.length];
 
   let z = 1;
   let x: number;
@@ -146,10 +148,11 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
   const clampY = (v: number, ih: number) => Math.min(0, Math.max(H - ih, v));
 
   if (motion === "pan") {
-    // reveal the long side of the panel: top to bottom for tall art, left to right for wide art
+    // slow travel along the long side, centred on the subject so it never slides out of frame
     const tall = baseH - H > baseW - W;
-    x = tall ? (W - baseW) / 2 : interpolate(t, [0, 1], [0, W - baseW]);
-    y = tall ? interpolate(t, [0, 1], [0, H - baseH]) : (H - baseH) / 2;
+    const d = interpolate(t, [0, 1], [-0.08, 0.08]);
+    x = clampX(W / 2 - baseW * (tall ? fx : fx + d), baseW);
+    y = clampY(H / 2 - baseH * (tall ? fy + d : fy), baseH);
   } else {
     const amount = Math.min(0.14, 0.03 * seconds * pace);
     if (motion === "push") z = 1 + amount * t;
@@ -181,7 +184,9 @@ const isBig = (s: Shot) => HOT.has(s.mood ?? "") || DARK.has(s.mood ?? "");
 type Trans = { kind: "cut" | "fade" | "wipe"; len: number };
 const transIn = (s: Shot, first: boolean): Trans => {
   const p = s.pause ?? 0;
-  if (first || p < 0.2) return { kind: "cut", len: 0 };
+  if (first) return { kind: "cut", len: 0 };
+  if (s.scene) return { kind: "wipe", len: 14 };
+  if (p < 0.2) return { kind: "cut", len: 0 };
   if (p < 0.6) return { kind: "fade", len: 5 };
   return isBig(s) ? { kind: "wipe", len: 12 } : { kind: "fade", len: 12 };
 };
@@ -214,7 +219,14 @@ const ShotLayer: React.FC<{
   if (cover) {
     return (
       <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden", ...style }}>
-        <Cover3D src={staticFile(`${project}/${shot.file}`)} width={shot.width} height={shot.height} frames={frames} />
+        <Cover3D
+          src={staticFile(`${project}/${shot.file}`)}
+          width={shot.width}
+          height={shot.height}
+          title={cover.title}
+          subtitle={cover.subtitle}
+          frames={frames}
+        />
       </AbsoluteFill>
     );
   }
@@ -295,8 +307,8 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
   const leaks: number[] = [];
   if (fx)
     data.shots.forEach((s, i) => {
-      if (i > 0 && isBig(s) && (s.pause ?? 0) >= 0.1 && (!leaks.length || spans[i].from - spans[leaks[leaks.length - 1]].from > fps * 15))
-        leaks.push(i);
+      const want = s.scene || (isBig(s) && (s.pause ?? 0) >= 0.1);
+      if (i > 0 && want && (!leaks.length || spans[i].from - spans[leaks[leaks.length - 1]].from > fps * 12)) leaks.push(i);
     });
 
   return (
@@ -323,6 +335,21 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
           );
         })}
         {fx ? <VoiceVignette env={env} /> : null}
+        {fx
+          ? data.shots.map((shot, i) =>
+              (shot.fx ?? []).map((f, j) => {
+                if (f.type === "cover3d") return null;
+                const { from, frames } = spans[i];
+                const at = from + Math.round((f.at ?? 0.2) * fps);
+                const len = Math.min(Math.round(fps * 4), Math.max(Math.round(fps * 2.4), frames - (at - from)));
+                return (
+                  <Sequence key={`fx${i}_${j}`} from={at} durationInFrames={len} layout="none">
+                    {f.type === "counter" ? <Counter fx={f} frames={len} /> : <Stamp text={f.text} frames={len} />}
+                  </Sequence>
+                );
+              }),
+            )
+          : null}
         {leaks.map((i) => (
           <Sequence key={`leak${i}`} from={Math.max(0, spans[i].from - 12)} durationInFrames={40} layout="none">
             <LeakBurst seed={i} dark={DARK.has(data.shots[i].mood ?? "")} />

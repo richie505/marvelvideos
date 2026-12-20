@@ -1,4 +1,4 @@
-// Motion-graphics layer for ComicVideo: section cards, light leaks, 3D cover intro, stat counters.
+// Motion-graphics layer for ComicVideo: light leaks, wipes, 3D cover title, stat counters, stamps.
 import React, { useEffect, useState } from "react";
 import {
   AbsoluteFill,
@@ -7,16 +7,23 @@ import {
   continueRender,
   delayRender,
   interpolate,
+  spring,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
 import { LightLeak } from "@remotion/light-leaks";
+import { evolvePath } from "@remotion/paths";
+import { Star } from "@remotion/shapes";
 import { ThreeCanvas } from "@remotion/three";
 import * as THREE from "three";
 
+export const FONT = "'Inter Display', 'Inter', 'Arial Black', sans-serif";
 const RED = "#e3262d";
 
-export type Fx = { type: "cover3d" };
+export type Fx =
+  | { type: "cover3d"; title: string; subtitle?: string }
+  | { type: "counter"; from: number; to: number; prefix?: string; suffix?: string; label: string; at?: number }
+  | { type: "stamp"; text: string; at?: number };
 
 // ---------- Light leak burst at a section change ----------
 // dark lines get a deep red leak, hot lines a warm gold one
@@ -35,7 +42,7 @@ export const wipeClip = (p: number) => {
 };
 
 // ---------- 3D cover intro (Three.js): the comic flies in and turns toward camera ----------
-const CoverPlane: React.FC<{ src: string; aspect: number; t: number; x: number }> = ({ src, aspect, t, x }) => {
+const CoverPlane: React.FC<{ src: string; aspect: number; t: number }> = ({ src, aspect, t }) => {
   const [tex, setTex] = useState<THREE.Texture | null>(null);
   const [handle] = useState(() => delayRender("cover texture"));
   useEffect(() => {
@@ -57,7 +64,7 @@ const CoverPlane: React.FC<{ src: string; aspect: number; t: number; x: number }
   const rotX = interpolate(t, [0, 1], [0.35, -0.04]);
   const z = interpolate(t, [0, 1], [-6, 0]);
   return (
-    <group position={[x, 0, z]} rotation={[rotX, rotY, interpolate(t, [0, 1], [0.12, -0.03])]}>
+    <group position={[-1.6, 0, z]} rotation={[rotX, rotY, interpolate(t, [0, 1], [0.12, -0.03])]}>
       {tex ? (
         <mesh key="cover">
           <boxGeometry args={[w, h, 0.04]} />
@@ -73,7 +80,14 @@ const CoverPlane: React.FC<{ src: string; aspect: number; t: number; x: number }
   );
 };
 
-export const Cover3D: React.FC<{ src: string; width: number; height: number; frames: number }> = ({ src, width, height, frames }) => {
+export const Cover3D: React.FC<{ src: string; width: number; height: number; title: string; subtitle?: string; frames: number }> = ({
+  src,
+  width,
+  height,
+  title,
+  subtitle,
+  frames,
+}) => {
   const frame = useCurrentFrame();
   const { width: W, height: H, fps } = useVideoConfig();
   const t = interpolate(frame, [0, Math.min(frames, fps * 2.2)], [0, 1], {
@@ -82,6 +96,9 @@ export const Cover3D: React.FC<{ src: string; width: number; height: number; fra
     easing: Easing.out(Easing.cubic),
   });
   const drift = interpolate(frame, [0, frames], [0, 1]);
+  const textIn = spring({ frame: frame - 18, fps, config: { damping: 14 } });
+  const draw = interpolate(frame, [30, 55], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const ev = evolvePath(draw, "M 0 8 L 640 8");
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <Img
@@ -99,8 +116,111 @@ export const Cover3D: React.FC<{ src: string; width: number; height: number; fra
         <ambientLight intensity={0.9} />
         <directionalLight position={[3, 2, 5]} intensity={1.6} />
         <pointLight position={[-4, -2, 3]} intensity={12} color={RED} />
-        <CoverPlane src={src} aspect={width / height} t={t + drift * 0.06} x={0} />
+        <CoverPlane src={src} aspect={width / height} t={t + drift * 0.06} />
       </ThreeCanvas>
+      <div
+        style={{
+          position: "absolute",
+          right: 140,
+          top: H * 0.36,
+          width: 700,
+          opacity: textIn,
+          transform: `translateY(${(1 - textIn) * 40}px)`,
+        }}
+      >
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 130, color: "#fff", lineHeight: 1, textShadow: "0 8px 30px #000" }}>
+          {title}
+        </div>
+        <svg width={660} height={18} style={{ display: "block", margin: "10px 0" }}>
+          <path d="M 0 8 L 640 8" stroke={RED} strokeWidth={10} fill="none" {...ev} />
+        </svg>
+        {subtitle ? (
+          <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, color: "#ddd", letterSpacing: 3 }}>{subtitle}</div>
+        ) : null}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- Animated stat counter with a spinning star badge ----------
+export const Counter: React.FC<{ fx: Extract<Fx, { type: "counter" }>; frames: number }> = ({ fx, frames }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame, fps, config: { damping: 11, mass: 0.6 } });
+  const n = Math.round(
+    interpolate(frame, [6, 6 + fps * 1.1], [fx.from, fx.to], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+      easing: Easing.out(Easing.quad),
+    }),
+  );
+  const out = interpolate(frame, [frames - 10, frames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const hit = frame > 6 + fps * 1.1 ? spring({ frame: frame - (6 + fps * 1.1), fps, config: { damping: 8 } }) : 0;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div
+        style={{
+          position: "absolute",
+          right: 110,
+          top: 90,
+          width: 360,
+          height: 360,
+          opacity: out,
+          transform: `scale(${pop * (1 + 0.08 * Math.sin(hit * Math.PI))})`,
+        }}
+      >
+        <div style={{ position: "absolute", inset: 0, transform: `rotate(${frame * 0.8}deg)` }}>
+          <Star points={12} innerRadius={140} outerRadius={180} fill={RED} stroke="#000" strokeWidth={6} />
+        </div>
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            fontFamily: FONT,
+            color: "#fff",
+            textShadow: "0 4px 0 #000",
+          }}
+        >
+          <div style={{ fontWeight: 900, fontSize: 120, lineHeight: 1 }}>
+            {fx.prefix ?? ""}
+            {n}
+            {fx.suffix ?? ""}
+          </div>
+          <div style={{ fontWeight: 800, fontSize: 30, letterSpacing: 4, marginTop: 6 }}>{fx.label}</div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- Comic "stamp" word that slams in ----------
+export const Stamp: React.FC<{ text: string; frames: number }> = ({ text, frames }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame, fps, config: { damping: 9, mass: 0.5 } });
+  const out = interpolate(frame, [frames - 8, frames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-end", paddingBottom: 120, pointerEvents: "none" }}>
+      <div
+        style={{
+          fontFamily: FONT,
+          fontWeight: 900,
+          fontSize: 120,
+          color: "#fff",
+          background: RED,
+          padding: "4px 36px",
+          border: "6px solid #000",
+          boxShadow: "10px 10px 0 #000",
+          opacity: out,
+          transform: `rotate(-4deg) scale(${interpolate(s, [0, 1], [2.4, 1])})`,
+        }}
+      >
+        {text}
+      </div>
     </AbsoluteFill>
   );
 };
