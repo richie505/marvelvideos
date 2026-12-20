@@ -1,0 +1,145 @@
+# DOOM #1 (2024) "Days of Doom" - Sanford Greene & Jonathan Hickman, colors Rachelle Rosenberg
+# Giant-sized one-shot. Page images: pages/doom2024_hd/pNN.png (p07, p17, p18, p24 are landscape spreads)
+# shot | motion | narration     (blank line = new paragraph / new voice take)
+
+# --- HOOK ---
+p15@0.05,0.05,0.95,0.6 | push | [serious] Galactus has eaten the Earth. Every hero is dead. Every villain is dead. The Celestials, the gods who judged the universe, are dead.
+p19@0.3,0.05,0.7,0.6 | pull | [quietly] And the last two people alive from our world... are a teenage girl, and Doctor Doom.
+p01@0.05,0.02,0.9,0.4 | push | This is Doom, issue one, from twenty twenty-four. A giant-sized one-shot by Sanford Greene and Jonathan Hickman. And yes, that Hickman. The guy who built Secret Wars around Doom becoming God.
+p01@0.15,0.35,0.7,0.6 | pan | [wry] So when Hickman comes back to write one more Doom story, you pay attention. Let's get into it.
+
+# --- BORROWED TIME ---
+p02@0.1,0.15,0.8,0.35 | push | [ominous] The issue opens on a dying sun. Living on borrowed time.
+p02@0.1,0.5,0.8,0.35 | pull | The clock ticks faster.
+p03@0.05,0.02,0.6,0.25 | cut | And then we get this. A shattered mask. A mouth full of teeth, floating in the dark.
+p03@0.3,0.3,0.7,0.5 | pan | That's Victor von Doom. Or what's left of him. Drifting through a field of wreckage, armor split open, one arm torn down to the metal.
+p04@0.05,0.05,0.95,0.65 | push | [quietly] We've found him.
+
+p05@0,0.02,0.75,0.25 | cut | A voice over the radio runs the numbers. His vitals are almost undetectable. Well below survivability thresholds. His armor is fused. Completely inoperable.
+p05@0.6,0.02,0.4,0.25 | cut | Doom has been like this for a very long time.
+p05@0.63,0.25,0.37,0.2 | push | How is he still alive, Valeria?
+p05@0.63,0.45,0.37,0.3 | cut | [wry] It's magic, dummy.
+p05@0.55,0.75,0.45,0.22 | pull | Bring him aboard.
+p06@0.6,0.48,0.4,0.42 | push | That's Valeria Richards. Reed and Sue's daughter. Doom's goddaughter. All grown up now.
+p06@0.02,0.35,0.6,0.3 | cut | [softly] Oh, Uncle... Look at you.
+p06@0.6,0.55,0.4,0.3 | cut | Just look at what he did to you.
+
+# --- DAYS OF DOOM ---
+p07@0,0,1,1 | pull | [dramatic] Days of Doom.
+p08@0.05,0.02,0.45,0.32 | cut | Valeria and her robot H.E.R.B.I.E. need somewhere to nurse him back to health. Shi'ar space would've been perfect. But obviously, that's not an option anymore.
+p08@0.15,0.2,0.85,0.6 | pan | So they use what's left of the Doom Titan. Doom built a giant robot to fight Galactus. This is its head. Floating in space. Still intact.
+p09@0.02,0.02,0.98,0.25 | cut | Reducing anesthetics. Increasing oxygen. Injecting one percent Super-Soldier Serum. Careful, Valeria says. You know who I plan to give him to.
+p09@0.6,0.02,0.4,0.25 | cut | H.E.R.B.I.E. starts to mention her father. [beat] I don't want to talk about that.
+p09@0.1,0.27,0.85,0.2 | push | Welcome back to the land of the short-lived, Uncle. [beat] What... What happened?
+p09@0.45,0.55,0.55,0.4 | push | [quietly] You lost.
+
+# --- HOW DOOM LOST ---
+p10@0.15,0.05,0.85,0.45 | pan | H.E.R.B.I.E. pulls the memory core from the Titan and replays the fight. Doom in his giant green armor, trading blows with Galactus.
+p10@0.05,0.3,0.45,0.28 | cut | And Valeria's verdict is brutal. Under normal circumstances, you should've been able to hold your own. But you didn't know how relentless the World Eater's pilgrimage had been.
+p10@0.1,0.55,0.4,0.25 | cut | You assumed. And you were foolish to act so quickly.
+p10@0.15,0.55,0.4,0.25 | hold | And your father? The others? [beat] They were foolish to wait.
+p11@0.4,0.08,0.55,0.18 | push | You assumed a universal constant like Galactus would remain constant. That billions of years of behavior would continue without change.
+p11@0.05,0.2,0.95,0.6 | pull | [wry] Then you were... disabused of that notion.
+p12@0.05,0,0.95,0.38 | cut | He broke your machine.
+p12@0.05,0.6,0.9,0.15 | push | And then... he broke you.
+
+# --- THE HUNGER ---
+p13@0.05,0.02,0.95,0.55 | pull | [serious] Here's the core idea of the whole book. Galactus is supposed to be about energy conservation. He moves slowly through the universe, controlling his appetite.
+p13@0,0.68,0.95,0.32 | pan | But this universe has never seen the World Eater rampant and ravenous. Equilibrium be damned. He's surrendered to the madness. [beat] To the hunger.
+p14@0.15,0.02,0.7,0.45 | push | After Doom, he did not stop. He raced from planet to planet. Devouring all.
+p14@0,0.72,1,0.28 | pan | Worlds fell. Societies collapsed. As he ate world... after world... after world.
+p15@0.05,0.05,0.95,0.6 | pull | [quietly] Until he came to ours.
+
+# --- THE LAST STAND ---
+p16@0,0.02,0.35,0.3 | cut | When Doom and Reed first figured out what Galactus was doing, Doom decided to act. And Reed decided to do what he always does.
+p16@0.25,0.05,0.4,0.45 | pan | [wry] He attempted to solve the problem.
+p16@0.25,0.6,0.75,0.4 | push | So he gathered all of Earth's heroes. He gathered all of Earth's villains. He strategized. He planned. He solved for everything.
+p17@0,0,0.55,1 | pan | [awed] And Sanford Greene gives us this. An army. Magneto, Storm, Thor, Captain Marvel, Spider-Man, the X-Men, the Fantastic Four, even Deadpool.
+p17@0.45,0,0.55,1 | pan | They stood in the gap. They faced the great enemy.
+p18@0,0,1,1 | pull | [flat] And Galactus destroyed them all.
+p19@0,0.02,0.6,0.5 | push | He left our planet a husk. An empty shell. A dead world where nothing would live again.
+p19@0.3,0.15,0.7,0.35 | cut | That was two years ago. [beat] And Valeria has been looking for Doom ever since.
+
+# --- DOOM ENDURES ---
+p20@0,0.1,1,0.25 | push | Doom wakes up. And he asks the obvious question. How did you survive, Valeria? When all else perished?
+p20@0,0.3,0.6,0.5 | pan | Oh, you know me, Uncle. I was never seduced by the short-term satisfaction of victory.
+p20@0.3,0.72,0.7,0.2 | cut | I've always been more interested in survival. [beat] Just like you.
+p20@0.05,0.84,0.6,0.16 | push | [intense] No, Valeria. Doom does not survive. [beat] Doom endures.
+p20@0.3,0.72,0.7,0.28 | hold | And honestly? That's the whole character in five words.
+p21@0,0.05,0.4,0.3 | cut | Did no one else stand in the World Eater's way? They did. The Guardians of the universe met Galactus outside Council space.
+p21@0.3,0.15,0.7,0.6 | pan | They fared no better. Of all the living things that measure their lives by normal means... only we remain.
+p21@0.75,0.6,0.25,0.12 | cut | Then I will need armor.
+p21@0,0.7,1,0.3 | pan | [wry] You'll need more than that. Your human biology can't support what I've built. You'll need to become something more. So she grafted the blood of a Celestial onto human plasma.
+p22@0,0.75,0.6,0.25 | push | And the armor? A composite of uru and vibranium. One for strength. The other as a conduit for three Cosmic Cubes.
+p22@0.15,0.72,0.6,0.28 | cut | Whaddya think, Uncle?
+p23@0.05,0.02,0.95,0.6 | pull | [satisfied] Doom is... pleased.
+p23@0.55,0.18,0.45,0.25 | cut | Well, building amazing things runs in the family.
+p23@0,0.75,1,0.25 | push | [wry] And I love that line. Because she's Reed's kid... but she's also, in every way that matters, Doom's kid.
+
+# --- WHY GALACTUS CHANGED ---
+p24@0.55,0,0.45,0.4 | pan | Then Valeria explains what she saw. Two days ago, I watched a spiral galaxy eat a broken nebula. And it was so insignificant. Just background noise.
+p24@0,0.6,0.6,0.4 | cut | You figured it out first, didn't you?
+p24@0.8,0.75,0.2,0.25 | push | A brilliant nothing, compared to the silhouette...
+p25@0.05,0,0.95,0.55 | pull | [awed] ...of what unfolded before it. Galactus, standing in front of the Celestials.
+p26@0,0.02,1,0.2 | pan | Galactus, overflowing with the power of hundreds of devoured planets, going to war with Celestial gods.
+p26@0,0.2,1,0.3 | cut | The heavens shook as the Eater of Worlds fought the Judges of them. Many gods have fallen in the time we've known each other, Uncle. Deicide is something we've both seen.
+p26@0,0.5,1,0.3 | push | But the killing of an entire pantheon is a sight best left for the blind.
+p26@0.1,0.75,0.9,0.25 | cut | Who would do such a thing? [beat] The answer is Galactus.
+
+# --- THE MACHINE ---
+p27@0,0,0.4,0.6 | pan | And why? Ah, Valeria. It's right there in front of you. The Celestial's machine.
+p27@0.4,0.08,0.6,0.25 | cut | You know what an Ultimate Nullifier is. You've held one in your hands. This is its monstrous mother. A nameless, entropic nightmare.
+p27@0.4,0.35,0.6,0.4 | pan | A universe killer. [beat] And a universe creator.
+p27@0.35,0.78,0.65,0.22 | push | [ominous] The death of one... so that it may be replaced by another.
+p28@0,0,1,0.2 | cut | Galactus, it seems, is tired of waiting for his role. He wants to witness the end of one universe... and the start of a new one born from its destruction.
+p28@0.05,0.2,0.95,0.55 | pull | [whispers] He's going to replace everything?
+p28@0.05,0.7,0.6,0.3 | push | Yes. [beat] Then we have to stop him. [beat] We certainly must try.
+
+# --- THE PLAN ---
+p29@0,0,0.6,0.3 | cut | But he'll have new heralds. He always does. To watch his back while he feeds the machine.
+p29@0.2,0.15,0.8,0.55 | push | [ominous] And look who it is. The Molecule Men. Owen Reece. Hickman fans know exactly why that's terrifying. In Secret Wars, the Molecule Man is the bomb that blew up the multiverse.
+p29@0.5,0.05,0.5,0.18 | cut | I'll try to destroy the machine. You handle the Molecule Men.
+p29@0.1,0.72,0.9,0.28 | push | I hope you're strong enough. [beat] Strong enough? At my weakest, I am strong enough to face any foe. Even should it mean my end.
+p30@0.4,0.02,0.6,0.3 | pull | [serious] And then the narration changes. What follows are the final words of Doom.
+p30@0.6,0.3,0.4,0.45 | cut | For most...
+p30@0.05,0.6,0.95,0.4 | push | ...everything ends in regret.
+
+# --- THE FINAL WORDS ---
+p31@0,0,0.6,0.4 | pan | [reflective] And such regret often leads to particular questions. How did it come to this? Where did things go wrong? Could it have been prevented?
+p31@0.5,0.55,0.5,0.45 | push | And most of all... how did we not see this coming?
+p32@0,0,0.55,0.42 | cut | Some argue that the right person at the right time could have prevented what happened. I know the folly of this thinking.
+p32@0.1,0.4,0.9,0.5 | pan | When the end comes, there will always be the desperate cries of what if. As a tyrant, as a despot, as a ruler of men... I have heard all the questions the damned do surely ask.
+p33@0,0,0.65,0.3 | cut | Because they think that civilization could have been saved. That the empire of man could have been maintained.
+p33@0.15,0.48,0.85,0.25 | pan | But they do not understand the nature of the universe. The infinite finite.
+p33@0.05,0.7,0.95,0.3 | push | The endless end.
+p34@0,0,1,0.55 | pull | They pray for a miracle. And why would they not? I've performed no small number of them.
+p34@0,0.62,1,0.38 | pan | But they are praying for someone to hold up something that is already collapsing around them. A god came to Earth and judged it. And he found that we were not worth saving.
+p35@0,0,0.4,0.55 | cut | Still... they pray. Someone save us.
+p35@0.33,0.08,0.4,0.7 | push | [quietly] But one cannot save what is already lost.
+p36@0,0,1,0.25 | pan | So I beg you, take a moment and think about all the things that are gone... but more than that... what we still have to lose.
+p36@0.6,0.25,0.4,0.45 | cut | Valeria...
+p36@0.05,0.78,0.95,0.22 | push | Valeria, can you hear me?
+
+# --- VALERIA ---
+p37@0,0,1,0.37 | cut | Yes, Uncle. I'm approaching the machine. H.E.R.B.I.E., is there any chance we can break this thing? Forever? [beat] Not once it's active. And it certainly is that.
+p37@0.05,0.65,0.9,0.2 | pan | So she loops herself into the mainframe. There are five conduits for spillover. Can we close them off? [beat] Yes. But if we do that, then...
+p37@0.05,0.84,0.9,0.16 | push | [quietly] Yeah. I know. Give me access.
+p38@0,0,0.4,0.3 | cut | Uncle Doom? [beat] Yes, Valeria? [beat] I want you to know something.
+p38@0.38,0,0.35,0.32 | push | [softly] You were always good to me. You protected me. Looked after me. I just want you to know...
+p38@0.68,0,0.32,0.32 | cut | ...I loved you for it.
+p38@0.3,0.32,0.7,0.48 | pull | [quietly] And then the machine blows. Valeria closes the conduits from the inside, and she goes with it.
+p38@0.75,0.88,0.25,0.12 | hold | Because one day, sure enough, that too will be taken from you.
+
+# --- EMBRACE DOOM ---
+p39@0.25,0,0.75,0.6 | pull | [intense] Then you will look back on the moments you lived. Judging yourself on whether or not you did so adequately.
+p39@0.05,0.68,0.9,0.16 | push | This is not nihilism. It is certainty.
+p39@0.05,0.84,0.9,0.16 | cut | And we know it in our bones. This day will come.
+p40@0,0.05,0.5,0.5 | pan | [reflective] Life ends for all of us. So accept it... with head held high. Refusing to be judged by what gods remain in the universe. And unscarred by whatever sins lie in your past.
+p40@0,0.6,0.6,0.4 | push | When all that remains is one final moment of defiance...
+p41@0.05,0.15,0.95,0.6 | pull | [triumphant] ...embrace Doom. And laugh in its face.
+p41@0,0,1,0.3 | hold | The end.
+
+# --- OUTRO ---
+p40@0,0.6,0.6,0.4 | pan | [reflective] So that's Doom. And I think it's one of the best Doom stories in years. It's not about winning. Doom loses. Valeria dies. The universe is probably over.
+p41@0.2,0.1,0.8,0.55 | push | But Doom doesn't stop. Galactus judged us and found us not worth saving. And Doom's answer is basically, who asked you? That's why Doom is the greatest villain in comics.
+p01@0.15,0.3,0.7,0.5 | pull | Let me know in the comments if you think Doom actually stood a chance here. And if you want more Doom, the full Emperor Returns series is on the channel. See you next time.
