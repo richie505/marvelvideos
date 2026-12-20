@@ -8,3 +8,4 @@ panels/
 __pycache__/
 models/
 music/
+tts25/
