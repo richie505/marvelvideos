@@ -26,15 +26,15 @@ p06@0.6,0.55,0.4,0.3 | cut | Just look at what he did to you.
 
 # --- DAYS OF DOOM ---
 p07@0,0,1,1 | pull | [dramatic] Days of Doom.
-p08@0.05,0.02,0.45,0.32 | cut | Valeria and her robot H.E.R.B.I.E. need somewhere to nurse him back to health. Shi'ar space would've been perfect. But obviously, that's not an option anymore.
+p08@0.05,0.02,0.45,0.32 | cut | Valeria and her robot Herbie need somewhere to nurse him back to health. Shi'ar space would've been perfect. But obviously, that's not an option anymore.
 p08@0.15,0.2,0.85,0.6 | pan | So they use what's left of the Doom Titan. Doom built a giant robot to fight Galactus. This is its head. Floating in space. Still intact.
 p09@0.02,0.02,0.98,0.25 | cut | Reducing anesthetics. Increasing oxygen. Injecting one percent Super-Soldier Serum. Careful, Valeria says. You know who I plan to give him to.
-p09@0.6,0.02,0.4,0.25 | cut | H.E.R.B.I.E. starts to mention her father. [beat] I don't want to talk about that.
+p09@0.6,0.02,0.4,0.25 | cut | Herbie starts to mention her father. [beat] I don't want to talk about that.
 p09@0.1,0.27,0.85,0.2 | push | Welcome back to the land of the short-lived, Uncle. [beat] What... What happened?
-p09@0.45,0.55,0.55,0.4 | push | [quietly] You lost.
+p09@0.3,0.5,0.7,0.5 | push | [quietly] You lost.
 
 # --- HOW DOOM LOST ---
-p10@0.15,0.05,0.85,0.45 | pan | H.E.R.B.I.E. pulls the memory core from the Titan and replays the fight. Doom in his giant green armor, trading blows with Galactus.
+p10@0.15,0.05,0.85,0.45 | pan | Herbie pulls the memory core from the Titan and replays the fight. Doom in his giant green armor, trading blows with Galactus.
 p10@0.05,0.3,0.45,0.28 | cut | And Valeria's verdict is brutal. Under normal circumstances, you should've been able to hold your own. But you didn't know how relentless the World Eater's pilgrimage had been.
 p10@0.1,0.55,0.4,0.25 | cut | You assumed. And you were foolish to act so quickly.
 p10@0.15,0.55,0.4,0.25 | hold | And your father? The others? [beat] They were foolish to wait.
@@ -45,7 +45,7 @@ p12@0.05,0.6,0.9,0.15 | push | And then... he broke you.
 
 # --- THE HUNGER ---
 p13@0.05,0.02,0.95,0.55 | pull | [serious] Here's the core idea of the whole book. Galactus is supposed to be about energy conservation. He moves slowly through the universe, controlling his appetite.
-p13@0,0.68,0.95,0.32 | pan | But this universe has never seen the World Eater rampant and ravenous. Equilibrium be damned. He's surrendered to the madness. [beat] To the hunger.
+p13@0,0.68,0.95,0.32 | pan | But this universe has never seen the World Eater... rampant and ravenous. Equilibrium be damned. He's surrendered to the madness. [beat] To the hunger.
 p14@0.15,0.02,0.7,0.45 | push | After Doom, he did not stop. He raced from planet to planet. Devouring all.
 p14@0,0.72,1,0.28 | pan | Worlds fell. Societies collapsed. As he ate world... after world... after world.
 p15@0.05,0.05,0.95,0.6 | pull | [quietly] Until he came to ours.
@@ -68,7 +68,7 @@ p20@0.05,0.84,0.6,0.16 | push | [intense] No, Valeria. Doom does not survive. [b
 p20@0.3,0.72,0.7,0.28 | hold | And honestly? That's the whole character in five words.
 p21@0,0.05,0.4,0.3 | cut | Did no one else stand in the World Eater's way? They did. The Guardians of the universe met Galactus outside Council space.
 p21@0.3,0.15,0.7,0.6 | pan | They fared no better. Of all the living things that measure their lives by normal means... only we remain.
-p21@0.75,0.6,0.25,0.12 | cut | Then I will need armor.
+p21@0.45,0.4,0.55,0.35 | cut | Then I will need armor.
 p21@0,0.7,1,0.3 | pan | [wry] You'll need more than that. Your human biology can't support what I've built. You'll need to become something more. So she grafted the blood of a Celestial onto human plasma.
 p22@0,0.75,0.6,0.25 | push | And the armor? A composite of uru and vibranium. One for strength. The other as a conduit for three Cosmic Cubes.
 p22@0.15,0.72,0.6,0.28 | cut | Whaddya think, Uncle?
@@ -88,7 +88,7 @@ p26@0.1,0.75,0.9,0.25 | cut | Who would do such a thing? [beat] The answer is Ga
 
 # --- THE MACHINE ---
 p27@0,0,0.4,0.6 | pan | And why? Ah, Valeria. It's right there in front of you. The Celestial's machine.
-p27@0.4,0.08,0.6,0.25 | cut | You know what an Ultimate Nullifier is. You've held one in your hands. This is its monstrous mother. A nameless, entropic nightmare.
+p27@0.4,0.08,0.6,0.25 | cut | You know what an Ultimate Nullifier is. You've held one in your hands. This is its monstrous mother. A nameless nightmare of entropy.
 p27@0.4,0.35,0.6,0.4 | pan | A universe killer. [beat] And a universe creator.
 p27@0.35,0.78,0.65,0.22 | push | [ominous] The death of one... so that it may be replaced by another.
 p28@0,0,1,0.2 | cut | Galactus, it seems, is tired of waiting for his role. He wants to witness the end of one universe... and the start of a new one born from its destruction.
@@ -121,7 +121,7 @@ p36@0.6,0.25,0.4,0.45 | cut | Valeria...
 p36@0.05,0.78,0.95,0.22 | push | Valeria, can you hear me?
 
 # --- VALERIA ---
-p37@0,0,1,0.37 | cut | Yes, Uncle. I'm approaching the machine. H.E.R.B.I.E., is there any chance we can break this thing? Forever? [beat] Not once it's active. And it certainly is that.
+p37@0,0,1,0.37 | cut | Yes, Uncle. I'm approaching the machine. Herbie, is there any chance we can break this thing? Forever? [beat] Not once it's active. And it certainly is that.
 p37@0.05,0.65,0.9,0.2 | pan | So she loops herself into the mainframe. There are five conduits for spillover. Can we close them off? [beat] Yes. But if we do that, then...
 p37@0.05,0.84,0.9,0.16 | push | [quietly] Yeah. I know. Give me access.
 p38@0,0,0.4,0.3 | cut | Uncle Doom? [beat] Yes, Valeria? [beat] I want you to know something.
