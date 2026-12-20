@@ -1,7 +1,97 @@
 [
-  {"match": "This is Doom, issue one", "type": "cover3d", "title": "DOOM #1", "subtitle": "2025 · BRING ON THE BAD GUYS"},
-  {"match": "I am Doom. And Doom is above all", "type": "stamp", "text": "I AM DOOM", "atWord": "I"},
-  {"match": "six Lords of Darkness were drawn", "type": "counter", "from": 1, "to": 6, "label": "DARK LORDS", "atWord": "six"},
-  {"match": "Five daggers, laid out on a slab", "type": "counter", "from": 0, "to": 5, "label": "SOUL DAGGERS", "atWord": "Five"},
-  {"match": "expands that power tenfold", "type": "counter", "from": 1, "to": 10, "prefix": "×", "label": "POWER", "atWord": "tenfold"}
+ {
+  "match": "This is Doom, issue one",
+  "type": "cover3d",
+  "title": "DOOM #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "match": "I am Doom. And Doom is above all",
+  "type": "stamp",
+  "text": "I AM DOOM",
+  "atWord": "I"
+ },
+ {
+  "match": "six Lords of Darkness were drawn",
+  "type": "counter",
+  "from": 1,
+  "to": 6,
+  "label": "DARK LORDS",
+  "atWord": "six"
+ },
+ {
+  "match": "Five daggers, laid out on a slab",
+  "type": "counter",
+  "from": 0,
+  "to": 5,
+  "label": "SOUL DAGGERS",
+  "atWord": "Five"
+ },
+ {
+  "match": "expands that power tenfold",
+  "type": "counter",
+  "from": 1,
+  "to": 10,
+  "prefix": "\u00d7",
+  "label": "POWER",
+  "atWord": "tenfold"
+ },
+ {
+  "match": "Furve brings grim tidings",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "They call her",
+  "toX": 0.6
+ },
+ {
+  "match": "Sister Sorrow knows exactly what's at stake",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "And Doom's answer",
+  "fromX": 0.3,
+  "toX": 0.66
+ },
+ {
+  "match": "I'm not a pet",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "He's formidable"
+ },
+ {
+  "match": "I don't serve Mephisto. We have",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "I don't serve"
+ },
+ {
+  "match": "My figurative daughter has at last returned",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Speak"
+ },
+ {
+  "match": "And this, Doom cannot permit",
+  "type": "focus",
+  "x": 0.2,
+  "y": 0.45
+ },
+ {
+  "type": "action",
+  "shots": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76
+  ]
+ }
 ]

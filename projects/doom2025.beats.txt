@@ -16,7 +16,7 @@ p03@0.2,0.1,0.65,0.45 | push | [wry] Which, honestly, is the most Doom way possi
 p04@0,0,1,0.19 | cut | A visitor is shown in. Velice Furve, your grace.
 p04@0,0.2,1,0.19 | cut | Furve is one of Doom's spies. And Doom's private opinion of him? One of my lesser spies. And one of the more pathetic ones.
 p04@0,0.4,1,0.19 | push | Rise. And speak.
-p04@0,0.59,1,0.19 | cut | Furve brings grim tidings. A shadowy woman. Dark, powerful, and mysterious. They call her Sister Sorrow. She's traveling the world, collecting items of an exotic nature.
+p04@0,0.59,1,0.19 | swap | Furve brings grim tidings. A shadowy woman. Dark, powerful, and mysterious. They call her Sister Sorrow. She's traveling the world, collecting items of an exotic nature.
 p04@0,0.79,1,0.2 | cut | [dismissive] And Doom couldn't care less. You waste Doom's time, Furve. [beat] Until Furve says the magic word. Daggers. Of a most arcane design.
 
 p05@0,0,1,0.22 | push | Furve was bold enough to capture an image of one. And Doom recognizes it instantly. A soul dagger. I'd thought them lost to time.
@@ -60,7 +60,7 @@ p14@0,0.51,1,0.24 | push | [ominous] By feeding it.
 p14@0,0.76,1,0.24 | pan | With the blood of the ones who brought it forth. Each of them bled into it, with a dagger of their own.
 
 # --- SISTER SORROW ---
-p13@0,0.02,1,0.145 | cut | Back in Berlin, Sister Sorrow knows exactly what's at stake. The Forge has the power to change the world entire. [beat] And Doom's answer is pure Doom. For the means of such supremacy to be in anyone else's hands is an affront to the will of Doom.
+p13@0,0.02,1,0.145 | swap | Back in Berlin, Sister Sorrow knows exactly what's at stake. The Forge has the power to change the world entire. [beat] And Doom's answer is pure Doom. For the means of such supremacy to be in anyone else's hands is an affront to the will of Doom.
 p13@0,0.165,1,0.145 | push | One last time. Surrender the dagger... or your life.
 p13@0,0.31,1,0.145 | cut | Hardly a choice. [beat] I'm afraid... [beat] As you should be.
 p13@0.1,0.45,0.9,0.55 | pull | [dramatic] I'll have to decline. [beat] And Sister Sorrow drops the disguise. White face. Black tears. Dark magic crackling off her.
@@ -68,7 +68,7 @@ p13@0.1,0.45,0.9,0.55 | pull | [dramatic] I'll have to decline. [beat] And Siste
 p15@0,0,1,0.2 | push | And now it's a fight. Doom is throwing green energy, she's swinging a whip-like staff.
 p15@0,0.22,1,0.18 | cut | You're harder to kill than it first appeared. [beat] Almost impressive.
 p15@0,0.41,1,0.18 | pan | What master do you serve? He's trained you well. [beat] He didn't train me.
-p15@0,0.6,1,0.19 | cut | I'm not a pet. [beat] And I love the double captions here. He's formidable. She is... formidable. They're sizing each other up in real time.
+p15@0,0.6,1,0.19 | swap | I'm not a pet. [beat] And I love the double captions here. He's formidable. She is... formidable. They're sizing each other up in real time.
 p15@0,0.79,1,0.21 | push | [ominous] And then Doom feels something inside her magic. In her power, I sense his hand at work. The Lord of Darkness.
 
 # --- THE TRAITOR ---
@@ -91,7 +91,7 @@ p19@0,0.85,1,0.14 | push | Until time revealed to him the way to replenish the F
 
 # --- THE KING OF LIES ---
 p17@0,0.41,1,0.18 | pan | Back in Berlin, Doom names him. It's the King of Lies you serve.
-p17@0,0.6,1,0.19 | cut | Isn't it? [beat] I don't serve Mephisto. We have... an arrangement.
+p17@0,0.6,1,0.19 | swap | Isn't it? [beat] I don't serve Mephisto. We have... an arrangement.
 p17@0,0.79,1,0.21 | push | It serves me. [beat] And Doom's inner voice just says: She lies. It's so fitting that it's almost quaint.
 p20@0,0,1,0.26 | cut | And this, Doom cannot permit.
 p20@0,0.27,1,0.23 | push | [intense] Clarity redoubles my resolve.
@@ -106,7 +106,7 @@ p21@0,0.79,1,0.21 | push | She gathers what strength she has left, to cast anoth
 p22@0,0,1,1 | pull | [ominous] Home.
 
 p23@0,0,1,0.34 | push | Mephisto, on his throne of skulls. Sister Sorrow.
-p23@0,0.34,1,0.16 | cut | My figurative daughter has at last returned. Speak.
+p23@0,0.34,1,0.16 | swap | My figurative daughter has at last returned. Speak.
 p23@0,0.51,1,0.15 | cut | I have the dagger Blonsky was tasked to fill.
 p23@0,0.66,1,0.14 | cut | And the remaining daggers? [beat] I'll have them imminently.
 p23@0.2,0.8,0.8,0.2 | push | [menacing] At long last.

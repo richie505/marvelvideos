@@ -7,6 +7,7 @@ import {
   continueRender,
   delayRender,
   interpolate,
+  random,
   spring,
   useCurrentFrame,
   useVideoConfig,
@@ -15,6 +16,7 @@ import { LightLeak } from "@remotion/light-leaks";
 import { evolvePath } from "@remotion/paths";
 import { Star } from "@remotion/shapes";
 import { ThreeCanvas } from "@remotion/three";
+import { noise2D } from "@remotion/noise";
 import * as THREE from "three";
 
 export const FONT = "'Inter Display', 'Inter', 'Arial Black', sans-serif";
@@ -23,7 +25,9 @@ const RED = "#e3262d";
 export type Fx =
   | { type: "cover3d"; title: string; subtitle?: string }
   | { type: "counter"; from: number; to: number; prefix?: string; suffix?: string; label: string; at?: number }
-  | { type: "stamp"; text: string; at?: number };
+  | { type: "stamp"; text: string; at?: number }
+  | { type: "swap"; dir?: "ltr" | "rtl"; at?: number; fromX?: number; toX?: number }
+  | { type: "focus"; x: number; y: number };
 
 // ---------- Light leak burst at a section change ----------
 // dark lines get a deep red leak, hot lines a warm gold one
@@ -225,3 +229,79 @@ export const Stamp: React.FC<{ text: string; frames: number }> = ({ text, frames
   );
 };
 
+
+// ---------- Speed lines: streaks for whip transitions and shot/reverse-shot glides ----------
+export const SpeedLines: React.FC<{ frames: number; dir?: 1 | -1; seed?: number }> = ({ frames, dir = 1, seed = 0 }) => {
+  const frame = useCurrentFrame();
+  const { width: W, height: H } = useVideoConfig();
+  const env = interpolate(frame, [0, frames * 0.3, frames * 0.7, frames], [0, 1, 1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const lines = Array.from({ length: 34 }, (_, i) => {
+    const y = random(`y${seed}-${i}`) * H;
+    const len = 200 + random(`l${seed}-${i}`) * 700;
+    const speed = 90 + random(`s${seed}-${i}`) * 120;
+    const x0 = random(`x${seed}-${i}`) * (W + len) - len;
+    const x = dir === 1 ? ((x0 + frame * speed) % (W + len)) - len : W - (((x0 + frame * speed) % (W + len)) - len) - len;
+    const th = 1 + random(`t${seed}-${i}`) * 3;
+    return <rect key={i} x={x} y={y} width={len} height={th} fill="#fff" opacity={0.25 + 0.5 * random(`o${seed}-${i}`)} />;
+  });
+  return (
+    <AbsoluteFill style={{ opacity: env * 0.7, mixBlendMode: "screen", pointerEvents: "none" }}>
+      <svg width={W} height={H}>{lines}</svg>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- Embers rising: for Mephisto / Hell lines ----------
+export const Embers: React.FC<{ frames: number; seed: number }> = ({ frames, seed }) => {
+  const frame = useCurrentFrame();
+  const { width: W, height: H } = useVideoConfig();
+  const env = interpolate(frame, [0, 15, frames - 12, frames], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const dots = Array.from({ length: 40 }, (_, i) => {
+    const sp = 2 + random(`es${seed}-${i}`) * 5;
+    const y = H + 40 - ((random(`ey${seed}-${i}`) * (H + 80) + frame * sp) % (H + 80));
+    const x = random(`ex${seed}-${i}`) * W + noise2D(`ew${seed}-${i}`, frame / 40, 0) * 40;
+    const r = 2 + random(`er${seed}-${i}`) * 5;
+    const flick = 0.5 + 0.5 * noise2D(`ef${seed}-${i}`, frame / 6, 0);
+    return (
+      <div
+        key={i}
+        style={{
+          position: "absolute",
+          left: x,
+          top: y,
+          width: r * 2,
+          height: r * 2,
+          borderRadius: "50%",
+          background: "radial-gradient(circle, #fff3c0 0%, #ff8a1e 40%, rgba(255,60,0,0) 70%)",
+          opacity: flick,
+          boxShadow: `0 0 ${r * 3}px #ff5a00`,
+        }}
+      />
+    );
+  });
+  return <AbsoluteFill style={{ opacity: env * 0.8, mixBlendMode: "screen", pointerEvents: "none" }}>{dots}</AbsoluteFill>;
+};
+
+// ---------- Halftone dot flash on scene transitions ----------
+export const HalftoneFlash: React.FC<{ frames: number }> = ({ frames }) => {
+  const frame = useCurrentFrame();
+  const p = interpolate(frame, [0, frames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const op = interpolate(p, [0, 0.35, 1], [0, 0.55, 0]);
+  const size = interpolate(p, [0, 1], [26, 10]);
+  return (
+    <AbsoluteFill
+      style={{
+        pointerEvents: "none",
+        opacity: op,
+        mixBlendMode: "multiply",
+        backgroundImage: `radial-gradient(circle, #000 ${30 + 20 * (1 - p)}%, transparent ${32 + 20 * (1 - p)}%)`,
+        backgroundSize: `${size}px ${size}px`,
+        maskImage: `radial-gradient(circle at 50% 50%, transparent ${p * 60}%, #000 ${p * 60 + 25}%)`,
+        WebkitMaskImage: `radial-gradient(circle at 50% 50%, transparent ${p * 60}%, #000 ${p * 60 + 25}%)`,
+      }}
+    />
+  );
+};

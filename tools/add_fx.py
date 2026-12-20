@@ -5,7 +5,8 @@
              wps   - speaking pace of the line, words per second
              pause - seconds of silence before the line starts
              scene - true where a new scene ("# --- NAME ---" in the beats) starts; no title is shown
-             fx    - text overlays from fx.json: cover3d title, counter, stamp ({"match": narration words, ...})
+             fx    - from fx.json ({"match": narration words, "type": ...}): cover3d title, counter, stamp,
+                     swap (shot/reverse-shot: "dir" ltr|rtl, glide at "atPhrase"), focus (lock aim x,y)
 
 Usage: python3 tools/add_fx.py <beats.txt> <project dir with shots.json + voice.mp3> [--fx x.fx.json]
 """
@@ -53,7 +54,7 @@ if len(shots) != len(moods):
 
 norm = lambda t: re.sub(r"[^a-z0-9 ]", "", TAG.sub("", t.lower()))
 for i, (s, mood) in enumerate(zip(shots, moods)):
-    for k in ("section", "sectionStart", "sectionIndex", "fx", "scene"):
+    for k in ("section", "sectionStart", "sectionIndex", "fx", "scene", "action"):
         s.pop(k, None)
     if scene_starts[i] and i > 0:
         s["scene"] = True  # a new scene starts here: gets a wipe + light leak, never a title card
@@ -70,8 +71,18 @@ for i, (s, mood) in enumerate(zip(shots, moods)):
 
 if a.fx:
     for f in json.load(open(a.fx)):
+        if f.get("type") == "action":  # {"type": "action", "shots": [1-based shot numbers]}: fight runs get whips
+            for n in f["shots"]:
+                shots[n - 1]["action"] = True
+            continue
         f = dict(f); key = norm(f.pop("match"))
         hit = next(s for s in shots if key in norm(s["text"]))
+        if "atPhrase" in f:  # the moment this phrase starts, by its share of the line
+            words = norm(hit["text"]).split(); ph = norm(f.pop("atPhrase")).split()
+            i = next((k for k in range(len(words)) if words[k:k + len(ph)] == ph), None)
+            if i is None:
+                raise SystemExit(f"phrase not in line: {' '.join(ph)}")
+            f["at"] = round(i / max(1, len(words)) * (hit["end"] - hit["start"]), 2)
         if "atWord" in f:  # place the overlay where that word falls, by its share of the line
             words = norm(hit["text"]).split(); w = norm(f.pop("atWord")).split()[0]
             i = words.index(w) if w in words else 0

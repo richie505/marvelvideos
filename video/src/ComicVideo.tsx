@@ -11,7 +11,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { noise2D } from "@remotion/noise";
-import { Counter, Cover3D, Fx, LeakBurst, Stamp, wipeClip } from "./Fx";
+import { Counter, Cover3D, Embers, Fx, HalftoneFlash, LeakBurst, SpeedLines, Stamp, wipeClip } from "./Fx";
 
 export type Motion = "cut" | "push" | "pull" | "pan" | "hold" | "auto" | "swap";
 
@@ -28,6 +28,7 @@ export type Shot = {
   wps?: number; // speaking pace, words per second
   pause?: number; // seconds of silence before the line
   scene?: boolean; // a new scene starts here
+  action?: boolean; // part of a fight / action run: fast whip transitions
   focus?: [number, number]; // panel point to aim at (tools/focus.py): figures, faces, bubbles
   fx?: Fx[];
 };
@@ -139,9 +140,11 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
   const baseH = shot.height * cover;
   const overflow = Math.max(baseW / W, baseH / H);
   const motion = resolveMotion(shot, index, overflow, seconds);
-  const [fx, fy] = shot.focus ?? FOCUS[index % FOCUS.length];
+  const lock = shot.fx?.find((f) => f.type === "focus");
+  const [fx, fy] = lock && lock.type === "focus" ? [lock.x, lock.y] : (shot.focus ?? FOCUS[index % FOCUS.length]);
 
   let z = 1;
+  let blur = 0; // whip-pan motion blur during a swap glide
   let x: number;
   let y: number;
   const clampX = (v: number, iw: number) => Math.min(0, Math.max(W - iw, v));
@@ -150,16 +153,26 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
   if (motion === "swap") {
     // two characters facing off across a wide panel: shot / reverse-shot. Hold on the left
     // speaker for the first sentence, glide across as the second line starts, hold on the right one.
-    const words = shot.text.replace(/\[[^\]]*\]/g, "").trim().split(/\s+/);
-    const firstEnd = words.findIndex((w) => /[.?!]["”]?$/.test(w));
-    const split = firstEnd < 0 ? 0.5 : (firstEnd + 1) / words.length;
-    const at = split * frames;
-    const g = interpolate(frame, [at - 9, at + 9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+    const sw = shot.fx?.find((f) => f.type === "swap");
+    const opt = sw && sw.type === "swap" ? sw : undefined;
+    let at: number;
+    if (opt?.at !== undefined) at = opt.at * fps;
+    else {
+      const words = shot.text.replace(/\[[^\]]*\]/g, "").trim().split(/\s+/);
+      const firstEnd = words.findIndex((w) => /[.?!]["”]?$/.test(w));
+      at = (firstEnd < 0 ? 0.5 : (firstEnd + 1) / words.length) * frames;
+    }
+    const g0 = interpolate(frame, [at - 7, at + 7], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+    blur = 14 * Math.sin(Math.PI * g0);
+    const g = opt?.dir === "rtl" ? 1 - g0 : g0;
     z = 1 + 0.03 * t;
     const iw = baseW * z;
     const ih = baseH * z;
     const tall = baseH - H > baseW - W;
-    x = tall ? clampX(W / 2 - iw * fx, iw) : interpolate(g, [0, 1], [0, W - iw]);
+    // glide between two aimed points when given (panel x at screen centre), else edge to edge
+    const xa = opt?.fromX !== undefined ? clampX(W / 2 - iw * opt.fromX, iw) : 0;
+    const xb = opt?.toX !== undefined ? clampX(W / 2 - iw * opt.toX, iw) : W - iw;
+    x = tall ? clampX(W / 2 - iw * fx, iw) : opt?.dir === "rtl" ? interpolate(g0, [0, 1], [xb, xa]) : interpolate(g0, [0, 1], [xa, xb]);
     y = tall ? interpolate(g, [0, 1], [0, H - ih]) : clampY(H / 2 - ih * fy, ih);
   } else if (motion === "pan") {
     // slow travel along the long side, centred on the subject so it never slides out of frame
@@ -182,7 +195,14 @@ const Panel: React.FC<{ shot: Shot; index: number; frames: number; project: stri
     <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
       <Img
         src={src}
-        style={{ position: "absolute", left: x, top: y, width: baseW * z, height: baseH * z }}
+        style={{
+          position: "absolute",
+          left: x,
+          top: y,
+          width: baseW * z,
+          height: baseH * z,
+          filter: blur > 0.3 ? `blur(${blur}px)` : undefined,
+        }}
       />
     </AbsoluteFill>
   );
@@ -194,14 +214,15 @@ const WRY = new Set(["wry", "dismissive"]);
 const SOFT = new Set(["storyteller", "quietly", "serious"]);
 const isBig = (s: Shot) => HOT.has(s.mood ?? "") || DARK.has(s.mood ?? "");
 
-// How the shot comes in, from the narrator's pause before the line.
-type Trans = { kind: "cut" | "fade" | "wipe"; len: number };
-const transIn = (s: Shot, first: boolean): Trans => {
+// How the shot comes in: from the narrator's pause, the scene, the action and the tone.
+type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip"; len: number; dir?: 1 | -1 };
+const transIn = (s: Shot, first: boolean, index = 0, sceneNo = 0): Trans => {
   const p = s.pause ?? 0;
   if (first) return { kind: "cut", len: 0 };
-  if (s.scene) return { kind: "wipe", len: 14 };
+  if (s.scene) return [{ kind: "wipe", len: 14 }, { kind: "iris", len: 16 }, { kind: "zoom", len: 14 }][sceneNo % 3] as Trans;
+  if ((s.action || HOT.has(s.mood ?? "")) && p < 0.6) return { kind: "whip", len: 8, dir: index % 2 ? -1 : 1 };
   if (p < 0.2) return { kind: "cut", len: 0 };
-  if (p < 0.6) return { kind: "fade", len: 5 };
+  if (p < 0.6) return DARK.has(s.mood ?? "") ? { kind: "zoom", len: 10 } : { kind: "fade", len: 5 };
   return isBig(s) ? { kind: "wipe", len: 12 } : { kind: "fade", len: 12 };
 };
 
@@ -215,7 +236,8 @@ const ShotLayer: React.FC<{
   maxUpscale: number;
   fxOn: boolean;
   first: boolean;
-}> = ({ shot, index, frames, from, env, project, maxUpscale, fxOn, first }) => {
+  sceneNo: number;
+}> = ({ shot, index, frames, from, env, project, maxUpscale, fxOn, first, sceneNo }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const voice = env[Math.min(env.length - 1, from + frame)] ?? 0;
@@ -223,11 +245,17 @@ const ShotLayer: React.FC<{
   const cover = fxOn ? shot.fx?.find((f) => f.type === "cover3d") : undefined;
 
   let style: React.CSSProperties = {};
-  const tr = transIn(shot, first);
+  const tr = transIn(shot, first, index, sceneNo);
   if (fxOn && tr.kind !== "cut") {
     const p = interpolate(frame, [0, tr.len], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
-    if (tr.kind === "wipe") style = p < 1 ? { clipPath: wipeClip(p) } : {};
-    else style = { opacity: p };
+    if (p < 1) {
+      if (tr.kind === "wipe") style = { clipPath: wipeClip(p) };
+      else if (tr.kind === "iris") style = { clipPath: `circle(${p * 80}% at 50% 50%)` };
+      else if (tr.kind === "zoom") style = { opacity: p, transform: `scale(${1.25 - 0.25 * p})`, filter: `blur(${(1 - p) * 10}px)` };
+      else if (tr.kind === "whip")
+        style = { transform: `translateX(${(1 - p) * 100 * (tr.dir ?? 1)}%)`, filter: `blur(${(1 - p) * 18}px)` };
+      else style = { opacity: p };
+    }
   }
 
   if (cover) {
@@ -317,6 +345,10 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
     return { from, frames: Math.max(1, to - from) };
   });
 
+  // scene number for each shot (picks the scene transition style)
+  const sceneNo: number[] = [];
+  data.shots.forEach((s, i) => sceneNo.push((i ? sceneNo[i - 1] : 0) + (s.scene ? 1 : 0)));
+
   // light leaks only on the narrator's big beats (hot or dark lines after a real pause), never too often
   const leaks: number[] = [];
   if (fx)
@@ -331,7 +363,7 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
         {data.shots.map((shot, i) => {
           const { from, frames } = spans[i];
           const last = i === data.shots.length - 1;
-          const tail = fx && !last ? transIn(data.shots[i + 1], false).len : 0;
+          const tail = fx && !last ? transIn(data.shots[i + 1], false, i + 1, sceneNo[i + 1]).len : 0;
           return (
             <Sequence key={i} from={from} durationInFrames={frames + tail} layout="none">
               <ShotLayer
@@ -344,6 +376,7 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
                 maxUpscale={maxUpscale}
                 fxOn={fx}
                 first={i === 0}
+                sceneNo={sceneNo[i]}
               />
             </Sequence>
           );
@@ -352,7 +385,7 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
         {fx
           ? data.shots.map((shot, i) =>
               (shot.fx ?? []).map((f, j) => {
-                if (f.type === "cover3d") return null;
+                if (f.type !== "counter" && f.type !== "stamp") return null;
                 const { from, frames } = spans[i];
                 const at = from + Math.round((f.at ?? 0.2) * fps);
                 const len = Math.min(Math.round(fps * 4), Math.max(Math.round(fps * 2.4), frames - (at - from)));
@@ -363,6 +396,41 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
                 );
               }),
             )
+          : null}
+        {fx
+          ? data.shots.map((shot, i) => {
+              const { from, frames } = spans[i];
+              const out: React.ReactNode[] = [];
+              const tr = transIn(shot, i === 0, i, sceneNo[i]);
+              if (tr.kind === "whip")
+                out.push(
+                  <Sequence key={`sl${i}`} from={from} durationInFrames={12} layout="none">
+                    <SpeedLines frames={12} dir={tr.dir} seed={i} />
+                  </Sequence>,
+                );
+              if (shot.scene)
+                out.push(
+                  <Sequence key={`ht${i}`} from={from} durationInFrames={18} layout="none">
+                    <HalftoneFlash frames={18} />
+                  </Sequence>,
+                );
+              const sw = shot.fx?.find((f) => f.type === "swap");
+              if (shot.motion === "swap") {
+                const at = sw && sw.type === "swap" && sw.at !== undefined ? Math.round(sw.at * fps) : Math.round(frames / 2);
+                out.push(
+                  <Sequence key={`sw${i}`} from={from + Math.max(0, at - 8)} durationInFrames={16} layout="none">
+                    <SpeedLines frames={16} dir={sw && sw.type === "swap" && sw.dir === "rtl" ? 1 : -1} seed={i + 500} />
+                  </Sequence>,
+                );
+              }
+              if (DARK.has(shot.mood ?? ""))
+                out.push(
+                  <Sequence key={`em${i}`} from={from} durationInFrames={frames} layout="none">
+                    <Embers frames={frames} seed={i} />
+                  </Sequence>,
+                );
+              return out;
+            })
           : null}
         {leaks.map((i) => (
           <Sequence key={`leak${i}`} from={Math.max(0, spans[i].from - 12)} durationInFrames={40} layout="none">
