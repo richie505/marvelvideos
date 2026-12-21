@@ -15,7 +15,7 @@ light leak), music added with add_music.py --duck --volume 0.09.
 
 Full video: https://www.youtube.com/watch?v=iTUodt3KlQQ
 
-## YouTube (draft, waiting for the user's approval)
+## YouTube (titles, descriptions, tags applied via vidIQ 2026-12-21)
 
 Common tags: Doctor Doom, Victor Von Doom, Mephisto, Sister Sorrow, Doom 2025, Bring On the Bad Guys, Marc Guggenheim, Stefano Raffaele, Marvel Comics, Doctor Doom Comics, Marvel Comics Explained, Comics Explained, Marvel Shorts
 
