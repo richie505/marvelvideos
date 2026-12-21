@@ -217,13 +217,13 @@ const SOFT = new Set(["storyteller", "quietly", "serious"]);
 const isBig = (s: Shot) => HOT.has(s.mood ?? "") || DARK.has(s.mood ?? "");
 
 // How the shot comes in: from the narrator's pause, the scene, the action and the tone.
-type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip" | "rewind" | "flick"; len: number; dir?: 1 | -1 };
+type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip" | "rewind"; len: number; dir?: 1 | -1 };
 const transIn = (s: Shot, first: boolean, index = 0, sceneNo = 0): Trans => {
   const p = s.pause ?? 0;
   if (first) return { kind: "cut", len: 0 };
   if (s.recapEdge === "in") return { kind: "rewind", len: 14, dir: -1 };
   if (s.recapEdge === "out") return { kind: "rewind", len: 12, dir: 1 };
-  if (s.recap) return { kind: "flick", len: 7 };
+  if (s.recap) return { kind: "fade", len: 10 };
   if (s.scene) return [{ kind: "wipe", len: 14 }, { kind: "iris", len: 16 }, { kind: "zoom", len: 14 }][sceneNo % 3] as Trans;
   if ((s.action || HOT.has(s.mood ?? "")) && p < 0.6) return { kind: "whip", len: 8, dir: index % 2 ? -1 : 1 };
   if (p < 0.2) return { kind: "cut", len: 0 };
@@ -262,8 +262,6 @@ const ShotLayer: React.FC<{
           transform: `translateX(${(1 - p) * 60 * (tr.dir ?? 1)}%) skewX(${(1 - p) * 14 * (tr.dir ?? 1)}deg)`,
           filter: `blur(${(1 - p) * 14}px) hue-rotate(${(1 - p) * 90}deg)`,
         };
-      else if (tr.kind === "flick")
-        style = { opacity: Math.floor(frame / 2) % 2 ? p : p * 0.4, transform: `translateY(${(1 - p) * -6}%)` };
       else if (tr.kind === "whip")
         style = { transform: `translateX(${(1 - p) * 100 * (tr.dir ?? 1)}%)`, filter: `blur(${(1 - p) * 18}px)` };
       else style = { opacity: p };

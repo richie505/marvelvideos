@@ -306,29 +306,22 @@ export const HalftoneFlash: React.FC<{ frames: number }> = ({ frames }) => {
   );
 };
 
-// ---------- Flashback (recap of earlier issues): old-film grade, grain, scratches, flicker ----------
+// ---------- Flashback (recap of earlier issues): steady old-film grade, grain and vignette ----------
+// No per-frame randomness here: brightness, grain and scratches that change every frame read as flicker.
 export const FilmLook: React.FC<{ seed?: number }> = ({ seed = 0 }) => {
   const frame = useCurrentFrame();
-  const flicker = 0.06 + 0.05 * random(`fl${seed}-${frame}`);
-  const scratches = [0, 1, 2].map((k) => {
-    const life = Math.floor((frame + k * 7) / 9);
-    const show = random(`sc${seed}-${k}-${life}`) > 0.45;
-    const x = random(`sx${seed}-${k}-${life}`) * 100;
-    return show ? (
-      <div key={k} style={{ position: "absolute", left: `${x}%`, top: 0, bottom: 0, width: 2, background: "rgba(255,245,220,0.35)" }} />
-    ) : null;
-  });
+  const drift = (frame * 0.4) % 200; // grain slides slowly instead of re-rolling each frame
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <AbsoluteFill style={{ backgroundColor: "#3a2410", mixBlendMode: "soft-light", opacity: 0.45 }} />
-      <svg width="100%" height="100%" style={{ position: "absolute", opacity: 0.22, mixBlendMode: "overlay" }}>
+      <svg width="100%" height="100%" style={{ position: "absolute", opacity: 0.12, mixBlendMode: "overlay" }}>
         <filter id={`grain${seed}`}>
-          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={(frame % 24) + seed} />
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={seed} />
+          <feOffset dx={drift} dy={drift * 0.6} />
         </filter>
         <rect width="100%" height="100%" filter={`url(#grain${seed})`} />
       </svg>
-      {scratches}
-      <AbsoluteFill style={{ backgroundColor: "#000", opacity: flicker }} />
+      <AbsoluteFill style={{ backgroundColor: "#000", opacity: 0.06 }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(20,10,0,0.75) 100%)" }} />
     </AbsoluteFill>
   );
@@ -360,7 +353,7 @@ export const RewindFx: React.FC<{ frames: number; forward?: boolean }> = ({ fram
       <div
         style={{
           position: "absolute", left: 70, top: 60, fontFamily: "Arial Black, sans-serif", fontSize: 92, color: "#fff",
-          textShadow: "-5px 0 rgba(255,0,60,0.8), 5px 0 rgba(0,200,255,0.8)", opacity: Math.floor(frame / 4) % 2 ? 1 : 0.55,
+          textShadow: "-5px 0 rgba(255,0,60,0.8), 5px 0 rgba(0,200,255,0.8)", opacity: 1,
         }}
       >
         {glyph}
