@@ -1,0 +1,159 @@
+# ABOMINATION #1 (2025) "Bring On the Bad Guys" - "Well of Ages" by Phillip Kennedy Johnson, pencils Sergio Davila,
+# inks Aure Jimenez, colors Arif Prianto. Backup "Deal With the Devil" by Marc Guggenheim, Michael Sta. Maria, Dono Sanchez-Almara.
+# Page images: pages/ab2025_hd/pNN.png. shot | motion | narration   (blank line = new paragraph / new voice take)
+# Motion-graphics overlays are keyed to narration in projects/ab2025.fx.json.
+
+# --- HOOK ---
+p21@0,0.387,1,0.229 | push | [ominous] Wakanda pulled the Abomination out of a hole and promised him his freedom.
+p22@0.03,0.028,0.46,0.558 | cut | [serious] By the end of this issue, the woman who made that promise is dead. And the whole mission was his plan from the start.
+p01@0,0,1,1 | pan | This is Abomination, issue one, from twenty twenty-five. Written by Phillip Kennedy Johnson, with art by Sergio Davila. It's part three of Marvel's Bring On the Bad Guys event, right after Doom and Green Goblin.
+p02@0.08,0.43,0.84,0.12 | push | Quick recap. Mephisto wants the Soul Forge, an artifact that can control every soul on Earth. To power it, he needs the souls of descendants of an ancient cult called the Lords of Darkness. And he's collecting them through villains who owe him.
+p06@0,0,0.75,0.784 | pull | [wry] Back in Doom, Emil Blonsky was one of those villains. He was handed a dagger to fill. Let's see how he fills it.
+
+# --- THE WELL ---
+p03@0,0,1,0.342 | pan | [storyteller] Wakanda. Ninety kilometers from the capital. An archaeological dig, at sunset.
+p03@0.03,0.357,0.93,0.22 | push | A professor and his university students are about to pack up for the night. Not yet. One more hour on this corner.
+p03@0.03,0.589,0.93,0.195 | cut | Then one of them spots a light. Out in the trees. Outside their permit zone.
+p03@0.03,0.795,0.93,0.182 | pan | [wry] Their first guess is a rival dig crew. Somebody leaked to the press.
+
+p04@0,0.028,1,0.358 | push | [ominous] It's not a rival crew. It's ruins. Much older than anything on their site. Skeletons in the dirt, still holding sword blades.
+p04@0.04,0.396,0.33,0.578 | push | And in the middle of it all, a stone well. Glowing from the bottom.
+p04@0.40,0.396,0.29,0.578 | cut | Were these warriors buried guarding the well? Whoever's down there, come up!
+p04@0.71,0.396,0.26,0.578 | push | [whispering] And a voice answers from below. Come down, beloved. Drink. Drink from the Well of Akashinga.
+
+# --- THE DEAL ---
+p05@0.04,0.029,0.65,0.41 | pan | [storyteller] Three days later. A nameless prison, two hundred meters below the Wakandan capital.
+p05@0.70,0.029,0.27,0.559 | push | A guard escorts a young woman with glasses and a tablet. She's an intelligence analyst. She mostly analyzes threats from Europe.
+p05@0.04,0.45,0.65,0.136 | cut | [nervous] And she has no idea why she was picked for this. But I will honor Wakanda as best I can.
+p05@0.04,0.60,0.47,0.377 | swap | Do not speak to it more than is necessary. It will only try to confuse or frighten you.
+p05@0.53,0.60,0.44,0.377 | push | [nervous] So. Ahem.
+
+p06@0,0,0.75,0.784 | push | [ominous] Behind a wall of red lasers... the Abomination.
+p06@0.74,0.227,0.2,0.557 | cut | Good morning, Mister Blonsky. My name is Akeyo Mokinyo. My department coordinates with the Dora Milaje. Your request to be sent home to Croatia was denied yesterday.
+p06@0.04,0.793,0.92,0.184 | push | [serious] But due to new circumstances, I have been given authority to offer you a deal.
+
+p07@0.04,0.029,0.32,0.515 | cut | [gruff] And Blonsky skips straight to the point. How big is it?
+p07@0.37,0.029,0.30,0.515 | push | Before I turned into this, I was a spy. A good one. But Wakanda already has spies. You don't need me for that.
+p07@0.04,0.553,0.92,0.21 | pan | [gruff] Wakanda's got plenty of trained killers on payroll. Unless you need some kind of superhuman situation dealt with. So I'll ask again. What happened? And how big is the thing you want dead?
+p07@0.04,0.772,0.92,0.205 | push | [serious] We're still trying to learn the answers to those questions. But the incident happened three days ago.
+
+p08@0.04,0.028,0.92,0.218 | pan | [storyteller] The students from the dig disappeared. They thought they'd found the ruins of a lost settlement that vanished centuries ago.
+p08@0.04,0.258,0.92,0.219 | push | Local police went to investigate. They found the dig site and the vehicles, but no students. And the officers didn't come back either.
+p08@0.04,0.489,0.92,0.193 | pan | [ominous] Since yesterday, people from nearby towns have been seen walking toward the dig site, from every direction. None of them have come back.
+p08@0.04,0.694,0.92,0.28 | push | Today, two members of the Dora Milaje went missing. Which brings me...
+p09@0.04,0,0.93,0.137 | cut | [menacing] To you, Mister Blonsky.
+
+p09@0.04,0.146,0.92,0.223 | pan | Satellite images show something buried much deeper, near the ruins. Maybe a shrine. Maybe a well.
+p09@0.04,0.396,0.92,0.157 | push | [serious] And Mokinyo doesn't think the students were the ones who found it. I'm not sure it was them who did.
+p09@0.04,0.564,0.35,0.41 | swap | We'd like you to investigate, Mister Blonsky. If you succeed, I've been given authority to grant your freedom. [beat] Don't talk down to me, kid. As soon as I finish the mission, you'll throw me in an even deeper hole.
+p09@0.39,0.564,0.30,0.41 | push | And she doesn't deny it. You're right. My superiors do intend to betray you.
+p09@0.67,0.564,0.30,0.41 | push | [earnest] But I am the one they chose for this mission. And even if you are a so-called bad guy... I am not. If you help us, Emil, you will have your freedom.
+
+# --- THE DROP ---
+p10@0,0,0.32,0.36 | pan | I swear it.
+p10@0.33,0.023,0.64,0.337 | push | So they load him onto a Wakandan aircraft. Thirty seconds from the drop zone. Mokinyo will hear everything through his earpiece.
+p10@0.04,0.366,0.92,0.136 | swap | Thank you for doing this, Emil. [beat] How'd you even get this assignment, kid?
+p10@0.04,0.511,0.92,0.246 | pan | [gruff] You're not Dora Milaje. Not even a field agent. You're just an analyst. And the old men you trust put you in a room with a monster that could've killed you at any moment.
+p10@0.04,0.769,0.45,0.205 | push | [menacing] I don't want to tell you how to do your job... but maybe you should reassess your loyalties.
+p10@0.51,0.769,0.46,0.205 | cut | Click. She straps in, and says nothing.
+
+p11@0.04,0,0.24,0.42 | cut | The drop zone is just below, to the north. Toward the road. Copy.
+p11@0.1,0.04,0.6,0.9 | push | [dramatic] And Blonsky drops straight onto the ruins. I said north! Those ruins are priceless!
+p11@0.5,0.1,0.5,0.9 | pan | [wry] Boom. Don't tell me how to drive.
+
+p12@0.02,0.02,0.2,0.445 | cut | [dramatic] He smashes right through the ground, into an underground river.
+p12@0.24,0.023,0.73,0.244 | push | Mokinyo? You still reading me up there? There's a cave. I think I see...
+p12@0.28,0.255,0.35,0.108 | cut | [whispering] Drink.
+p12@0.04,0.342,0.96,0.658 | push | [ominous] And crawling out of the water... is what's left of a person. Drink, stranger. Drink.
+
+p13@0.04,0.028,0.21,0.35 | cut | [shocked] What the hell are you?
+p13@0.28,0.028,0.68,0.35 | pan | Is he not beautiful? They are only newly reborn. The cave is full of them. The missing students. The police. The villagers. Twisted into roots and rot.
+p13@0.04,0.387,0.92,0.139 | push | [whispering] Things of flower and soil and flowing water. With eyes that reach into the river, and even unto the sea.
+p13@0.04,0.535,0.2,0.442 | cut | I am all around you. I am in the water now, and the soil. Men named me Akashinga. The Brave One. I was a mighty sorcerer.
+p13@0.25,0.535,0.72,0.442 | push | [storyteller] But I was mortal, and grew frail. A rival convinced my people I was a fraud. And my rival and his sons came in the night, and drowned me in the well.
+
+# --- AKASHINGA ---
+p14@0,0.1,0.55,0.8 | push | [menacing] But I was no charlatan.
+p14@0.45,0,0.55,0.6 | cut | [gruff] I know who you are, old man. I know whose grandson you are. And someone's been looking for you.
+p14@0.73,0.586,0.22,0.322 | push | [dramatic] To join my flock? To learn the secrets of the arcane? [beat] Crack. No.
+p15@0.04,0,0.92,0.408 | push | [intense] It's your soul he needs.
+p15@0.04,0.417,0.92,0.244 | pan | But no offense... there's nothing human left in you.
+p15@0.03,0.673,0.33,0.30 | cut | [dramatic] A giant snake sinks its fangs into his shoulder.
+p15@0.37,0.673,0.60,0.30 | push | [menacing] Human? It was humans who did this to me.
+
+p16@0.04,0.026,0.44,0.948 | push | Who sent my mind wriggling into the mud. Seeking purchase among the grubs and beetles and snakes and sightless things.
+p16@0.49,0.27,0.48,0.244 | cut | [menacing] I paid them back for their humanity. Not just my murderers. All my people, who failed to save an old man asleep in his bed.
+p16@0.49,0.526,0.48,0.268 | push | Humanity is no great prize, warrior.
+p16@0.49,0.803,0.48,0.171 | pan | [whispering] My flock is more beautiful than ever they were in life.
+
+p17@0.03,0.023,0.30,0.415 | cut | [gruff] Don't explain yourself to me, old man. I don't judge you.
+p17@0.35,0.023,0.31,0.415 | push | It sounds like your tribe betrayed you.
+p17@0.68,0.023,0.29,0.415 | cut | You found a way to survive, and you punished them for it. For what looks like forever.
+p17@0.04,0.45,0.92,0.13 | pan | [gruff] I would've done the same.
+p17@0,0.58,1,0.42 | push | [menacing] Hell. I have.
+
+p18@0.03,0.029,0.30,0.569 | push | [gruff] I just have a job to do, that's all.
+p18@0.35,0.029,0.30,0.569 | cut | [pleading] Wait. Wait, warrior. Mercy.
+p18@0.67,0.029,0.30,0.569 | push | As you say, we are alike. Unlike our fellows, but like one another. We... [beat] Yeah. Sorry, old man.
+p18@0,0.6,1,0.4 | push | [intense] And he tears Akashinga apart. That's just one more reason to put you out of your misery.
+
+# --- THE SURVIVORS ---
+p19@0.04,0.022,0.92,0.44 | pan | [dramatic] With Akashinga dead, the cave starts to come down. And the people he changed are still down there. Save us! Please, save us!
+p19@0.04,0.474,0.92,0.223 | push | He changed us, but... we're still alive!
+p19@0.04,0.706,0.92,0.268 | push | [menacing] And Blonsky just grins. Are you?
+
+p20@0.04,0.028,0.92,0.257 | pan | [storyteller] Up top, Mokinyo's aircraft lands in the dust. And the ruins are gone. Oh my God.
+p20@0.04,0.294,0.54,0.259 | swap | Blonsky! What happened? Where are all the missing people? [beat] I thought you were in intelligence.
+p20@0.60,0.294,0.36,0.259 | cut | [gruff] Where do you think?
+p20@0.04,0.564,0.70,0.41 | push | You just left them to... [beat] Did you think you had Black Panther in that cell? If you wanted lives saved and kids tucked in, you could've brought back your exiled king. But that's not what you did.
+p20@0.76,0.564,0.20,0.41 | push | [menacing] To quote my favorite African proverb. You knew what I was when you picked me up.
+
+p21@0.04,0.023,0.92,0.207 | pan | [wry] Which is not an African proverb. It's the scorpion and the frog. And it lands exactly how you think.
+p21@0.04,0.023,0.92,0.207 | hold | [nervous] Mokinyo pulls a gun. Keep away from me. [beat] Still gonna keep your promise and let me go? You're the good guy, right?
+p21@0.04,0.243,0.92,0.135 | push | [menacing] I warned you, Agent Mokinyo. Should've walked away. Why do you think you pulled this assignment?
+p21@0.04,0.387,0.92,0.229 | push | [gruff] Told you, girl. I used to be a spy. I've still got leverage in every intel outfit on Earth. I cashed in my last Wakandan favor to get that well dug up... and to get you on that helicopter.
+p21@0.04,0.628,0.92,0.132 | push | [menacing] I owe Mephisto a soul. And the thing I killed down there wasn't human enough for his purposes. But he had brothers, and sisters, and children. And those children had children of their own.
+p21@0.04,0.769,0.92,0.205 | cut | [dramatic] Leading at last... Whap.
+
+p22@0.03,0.028,0.46,0.558 | push | [intense] To you. Thock. The dagger goes into her chest.
+p22@0.51,0.028,0.46,0.272 | cut | [grim] Thank you, Analyst Mokinyo.
+p22@0.51,0.309,0.46,0.277 | push | I know a life and a soul aren't things anyone wants to lose...
+p22@0.04,0.595,0.92,0.382 | pull | [grim] But I promise, they'll be put to good use.
+
+# --- DEAL WITH THE DEVIL ---
+p23@0,0,0.5,0.697 | push | [storyteller] And then the backup. Deal With the Devil, by Marc Guggenheim and Michael Sta. Maria. It picks up right where Green Goblin's backup ended. With Sorana, praying for her father.
+p23@0.5,0.023,0.46,0.22 | cut | There is an old saying. Speak of the Devil, and he shall appear. Rise, my child. [beat] What the hell? [beat] Actually, hell is more of a where.
+p23@0.5,0.252,0.46,0.238 | push | [menacing] I am known as Mephisto. And you are Sorana, I believe. You prayed to me, remember?
+p23@0.5,0.495,0.46,0.199 | cut | [defiant] I was not praying to you. [beat] I should have run. I should have fled from his forked tongue, as far and fast as my legs could take me.
+p23@0.04,0.706,0.92,0.271 | push | [menacing] But I didn't. Pity. I'd come to offer help. I can see your father released from prison.
+
+p24@0.03,0.023,0.23,0.373 | cut | How?
+p24@0.28,0.023,0.40,0.373 | pan | [menacing] The simplest of bargains. We would do favors for each other. As though friends. But the clock's ticking. Daddy is set to meet the guillotine at dawn.
+p24@0.69,0.023,0.28,0.373 | push | And if you freed him... what would I owe you? [beat] Oh, my dear, sweet child.
+p24@0,0.402,0.7,0.598 | push | [menacing] Everything, of course. But your father would be freed from prison, and spared the guillotine. [beat] And that was all I cared about.
+p24@0.7,0.571,0.27,0.429 | push | [somber] She was young. She had no way of knowing that by accepting, she was handing herself over to him completely. To be transformed...
+
+p25@0,0,0.5,1 | push | [ominous] Into something else. Something that does not feel. Does not love. Does not age. Something that only schemes and hunts in service of her master.
+p25@0.36,0.023,0.61,0.454 | pan | The tormented souls in Hell began to whisper a name. But it wasn't her name. It was the name of the thing she'd become.
+p25@0.4,0.484,0.57,0.159 | push | [intense] Sister Sorrow.
+p25@0.4,0.652,0.57,0.325 | pan | [somber] Sorana died that terrible night. The night she made a literal deal with the devil.
+
+p26@0.03,0.023,0.47,0.295 | push | [warm] And Mephisto kept his word. It's a miracle! The magistrate said he had a change of heart!
+p26@0.52,0.023,0.45,0.295 | pan | It was the most joyful moment of her life...
+p26@0.04,0.33,0.92,0.214 | push | [somber] And the last joyful one. Seems a storm is coming.
+p26@0.04,0.556,0.92,0.444 | pan | We should get back to the village before it reaches us. And so they ran. Joy speeded their steps.
+
+p27@0,0,1,0.595 | push | [intense] Kerrack. Lightning. Father!
+p27@0.04,0.495,0.49,0.223 | pan | [somber] Her father couldn't outrun his fate. The devil always gets his due.
+p27@0.55,0.495,0.42,0.223 | push | I'd prayed for my father's freedom. Not his life.
+p27@0.04,0.733,0.45,0.241 | swap | [mocking] Oh, look at that. That's unfortunate. Struck by lightning. I mean, what could be the odds?
+p27@0.50,0.733,0.47,0.241 | push | [menacing] At any rate... it's time to go. We have much to do, you and I.
+
+# --- THE BREAKDOWN ---
+p28@0,0,0.75,1 | push | To be continued, in Bring On the Bad Guys: Loki, issue one.
+p22@0.04,0.595,0.92,0.382 | pan | So, where does that leave the event? In Doom, Blonsky was handed a dagger to fill. Now it's full. Mokinyo comes from Akashinga's bloodline, the bloodline Mephisto needs. Blonsky didn't stumble onto her. He set the whole thing up.
+p10@0.04,0.511,0.92,0.246 | cut | [serious] And that's the real twist of this issue. The deal Wakanda offered was never the real deal. Blonsky was running his own mission the entire time, and he even warned her. Reassess your loyalties.
+p18@0,0.6,1,0.4 | push | And Akashinga is a great mirror for him. Two monsters, both betrayed by the people around them. Blonsky says he doesn't judge him. Then kills him anyway. Because it's just a job.
+p27@0.04,0.495,0.49,0.223 | cut | [somber] And the backup finally finishes Sister Sorrow's origin. Mephisto freed her father exactly like he promised. And then let the lightning take him. Freedom, not life. The devil always gets his due.
+
+p06@0,0,0.75,0.784 | push | Let me know in the comments. Did Mokinyo ever stand a chance? Or was she dead the moment she walked into that cell? [beat] And if you missed them, my videos on Doom and Green Goblin are on the channel. Loki is next. I'll see you there.

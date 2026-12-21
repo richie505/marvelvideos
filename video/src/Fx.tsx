@@ -132,7 +132,7 @@ export const Cover3D: React.FC<{ src: string; width: number; height: number; tit
           transform: `translateY(${(1 - textIn) * 40}px)`,
         }}
       >
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 130, color: "#fff", lineHeight: 1, textShadow: "0 8px 30px #000" }}>
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: Math.min(130, Math.round(1040 / Math.max(...title.split(" ").map((w) => w.length)))), color: "#fff", lineHeight: 1, textShadow: "0 8px 30px #000" }}>
           {title}
         </div>
         <svg width={660} height={18} style={{ display: "block", margin: "10px 0" }}>

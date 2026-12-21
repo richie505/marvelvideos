@@ -1,0 +1,145 @@
+[
+ {
+  "match": "This is Abomination, issue one",
+  "type": "cover3d",
+  "title": "ABOMINATION #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "match": "Ninety kilometers from the capital",
+  "type": "counter",
+  "from": 0,
+  "to": 90,
+  "prefix": "",
+  "label": "KM FROM THE CAPITAL",
+  "atWord": "Ninety"
+ },
+ {
+  "match": "A nameless prison, two hundred meters",
+  "type": "counter",
+  "from": 0,
+  "to": 200,
+  "prefix": "\u2212",
+  "label": "METERS BELOW",
+  "atWord": "two"
+ },
+ {
+  "match": "Do not speak to it more than",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Do not speak"
+ },
+ {
+  "match": "We'd like you to investigate",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Don't talk down"
+ },
+ {
+  "match": "Thank you for doing this, Emil",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "How'd you even"
+ },
+ {
+  "match": "Thirty seconds from the drop zone",
+  "type": "counter",
+  "from": 0,
+  "to": 30,
+  "prefix": "",
+  "label": "SECONDS TO DROP",
+  "atWord": "Thirty"
+ },
+ {
+  "match": "Boom. Don't tell me",
+  "type": "stamp",
+  "text": "BOOM",
+  "atWord": "Boom"
+ },
+ {
+  "match": "Men named me Akashinga",
+  "type": "stamp",
+  "text": "THE BRAVE ONE",
+  "atWord": "Brave"
+ },
+ {
+  "match": "Crack. No.",
+  "type": "stamp",
+  "text": "CRACK",
+  "atWord": "Crack"
+ },
+ {
+  "match": "I would've done the same",
+  "type": "stamp",
+  "text": "I DON'T JUDGE YOU",
+  "atWord": "would've"
+ },
+ {
+  "match": "And Blonsky just grins. Are you?",
+  "type": "stamp",
+  "text": "ARE YOU?",
+  "atWord": "Are"
+ },
+ {
+  "match": "Blonsky! What happened?",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "I thought you were"
+ },
+ {
+  "match": "You knew what I was when you picked me up",
+  "type": "stamp",
+  "text": "YOU KNEW WHAT I WAS",
+  "atWord": "knew"
+ },
+ {
+  "match": "To you. Thock.",
+  "type": "stamp",
+  "text": "THOCK",
+  "atWord": "Thock"
+ },
+ {
+  "match": "Sister Sorrow.",
+  "type": "stamp",
+  "text": "SISTER SORROW",
+  "atWord": "Sister"
+ },
+ {
+  "match": "Kerrack. Lightning.",
+  "type": "stamp",
+  "text": "KERRACK",
+  "atWord": "Kerrack"
+ },
+ {
+  "match": "Oh, look at that",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Oh, look"
+ },
+ {
+  "type": "action",
+  "shots": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76
+  ]
+ }
+]
