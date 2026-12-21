@@ -1,0 +1,166 @@
+# GREEN GOBLIN #1 (2025) "Bring On the Bad Guys" - "Neither Body Nor Mind" by Ethan S. Parker & Griffin Sheridan,
+# art Matteo Della Fonte, colors Mattia Iacono. Backup "The Secret Origin of Sister Sorrow" by Marc Guggenheim & Michael Sta. Maria.
+# Page images: pages/gg2025_hd/pNN.png. shot | motion | narration   (blank line = new paragraph / new voice take)
+# Motion-graphics overlays are keyed to narration in projects/gg2025.fx.json.
+
+# --- HOOK ---
+p10@0.05,0.05,0.9,0.6 | push | [ominous] Before Norman Osborn ever put on the mask... he already owed the Devil a life.
+p04@0,0.79,1,0.2 | cut | [serious] Not his own life. A stranger's. And this issue is the night Mephisto comes to collect.
+p01@0,0,1,1 | pan | This is Green Goblin, issue one, from twenty twenty-five. Written by Ethan Parker and Griffin Sheridan, with art by Matteo Della Fonte. It's part two of Marvel's Bring On the Bad Guys event, picking up right where Doom left off.
+p02@0.2,0.38,0.62,0.18 | push | Quick recap. Mephisto wants the Soul Forge, an artifact that can control every soul on Earth. To power it, he needs souls. And he's calling in his debts from villains all across Marvel history.
+p10@0,0,1,1 | pull | [wry] Tonight, it's Norman's turn. Let's get into it.
+
+# --- THE DEAL ---
+p03@0,0.02,1,0.3 | pan | [storyteller] Years ago. A dark bedroom. A small boy, asleep. And a voice in the dark, talking to his father.
+p03@0,0.33,1,0.2 | push | Things will start to change for you, Norman. Your fortunes will turn around. And everything you ever wanted will be yours.
+p03@0,0.54,1,0.21 | cut | You're going to be my finest deal in a millennium. My legacy, made flesh.
+p03@0,0.76,1,0.21 | push | [ominous] And all it will cost you... is your firstborn son.
+p04@0,0.02,1,0.32 | swap | [menacing] Well. That... and one little favor. [beat] I'm listening.
+
+p04@0.02,0.35,0.3,0.42 | push | Mephisto explains the fine print. Harry's soul pays for one half of the deal. But the contract is twofold. Norman owes an offering of the flesh as well.
+p04@0.68,0.35,0.3,0.42 | push | [menacing] One day, Mephisto will call on him to make a sacrifice in his name. Your only son... and the death of a stranger.
+p04@0,0.79,1,0.2 | pan | They shake on it. And Mephisto asks one last question. Have you ever taken a life, Norman Osborn?
+p04@0.5,0.79,0.5,0.2 | cut | [wry] I'm a businessman. I've destroyed more lives than I can count.
+p04@0,0.79,1,0.2 | hold | If you read Nick Spencer's Amazing Spider-Man, you already know Norman sold Harry's soul to Mephisto. This is the first time we actually see the deal being made. And that second clause, the stranger, is what this whole issue is about.
+
+# --- THE GOBLIN WAKES ---
+p05@0,0.02,0.64,0.4 | push | [dramatic] Then, the accident. The explosion that made Norman Osborn the Green Goblin.
+p05@0.65,0.02,0.35,0.4 | cut | Norman ends up in a hospital bed.
+p05@0,0.42,1,0.11 | push | [ominous] And in the dark, a pair of green eyes open. Ha.
+p05@0,0.53,0.4,0.45 | cut | He comes home. Harry runs to him. Dad!
+p05@0.41,0.53,0.59,0.23 | pan | And Norman walks right past his son.
+p05@0.41,0.76,0.59,0.22 | push | [grim] Your father has been through a lot, Harry. Perhaps he'll need time. [beat] A drink, Bernard.
+
+p06@0,0.02,1,0.32 | pan | Next, an Osborn Industries board meeting. And the board is not happy about the Retroscope project. The military applications are clear. But the costs are out of control.
+p06@0,0.34,0.34,0.41 | cut | One board member does most of the talking. His name is Alan. He's sharp, he's honest, and he says it plainly. The Retroscope is Norman's pet project. And it's costing too much.
+p06@0.73,0.34,0.27,0.41 | push | [ominous] And Norman isn't really listening. Look at his notebook. Goblin wants to play. Goblin wants to play. Over and over.
+p06@0.36,0.34,0.36,0.41 | cut | He snaps back. Oh. Right.
+p06@0,0.75,1,0.25 | push | [wry] Gentlemen, look. I'm not Tony Stark. But projects like this represent what the Osborn name could mean. It doesn't take a futurist to see the world is...
+
+p07@0,0.02,0.5,0.3 | swap | Changing. What?
+p07@0,0.32,1,0.37 | pan | Because right outside the window... Spider-Man swings by.
+p07@0,0.69,0.5,0.31 | cut | The board argues about him. Is he a hero? Or a menace?
+p07@0.5,0.69,0.5,0.31 | push | [menacing] And Norman says, with a very big grin: the last thing this city needs is another costumed psychopath.
+
+# --- THE COLLECTION ---
+p08@0,0.02,1,0.29 | pan | That night, Norman is alone in his lab. On the table, a design for a glider. The design... audacious. But simply too much fun to pass up.
+p08@0,0.31,0.34,0.42 | cut | And he's carving a jack-o'-lantern.
+p08@0.66,0.31,0.34,0.42 | push | [menacing] Then Mephisto is back. Do you always talk to yourself when you're alone? [beat] You avoided my question before. Have you ever killed someone?
+p08@0,0.73,1,0.27 | push | [wry] And Norman's answer is... yes. My dog. Mucky. When I was only a boy.
+
+p09@0,0.02,1,0.21 | push | [menacing] It's adorable that you think that counts.
+p09@0,0.23,0.25,0.47 | cut | [dramatic] Thunk. A dagger.
+p09@0.52,0.23,0.48,0.24 | push | Straight through an employee ID photo. Alan's. Your debt remains half-paid. I've come to collect.
+p09@0.52,0.47,0.48,0.23 | cut | Norman tries to push back. Alan is a good man. A father.
+p09@0.52,0.47,0.48,0.23 | hold | [menacing] I need him. His soul. And frankly, Norman, I think you're excited to deliver him to me. Look at what you're doing.
+p09@0,0.7,1,0.3 | swap | Norman opens the closet. And there it is. The Goblin costume. You've felt him scratching at the walls inside your mind. He's dying to be free.
+
+p10@0.1,0.02,0.8,0.25 | push | [ominous] Let the Goblin out.
+p10@0,0,1,1 | pull | [intense] And he does. The Green Goblin, on the glider, over the city, for what feels like the very first time. Heee, ha ha ha.
+
+# --- ALAN ---
+p11@0,0.02,1,0.43 | pan | Meanwhile, Alan is still at work. Helping a younger colleague, James, with his math. Sometimes you just need a fresh pair of eyes.
+p11@0,0.45,0.39,0.55 | cut | James apologizes for keeping him so late. I'm sure your family is waiting.
+p11@0.41,0.45,0.59,0.25 | push | [warm] Not a problem at all. They always wait up.
+p11@0.41,0.71,0.59,0.29 | push | [ominous] And above him, against the night sky... the glider.
+
+p12@0,0.02,0.3,0.98 | pan | The Goblin follows him all the way home.
+p12@0.32,0.02,0.68,0.27 | cut | Alan's wife, Carrie, teases him. Disheveled. A chemical smell in the air. Is this my husband, or the boy I met in college?
+p12@0.32,0.29,0.68,0.24 | push | [warm] It's a sweet little moment. Just a normal family.
+p12@0.32,0.53,0.33,0.47 | cut | [menacing] And outside, the Goblin is talking to himself. I'm so hungry. Pizza? Pizza.
+p12@0.66,0.53,0.34,0.47 | push | His shadow, crawling up the side of their house.
+
+p13@0,0.02,1,0.29 | swap | Inside, Carrie and Alan chat about their evening. A birthday party, the neighbors complaining about their new patio for a full hour.
+p13@0,0.31,0.6,0.24 | push | [ominous] And through the window, a pumpkin bomb.
+p13@0.6,0.31,0.4,0.24 | cut | [wry] The Goblin is listening in. And he's actually commenting on their conversation.
+p13@0,0.55,0.35,0.45 | cut | [warm] Then the kids come running in. Daddy! They had cake, and ice cream, and two candy necklaces.
+p13@0.36,0.55,0.3,0.23 | push | And they want to play Fantastic Four. Yeah, buddy. We can play Fantastic Four.
+p13@0.36,0.78,0.64,0.22 | pan | [menacing] The Goblin's hand, on the window frame. Ten minutes. Then bed for everyone.
+
+p14@0,0.02,0.33,0.32 | push | [ominous] Those eyes.
+p14@0.66,0.02,0.34,0.32 | cut | That dagger.
+p14@0.33,0.34,0.33,0.32 | cut | [wry] Inside, the family banter keeps going. There's a reason they call me Mister Fantastic.
+p14@0.33,0.66,0.33,0.32 | cut | Maybe I'll be Johnny Storm. Flame on. [beat] Never say that again.
+p14@0.66,0.66,0.34,0.32 | push | [ominous] And downstairs... klik. The lock.
+
+# --- THE HUNT ---
+p15@0,0.02,0.33,0.32 | push | [menacing] The Goblin is inside the house.
+p15@0.33,0.34,0.33,0.32 | cut | Creeping up the stairs. Choosing between the doors.
+p15@0,0.66,0.33,0.32 | cut | [menacing] Eeny.
+p15@0.33,0.66,0.33,0.32 | cut | [menacing] Meeny.
+p15@0.66,0.66,0.34,0.32 | push | [ominous] Miny. And the dagger points at Alan's study.
+
+p16@0,0.02,0.4,0.38 | cut | Alan is at his desk, going through papers.
+p16@0.4,0.02,0.3,0.38 | cut | [dramatic] Then, the lights go out.
+p16@0.7,0.02,0.3,0.38 | push | Tucker? Was that...
+p16@0,0.4,1,0.6 | push | [intense] Oh my God! [beat] Shhhh. I don't think you want her involved, Alan.
+
+p17@0,0.02,1,0.2 | swap | [grim] Alan begs. Please. You don't have to do this. I'll do anything. Just don't hurt my family.
+p17@0,0.22,1,0.2 | push | [menacing] The Goblin picks up the family photo. They really are beautiful. A pity.
+p17@0,0.43,0.6,0.29 | cut | [intense] And Alan fights back. Krak!
+p17@0.6,0.43,0.4,0.29 | cut | Right in the Goblin's face.
+p17@0,0.72,1,0.28 | push | [menacing] And the Goblin loves it. Alan, you little devil! I didn't think you had it in you!
+
+p18@0,0.02,0.33,0.34 | cut | [intense] Alan goes out the window. Help!
+p18@0.33,0.02,0.33,0.34 | push | Someone, please! [beat] Aw, you were doing so well. Don't get pathetic on me now.
+p18@0.66,0.02,0.34,0.34 | cut | He hits the lawn. And starts to run.
+p18@0,0.52,1,0.16 | pan | [dramatic] And a rope snaps tight around him.
+p18@0,0.68,1,0.32 | pull | [intense] The Goblin drags him into the sky.
+
+p19@0,0.02,1,0.33 | pan | [wry] Nice neighborhood! Maybe I've been too generous with your pay!
+p19@0,0.35,1,0.15 | push | [intense] And that's when Alan realizes who it is. Norman?! Why are you doing this?
+p19@0,0.66,0.6,0.15 | cut | [grim] And Norman tells him the truth. To be honest, my friend... I'm stalling.
+p19@0,0.81,0.6,0.19 | push | [ominous] I wasn't sure I was ready... for what comes next.
+p19@0.6,0.5,0.4,0.5 | pull | [intense] He cuts the rope.
+
+p20@0,0.02,1,0.11 | cut | [dramatic] Krunch.
+p20@0,0.14,0.5,0.32 | push | Alan hits the street. Still alive. Barely.
+p20@0.5,0.14,0.5,0.32 | push | [menacing] Still with me?
+p20@0.25,0.47,0.3,0.53 | cut | Speak up, I didn't catch that.
+p20@0.55,0.47,0.45,0.53 | push | [grim] Keep those eyes open. I don't wanna do this alone. [beat] And the comic cuts to silhouette, as he raises the dagger.
+
+# --- AFTERMATH ---
+p21@0,0.02,1,0.26 | pan | [grim] Afterward, the Goblin sits alone in the dark. Laughing.
+p21@0,0.29,0.33,0.42 | cut | Laughing until it sounds like crying. Oh God. Ha ha ha.
+p21@0.33,0.29,0.34,0.42 | push | [ominous] The bloody dagger. And Mephisto's voice. Norman... it's started now.
+p21@0,0.72,1,0.28 | pan | [wry] Then, the next board meeting. Alan's empty chair. And the board, being very careful about it. Of course, I'm not trying to be callous. All I'm saying is that Alan's spot needs filling... and perhaps this moment is an opportunity to cut cost. [beat] What do you think, Norman?
+
+p22@0,0.02,0.37,0.45 | push | [ominous] Later, Norman, alone in a bathroom, staring into the mirror. I can hear you. I can feel you.
+p22@0.37,0.24,0.63,0.22 | cut | Are you there?
+p22@0,0.47,1,0.13 | push | [intense] And he tears his own face off.
+p22@0,0.6,1,0.4 | push | [menacing] And under it is the Goblin. Normie, baby. I've been here all along.
+
+# --- SISTER SORROW ---
+p23@0,0,0.75,0.6 | push | [storyteller] And then the backup story. The Secret Origin of Sister Sorrow, by Marc Guggenheim and Michael Sta. Maria. We're back in Hell.
+p23@0,0.8,0.5,0.2 | cut | [menacing] And if this scene sounds familiar, it's the same moment from the end of Doom. The Soul Forge. Power over every soul in Hell... and every soul on Earth.
+p23@0.5,0.8,0.5,0.2 | push | [serious] But this time, we hear Sister Sorrow's side of it. And so, it's come to this.
+
+p24@0,0,0.6,1 | pull | [storyteller] The ultimate consequence of her service to Mephisto. The subservience of everyone on Earth, to the Prince of Lies.
+p24@0.48,0.07,0.22,0.3 | push | For centuries, she's done his bidding. All because of an oath, made under a crooked bargain.
+p24@0.55,0.2,0.45,0.35 | pan | Latveria. Centuries earlier. It's been so long, she can barely remember her real name. Sorana.
+p24@0.55,0.55,0.45,0.2 | cut | A shepherd girl, with her flock. Until her friend Relia comes running. There's trouble back in the village.
+p24@0.7,0.75,0.3,0.25 | push | [dramatic] It's your father!
+
+p25@0,0.02,1,0.21 | pan | She runs. Faster than she's ever run.
+p25@0,0.23,1,0.31 | push | [grim] And she's too late. Soldiers are dragging her father away.
+p25@0.35,0.55,0.65,0.19 | cut | [intense] She fights them. Let him go! And she gets struck down for it. Silence, girl.
+p25@0.35,0.74,0.65,0.26 | push | Where are you taking him? [beat] Your father has been condemned to prison. For treason.
+
+p26@0,0.02,0.33,0.38 | cut | [grim] Three months later. The magistrate denied his appeal. The penalty is death. And her father isn't even surprised. The magistrates are corrupt.
+p26@0.66,0.02,0.34,0.38 | push | When is the execution? [beat] Tomorrow. At dawn.
+p26@0,0.4,1,0.29 | pan | That night, they say goodbye through the bars.
+p26@0,0.69,1,0.31 | push | [serious] And Sorana goes home, and she prays.
+
+p27@0,0,0.4,0.4 | push | Harder than she's ever prayed in her life. That God would find a way to spare her father. She swore she'd do anything, for him to live to see another sunrise.
+p27@0,0.55,0.6,0.45 | cut | [grim] But her prayers went unanswered.
+p27@0.3,0,0.7,0.55 | pull | [ominous] At least... by God.
+p27@0,0,1,1 | pull | [menacing] Because something else was listening. And now we know exactly what kind of deal turned a shepherd girl into Sister Sorrow.
+
+# --- THE BREAKDOWN ---
+p28@0,0,0.75,1 | push | To be continued, in Bring On the Bad Guys: Abomination, issue one.
+p28@0.75,0,0.25,1 | pan | So, where does this leave the event? In Doom, Sister Sorrow barely escaped with her dagger. Here, Mephisto gets exactly what he wanted, with no fight at all. One soul, delivered on schedule. And by the end of the event, we've got Abomination, Loki, Red Skull, Dormammu, and Mephisto himself still to go.
+p09@0.52,0.47,0.48,0.23 | cut | [serious] And notice how this issue frames Norman. Mephisto doesn't create the Goblin. He just opens the door. I think you're excited to deliver him to me. And Norman never really argues.
+p22@0,0.6,1,0.4 | push | That last page sums it up. The Goblin wasn't something that happened to Norman. He's been there all along.
+p11@0.41,0.45,0.59,0.25 | cut | [serious] And the saddest part of this issue is Alan. A few pages of a good man, a happy family, kids playing Fantastic Four. Just enough for you to feel it when the Goblin comes through the window.
+
+p10@0.05,0.05,0.9,0.6 | push | Let me know in the comments. Was Norman always the Goblin? Or did Mephisto make him one? [beat] And if you missed it, my video on Doom, issue one, is on the channel. That's where this whole event starts. I'll see you in the next one.

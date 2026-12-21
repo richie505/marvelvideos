@@ -1,0 +1,88 @@
+[
+ {
+  "match": "This is Green Goblin, issue one",
+  "type": "cover3d",
+  "title": "GREEN GOBLIN #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "match": "Let the Goblin out",
+  "type": "stamp",
+  "text": "LET THE GOBLIN OUT",
+  "atWord": "Let"
+ },
+ {
+  "match": "Norman... it's started now",
+  "type": "stamp",
+  "text": "IT'S STARTED",
+  "atWord": "started"
+ },
+ {
+  "match": "The Soul Forge. Power over every soul",
+  "type": "counter",
+  "from": 1,
+  "to": 10,
+  "prefix": "\u00d7",
+  "label": "POWER",
+  "atWord": "Power"
+ },
+ {
+  "match": "Well. That... and one little favor",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "I'm listening"
+ },
+ {
+  "match": "Changing. What?",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "What"
+ },
+ {
+  "match": "Norman opens the closet",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "The Goblin costume"
+ },
+ {
+  "match": "Inside, Carrie and Alan chat",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "A birthday party"
+ },
+ {
+  "match": "Alan begs",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Just don't"
+ },
+ {
+  "type": "action",
+  "shots": [
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91
+  ]
+ }
+]
