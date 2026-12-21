@@ -11,7 +11,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { noise2D } from "@remotion/noise";
-import { Counter, Cover3D, Embers, Fx, HalftoneFlash, LeakBurst, SpeedLines, Stamp, wipeClip } from "./Fx";
+import { Counter, Cover3D, Embers, FilmLook, Fx, HalftoneFlash, LeakBurst, RewindFx, SpeedLines, Stamp, wipeClip } from "./Fx";
 
 export type Motion = "cut" | "push" | "pull" | "pan" | "hold" | "auto" | "swap";
 
@@ -29,6 +29,8 @@ export type Shot = {
   pause?: number; // seconds of silence before the line
   scene?: boolean; // a new scene starts here
   action?: boolean; // part of a fight / action run: fast whip transitions
+  recap?: boolean; // flashback to an earlier issue: old-film look
+  recapEdge?: "in" | "out"; // first shot of a recap run (rewind in) / first shot after it (fast-forward out)
   focus?: [number, number]; // panel point to aim at (tools/focus.py): figures, faces, bubbles
   fx?: Fx[];
 };
@@ -215,10 +217,13 @@ const SOFT = new Set(["storyteller", "quietly", "serious"]);
 const isBig = (s: Shot) => HOT.has(s.mood ?? "") || DARK.has(s.mood ?? "");
 
 // How the shot comes in: from the narrator's pause, the scene, the action and the tone.
-type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip"; len: number; dir?: 1 | -1 };
+type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip" | "rewind" | "flick"; len: number; dir?: 1 | -1 };
 const transIn = (s: Shot, first: boolean, index = 0, sceneNo = 0): Trans => {
   const p = s.pause ?? 0;
   if (first) return { kind: "cut", len: 0 };
+  if (s.recapEdge === "in") return { kind: "rewind", len: 14, dir: -1 };
+  if (s.recapEdge === "out") return { kind: "rewind", len: 12, dir: 1 };
+  if (s.recap) return { kind: "flick", len: 7 };
   if (s.scene) return [{ kind: "wipe", len: 14 }, { kind: "iris", len: 16 }, { kind: "zoom", len: 14 }][sceneNo % 3] as Trans;
   if ((s.action || HOT.has(s.mood ?? "")) && p < 0.6) return { kind: "whip", len: 8, dir: index % 2 ? -1 : 1 };
   if (p < 0.2) return { kind: "cut", len: 0 };
@@ -252,6 +257,13 @@ const ShotLayer: React.FC<{
       if (tr.kind === "wipe") style = { clipPath: wipeClip(p) };
       else if (tr.kind === "iris") style = { clipPath: `circle(${p * 80}% at 50% 50%)` };
       else if (tr.kind === "zoom") style = { opacity: p, transform: `scale(${1.25 - 0.25 * p})`, filter: `blur(${(1 - p) * 10}px)` };
+      else if (tr.kind === "rewind")
+        style = {
+          transform: `translateX(${(1 - p) * 60 * (tr.dir ?? 1)}%) skewX(${(1 - p) * 14 * (tr.dir ?? 1)}deg)`,
+          filter: `blur(${(1 - p) * 14}px) hue-rotate(${(1 - p) * 90}deg)`,
+        };
+      else if (tr.kind === "flick")
+        style = { opacity: Math.floor(frame / 2) % 2 ? p : p * 0.4, transform: `translateY(${(1 - p) * -6}%)` };
       else if (tr.kind === "whip")
         style = { transform: `translateX(${(1 - p) * 100 * (tr.dir ?? 1)}%)`, filter: `blur(${(1 - p) * 18}px)` };
       else style = { opacity: p };
@@ -298,6 +310,7 @@ const ShotLayer: React.FC<{
   } else if (SOFT.has(mood)) {
     filter = "sepia(0.18) brightness(0.97)";
   }
+  if (shot.recap) filter = "sepia(0.5) saturate(0.7) contrast(1.1) brightness(0.95)";
   const flash = HOT.has(mood) ? interpolate(frame, [0, 4], [0.45, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
   const redTint = DARK.has(mood) ? 0.16 + 0.14 * voice : 0;
 
@@ -308,6 +321,7 @@ const ShotLayer: React.FC<{
           <Panel shot={shot} index={index} frames={frames} project={project} maxUpscale={maxUpscale} pace={pace} />
         </Drift>
       </AbsoluteFill>
+      {shot.recap ? <FilmLook seed={index} /> : null}
       {redTint ? <AbsoluteFill style={{ backgroundColor: "#7a0008", mixBlendMode: "multiply", opacity: redTint }} /> : null}
       {flash ? <AbsoluteFill style={{ backgroundColor: "#fff", opacity: flash }} /> : null}
     </AbsoluteFill>
@@ -406,6 +420,12 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
                 out.push(
                   <Sequence key={`sl${i}`} from={from} durationInFrames={12} layout="none">
                     <SpeedLines frames={12} dir={tr.dir} seed={i} />
+                  </Sequence>,
+                );
+              if (shot.recapEdge)
+                out.push(
+                  <Sequence key={`rw${i}`} from={Math.max(0, from - 4)} durationInFrames={24} layout="none">
+                    <RewindFx frames={24} forward={shot.recapEdge === "out"} />
                   </Sequence>,
                 );
               if (shot.scene)

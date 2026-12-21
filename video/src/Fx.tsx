@@ -305,3 +305,66 @@ export const HalftoneFlash: React.FC<{ frames: number }> = ({ frames }) => {
     />
   );
 };
+
+// ---------- Flashback (recap of earlier issues): old-film grade, grain, scratches, flicker ----------
+export const FilmLook: React.FC<{ seed?: number }> = ({ seed = 0 }) => {
+  const frame = useCurrentFrame();
+  const flicker = 0.06 + 0.05 * random(`fl${seed}-${frame}`);
+  const scratches = [0, 1, 2].map((k) => {
+    const life = Math.floor((frame + k * 7) / 9);
+    const show = random(`sc${seed}-${k}-${life}`) > 0.45;
+    const x = random(`sx${seed}-${k}-${life}`) * 100;
+    return show ? (
+      <div key={k} style={{ position: "absolute", left: `${x}%`, top: 0, bottom: 0, width: 2, background: "rgba(255,245,220,0.35)" }} />
+    ) : null;
+  });
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <AbsoluteFill style={{ backgroundColor: "#3a2410", mixBlendMode: "soft-light", opacity: 0.45 }} />
+      <svg width="100%" height="100%" style={{ position: "absolute", opacity: 0.22, mixBlendMode: "overlay" }}>
+        <filter id={`grain${seed}`}>
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={(frame % 24) + seed} />
+        </filter>
+        <rect width="100%" height="100%" filter={`url(#grain${seed})`} />
+      </svg>
+      {scratches}
+      <AbsoluteFill style={{ backgroundColor: "#000", opacity: flicker }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(20,10,0,0.75) 100%)" }} />
+    </AbsoluteFill>
+  );
+};
+
+// VHS-style rewind into a flashback: tracking bands, RGB split, a rewind glyph.
+export const RewindFx: React.FC<{ frames: number; forward?: boolean }> = ({ frames, forward = false }) => {
+  const frame = useCurrentFrame();
+  const p = frame / frames;
+  const o = interpolate(p, [0, 0.15, 0.7, 1], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const bands = [0, 1, 2, 3].map((k) => {
+    const y = ((random(`rb${k}`) * 100 + (forward ? 1 : -1) * frame * (9 + k * 4)) % 110 + 110) % 110 - 5;
+    return (
+      <div
+        key={k}
+        style={{
+          position: "absolute", left: 0, right: 0, top: `${y}%`, height: 18 + k * 10,
+          background: "linear-gradient(90deg, rgba(255,0,60,0.35), rgba(255,255,255,0.55), rgba(0,200,255,0.35))",
+          mixBlendMode: "screen", transform: `translateX(${(k % 2 ? 1 : -1) * 30}px)`,
+        }}
+      />
+    );
+  });
+  const glyph = forward ? "\u25B6\u25B6" : "\u25C0\u25C0";
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
+      {bands}
+      <AbsoluteFill style={{ background: "repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 2px, rgba(0,0,0,0) 2px 5px)" }} />
+      <div
+        style={{
+          position: "absolute", left: 70, top: 60, fontFamily: "Arial Black, sans-serif", fontSize: 92, color: "#fff",
+          textShadow: "-5px 0 rgba(255,0,60,0.8), 5px 0 rgba(0,200,255,0.8)", opacity: Math.floor(frame / 4) % 2 ? 1 : 0.55,
+        }}
+      >
+        {glyph}
+      </div>
+    </AbsoluteFill>
+  );
+};

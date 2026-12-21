@@ -71,6 +71,16 @@ for i, (s, mood) in enumerate(zip(shots, moods)):
 
 if a.fx:
     for f in json.load(open(a.fx)):
+        if f.get("type") == "recap":  # {"type": "recap", "shots": [1-based]}: flashback to earlier issues
+            for n in f["shots"]:
+                shots[n - 1]["recap"] = True
+            for k, s in enumerate(shots):
+                prev = shots[k - 1].get("recap") if k else False
+                if s.get("recap") and not prev:
+                    s["recapEdge"] = "in"
+                elif prev and not s.get("recap"):
+                    s["recapEdge"] = "out"
+            continue
         if f.get("type") == "action":  # {"type": "action", "shots": [1-based shot numbers]}: fight runs get whips
             for n in f["shots"]:
                 shots[n - 1]["action"] = True

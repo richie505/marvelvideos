@@ -7,8 +7,13 @@
 p21@0,0.387,1,0.229 | push | [ominous] Wakanda pulled the Abomination out of a hole and promised him his freedom.
 p22@0.03,0.028,0.46,0.558 | cut | [serious] By the end of this issue, the woman who made that promise is dead. And the whole mission was his plan from the start.
 p01@0,0,1,1 | pan | This is Abomination, issue one, from twenty twenty-five. Written by Phillip Kennedy Johnson, with art by Sergio Davila. It's part three of Marvel's Bring On the Bad Guys event, right after Doom and Green Goblin.
-p02@0.08,0.43,0.84,0.12 | push | Quick recap. Mephisto wants the Soul Forge, an artifact that can control every soul on Earth. To power it, he needs the souls of descendants of an ancient cult called the Lords of Darkness. And he's collecting them through villains who owe him.
-p06@0,0,0.75,0.784 | pull | [wry] Back in Doom, Emil Blonsky was one of those villains. He was handed a dagger to fill. Let's see how he fills it.
+gg23@0,0.03,1,0.8 | push | Quick recap. Mephisto wants the Soul Forge,
+dm10@0,0.645,1,0.33 | pan | an artifact that can control every soul on Earth.
+dm12@0,0.51,1,0.25 | push | To power it, he needs the souls of descendants of an ancient cult called the Lords of Darkness.
+dm19@0,0.825,1,0.165 | pan | And he's collecting them through villains who owe him.
+dm07@0,0.39,1,0.2 | push | [wry] Back in Doom, Emil Blonsky was one of those villains.
+dm23@0,0.51,1,0.15 | cut | He was handed a dagger to fill.
+p06@0,0,0.75,0.784 | pull | Let's see how he fills it.
 
 # --- THE WELL ---
 p03@0,0,1,0.342 | pan | [storyteller] Wakanda. Ninety kilometers from the capital. An archaeological dig, at sunset.
@@ -121,7 +126,8 @@ p22@0.51,0.309,0.46,0.277 | push | I know a life and a soul aren't things anyone
 p22@0.04,0.595,0.92,0.382 | pull | [grim] But I promise, they'll be put to good use.
 
 # --- DEAL WITH THE DEVIL ---
-p23@0,0,0.5,0.697 | push | [storyteller] And then the backup. Deal With the Devil, by Marc Guggenheim and Michael Sta. Maria. It picks up right where Green Goblin's backup ended. With Sorana, praying for her father.
+p23@0,0,0.5,0.697 | push | [storyteller] And then the backup. Deal With the Devil, by Marc Guggenheim and Michael Sta. Maria.
+gg26@0,0.67,1,0.31 | push | It picks up right where Green Goblin's backup ended. With Sorana, praying for her father.
 p23@0.5,0.023,0.46,0.22 | cut | There is an old saying. Speak of the Devil, and he shall appear. Rise, my child. [beat] What the hell? [beat] Actually, hell is more of a where.
 p23@0.5,0.252,0.46,0.238 | push | [menacing] I am known as Mephisto. And you are Sorana, I believe. You prayed to me, remember?
 p23@0.5,0.495,0.46,0.199 | cut | [defiant] I was not praying to you. [beat] I should have run. I should have fled from his forked tongue, as far and fast as my legs could take me.
@@ -151,7 +157,8 @@ p27@0.50,0.733,0.47,0.241 | push | [menacing] At any rate... it's time to go. We
 
 # --- THE BREAKDOWN ---
 p28@0,0,0.75,1 | push | To be continued, in Bring On the Bad Guys: Loki, issue one.
-p22@0.04,0.595,0.92,0.382 | pan | So, where does that leave the event? In Doom, Blonsky was handed a dagger to fill. Now it's full. Mokinyo comes from Akashinga's bloodline, the bloodline Mephisto needs. Blonsky didn't stumble onto her. He set the whole thing up.
+dm23@0,0.51,1,0.15 | pan | So, where does that leave the event? In Doom, Blonsky was handed a dagger to fill.
+p22@0.04,0.595,0.92,0.382 | pan | Now it's full. Mokinyo comes from Akashinga's bloodline, the bloodline Mephisto needs. Blonsky didn't stumble onto her. He set the whole thing up.
 p10@0.04,0.511,0.92,0.246 | cut | [serious] And that's the real twist of this issue. The deal Wakanda offered was never the real deal. Blonsky was running his own mission the entire time, and he even warned her. Reassess your loyalties.
 p18@0,0.6,1,0.4 | push | And Akashinga is a great mirror for him. Two monsters, both betrayed by the people around them. Blonsky says he doesn't judge him. Then kills him anyway. Because it's just a job.
 p27@0.04,0.495,0.49,0.223 | cut | [somber] And the backup finally finishes Sister Sorrow's origin. Mephisto freed her father exactly like he promised. And then let the lightning take him. Freedom, not life. The devil always gets his due.
