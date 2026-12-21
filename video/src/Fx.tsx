@@ -258,7 +258,7 @@ export const SpeedLines: React.FC<{ frames: number; dir?: 1 | -1; seed?: number 
 export const Embers: React.FC<{ frames: number; seed: number }> = ({ frames, seed }) => {
   const frame = useCurrentFrame();
   const { width: W, height: H } = useVideoConfig();
-  const env = interpolate(frame, [0, 15, frames - 12, frames], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const env = interpolate(frame, [0, Math.min(15, frames / 3), Math.max(Math.min(15, frames / 3) + 0.01, frames - 12), Math.max(frames, Math.min(15, frames / 3) + 0.02)], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const dots = Array.from({ length: 40 }, (_, i) => {
     const sp = 2 + random(`es${seed}-${i}`) * 5;
     const y = H + 40 - ((random(`ey${seed}-${i}`) * (H + 80) + frame * sp) % (H + 80));

@@ -64,7 +64,7 @@ p11@0,0.45,0.39,0.55 | cut | James apologizes for keeping him so late. I'm sure 
 p11@0.41,0.45,0.59,0.25 | push | [warm] Not a problem at all. They always wait up.
 p11@0.41,0.71,0.59,0.29 | push | [ominous] And above him, against the night sky... the glider.
 
-p12@0,0.02,0.3,0.98 | pan | The Goblin follows him all the way home.
+p12@0,0.02,0.3,0.5 | pan | The Goblin follows him all the way home.
 p12@0.32,0.02,0.68,0.27 | cut | Alan's wife, Carrie, teases him. Disheveled. A chemical smell in the air. Is this my husband, or the boy I met in college?
 p12@0.32,0.29,0.68,0.24 | push | [warm] It's a sweet little moment. Just a normal family.
 p12@0.32,0.53,0.33,0.47 | cut | [menacing] And outside, the Goblin is talking to himself. I'm so hungry. Pizza? Pizza.
@@ -77,8 +77,7 @@ p13@0,0.55,0.35,0.45 | cut | [warm] Then the kids come running in. Daddy! They h
 p13@0.36,0.55,0.3,0.23 | push | And they want to play Fantastic Four. Yeah, buddy. We can play Fantastic Four.
 p13@0.36,0.78,0.64,0.22 | pan | [menacing] The Goblin's hand, on the window frame. Ten minutes. Then bed for everyone.
 
-p14@0,0.02,0.33,0.32 | push | [ominous] Those eyes.
-p14@0.66,0.02,0.34,0.32 | cut | That dagger.
+p14@0,0.02,1,0.32 | pan | [ominous] Those eyes. That dagger.
 p14@0.33,0.34,0.33,0.32 | cut | [wry] Inside, the family banter keeps going. There's a reason they call me Mister Fantastic.
 p14@0.33,0.66,0.33,0.32 | cut | Maybe I'll be Johnny Storm. Flame on. [beat] Never say that again.
 p14@0.66,0.66,0.34,0.32 | push | [ominous] And downstairs... klik. The lock.
@@ -113,7 +112,7 @@ p19@0,0.66,0.6,0.15 | cut | [grim] And Norman tells him the truth. To be honest,
 p19@0,0.81,0.6,0.19 | push | [ominous] I wasn't sure I was ready... for what comes next.
 p19@0.6,0.5,0.4,0.5 | pull | [intense] He cuts the rope.
 
-p20@0,0.02,1,0.11 | cut | [dramatic] Krunch.
+p20@0,0.02,1,0.45 | cut | [dramatic] Krunch.
 p20@0,0.14,0.5,0.32 | push | Alan hits the street. Still alive. Barely.
 p20@0.5,0.14,0.5,0.32 | push | [menacing] Still with me?
 p20@0.25,0.47,0.3,0.53 | cut | Speak up, I didn't catch that.
@@ -125,8 +124,7 @@ p21@0,0.29,0.33,0.42 | cut | Laughing until it sounds like crying. Oh God. Ha ha
 p21@0.33,0.29,0.34,0.42 | push | [ominous] The bloody dagger. And Mephisto's voice. Norman... it's started now.
 p21@0,0.72,1,0.28 | pan | [wry] Then, the next board meeting. Alan's empty chair. And the board, being very careful about it. Of course, I'm not trying to be callous. All I'm saying is that Alan's spot needs filling... and perhaps this moment is an opportunity to cut cost. [beat] What do you think, Norman?
 
-p22@0,0.02,0.37,0.45 | push | [ominous] Later, Norman, alone in a bathroom, staring into the mirror. I can hear you. I can feel you.
-p22@0.37,0.24,0.63,0.22 | cut | Are you there?
+p22@0,0.02,0.37,0.45 | push | [ominous] Later, Norman, alone in a bathroom, staring into the mirror. I can hear you. I can feel you. Are you there?
 p22@0,0.47,1,0.13 | push | [intense] And he tears his own face off.
 p22@0,0.6,1,0.4 | push | [menacing] And under it is the Goblin. Normie, baby. I've been here all along.
 
