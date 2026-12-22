@@ -10,3 +10,20 @@ Cut from the long video (video/public/loki2025) with tools/make_short.py; music 
 
 Thumbnails for the long video: video/out/thumbs/loki25_thumb_{a,b,c}.jpg (+ _1280)
 A "HE HID THE SOUL IN AN OPERA", B "THE DAGGER WAS EMPTY", C "SOLD OUT 130 YEARS LATER"
+
+Full video: https://www.youtube.com/watch?v=IfpGYMxjcsI
+
+## YouTube (titles, descriptions, tags applied via vidIQ 2026-12-22; matched to cuts by duration)
+
+Common tags: Loki, Loki 2025, Loki Comics, God of Mischief, Mephisto, Bring On the Bad Guys, Anthony Oliveira, Marvel Comics, Marvel Comics Explained, Comics Explained, Marvel Shorts
+
+| # | Video | Title (vidIQ score) | Extra tags |
+|---|---|---|---|
+| 1 | Ed_4vaWXu3E | Loki Stabbed Him on Stage and the Crowd Cheered #loki #marvel (83) | The King in Yellow, Loki Golden Armor |
+| 2 | Xg4jEsxKwTA | Loki Tricked Mephisto With His Own Contract #loki #marvel (88) | Loki vs Mephisto, Deal With the Devil |
+| 3 | tHuhuDKmSWw | She Called Loki Soft. Big Mistake #loki #marvel (87) | Sister Sorrow, Loki Angry |
+| 4 | nRryM0DFFyU | Loki Finally Dropped the Act #loki #marvel (83) | Loki Laufeyson, Lord of Lies |
+| 5 | A5Y8oejc2EE | She Killed Him With Three Words #loki #marvel (91) | Sister Sorrow, Marvel Villains |
+| 6 | i-e5XqU_FD8 | Never Sign a Deal With Mephisto #loki #marvel (93) | Deal With the Devil, Soul Forge |
+
+Description: one-line hook, credit line, full-video link, then hashtags (#shorts last).
