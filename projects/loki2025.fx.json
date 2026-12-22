@@ -1,0 +1,146 @@
+[
+ {
+  "match": "This is Loki, issue one",
+  "type": "cover3d",
+  "title": "LOKI #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "match": "Paris. Eighteen ninety-five",
+  "type": "counter",
+  "from": 2025,
+  "to": 1895,
+  "prefix": "",
+  "label": "PARIS",
+  "atWord": "Eighteen"
+ },
+ {
+  "match": "What are the terms",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "What are the terms"
+ },
+ {
+  "match": "So Loki shows up in disguise",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "My father was a dancer"
+ },
+ {
+  "match": "But there are just a few verses",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Then it's time"
+ },
+ {
+  "match": "Is there no saving him",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Oh no. He is quite"
+ },
+ {
+  "match": "Soft?! And Loki grabs",
+  "type": "stamp",
+  "text": "SOFT?!",
+  "atWord": "Soft"
+ },
+ {
+  "match": "Break a leg.",
+  "type": "stamp",
+  "text": "BREAK A LEG",
+  "atWord": "Break"
+ },
+ {
+  "match": "Then Loki finds Sister Sorrow in the wings",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Your time is up"
+ },
+ {
+  "match": "You, sir, should unmask",
+  "type": "stamp",
+  "text": "I WEAR NO MASK",
+  "atWord": "wear"
+ },
+ {
+  "match": "Then you missed",
+  "type": "stamp",
+  "text": "THEN YOU MISSED",
+  "atWord": "missed"
+ },
+ {
+  "match": "And the audience goes wild",
+  "type": "stamp",
+  "text": "BRAVO!",
+  "atWord": "Bravo"
+ },
+ {
+  "match": "Our bargain is satisfied",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "But if his soul"
+ },
+ {
+  "match": "Ah. I thought you knew.",
+  "type": "stamp",
+  "text": "I THOUGHT YOU KNEW",
+  "atWord": "thought"
+ },
+ {
+  "match": "And then we jump forward",
+  "type": "counter",
+  "from": 1895,
+  "to": 2025,
+  "prefix": "",
+  "label": "PRESENT DAY",
+  "atWord": "present"
+ },
+ {
+  "match": "the poster says The King in Yellow",
+  "type": "stamp",
+  "text": "SOLD OUT",
+  "atWord": "Sold"
+ },
+ {
+  "match": "You don't have to do this",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "I can't even remember"
+ },
+ {
+  "match": "I don't want to kill you",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Don't concern yourself"
+ },
+ {
+  "type": "action",
+  "shots": [
+   44,
+   45,
+   62,
+   63,
+   70,
+   72,
+   75,
+   80,
+   97,
+   101,
+   102,
+   107
+  ]
+ },
+ {
+  "type": "recap",
+  "shots": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   91,
+   109
+  ]
+ }
+]

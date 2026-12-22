@@ -333,7 +333,7 @@ export const RewindFx: React.FC<{ frames: number; forward?: boolean }> = ({ fram
   const p = frame / frames;
   const o = interpolate(p, [0, 0.15, 0.7, 1], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const bands = [0, 1, 2, 3].map((k) => {
-    const y = ((random(`rb${k}`) * 100 + (forward ? 1 : -1) * frame * (9 + k * 4)) % 110 + 110) % 110 - 5;
+    const y = ((random(`rb${k}`) * 100 + (forward ? 1 : -1) * frame * (2.5 + k * 1.2)) % 110 + 110) % 110 - 5;
     return (
       <div
         key={k}

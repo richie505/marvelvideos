@@ -1,0 +1,166 @@
+# LOKI #1 (2025) "Bring On the Bad Guys" - "The King in Yellow" by Anthony Oliveira, art Jethro Morales, colors Yen Nitro.
+# Backup "The Last Lord of Darkness" by Marc Guggenheim, Michael Sta. Maria, Dono Sanchez-Almara.
+# Page images: pages/loki2025_hd/pNN.png (p02 is a memorial page, not used). shot | motion | narration   (blank line = new paragraph / new voice take)
+# Recap pages from earlier issues: gg23/gg26 (Green Goblin), dm10/dm12/dm19/dm23 (Doom), ab22 (Abomination).
+# Motion-graphics overlays are keyed to narration in projects/loki2025.fx.json.
+
+# --- HOOK ---
+p21@0,0,0.68,0.62 | push | [ominous] Mephisto gave Loki one job. Take this dagger, kill a boy, and capture his soul.
+p22@0.032,0.652,0.68,0.322 | cut | [wry] Loki did all three. And when Mephisto looked inside the dagger... it was empty.
+p01@0,0,1,1 | pan | This is Loki, issue one, from twenty twenty-five. Written by Anthony Oliveira, with art by Jethro Morales. It's part four of Marvel's Bring On the Bad Guys event, right after Doom, Green Goblin and Abomination.
+gg23@0,0.03,1,0.8 | push | Quick recap. Mephisto wants the Soul Forge,
+dm10@0,0.645,1,0.33 | pan | an ancient artifact that can control every soul on Earth.
+dm12@0,0.51,1,0.25 | push | To power it, he needs the souls of descendants of an old cult called the Lords of Darkness.
+dm19@0,0.825,1,0.165 | pan | And he's collecting them through villains who owe him.
+ab22@0.04,0.595,0.92,0.382 | cut | [wry] Last time, the Abomination filled his dagger.
+gg26@0,0.67,1,0.31 | push | And a girl named Sorana made a deal with the devil, and became Sister Sorrow.
+p03@0.1,0.17,0.8,0.25 | pull | Now it's the God of Mischief's turn.
+
+# --- THE SERPENT ---
+p04@0,0,1,0.45 | push | [ominous] We open on a nightmare. Loki, chained to a rock. A giant serpent above him, dripping venom into his eyes.
+p04@0,0.4,1,0.6 | push | If that sounds familiar, it's straight out of Norse myth. It's the punishment the gods give Loki for his crimes.
+p04@0.6,0.78,0.4,0.22 | cut | [menacing] And a voice asks him one question. Lord of Lies, will you tell me one precious truth at last? Have you finally learned a story's cost?
+
+# --- THE DEAL ---
+p05@0,0,1,0.48 | pan | [storyteller] Then we cut to Hell. Loki is on his knees, in front of Mephisto's throne.
+p05@0,0.05,1,0.4 | push | [mocking] And Mephisto is loving it. What a naughty god you've been. You've brought Ragnarok round again, much too early. And now big brother Thor is thundering at my walls.
+p05@0.046,0.483,0.74,0.148 | push | [menacing] Shall I allow Thor to drag you to Odin's foot in chains? Or shall we strike a bargain, you and I?
+p05@0.10,0.64,0.82,0.315 | swap | [wry] Loki thanks him, very politely. And then asks the smart question. What are the terms?
+
+p06@0.057,0.035,0.218,0.434 | push | [menacing] Ah. The fine print. Don't worry. To shield you from Asgard's storms, I ask only a trifle.
+p06@0.29,0.035,0.65,0.434 | pan | There walks above a mortal boy. A lost descendant of Khonshu's crumbled order. My designs require his death.
+p06@0.057,0.49,0.376,0.46 | push | [ominous] His ancestor's soul was promised to Mephisto long ago. But, as we saw back in Doom, it was mishandled. So now the devil wants the boy instead.
+p06@0.45,0.49,0.49,0.46 | push | [menacing] Take this dagger. Slay the boy with it. Capture his soul. [beat] And Loki shrugs. The soul of one mortal, for his freedom? A deal easily struck.
+
+# --- PARIS ---
+p07@0,0,0.65,0.58 | pan | [storyteller] Paris. Eighteen ninety-five. Snow on the streets. And a young violinist, playing for coins.
+p07@0.59,0.03,0.36,0.545 | push | And he's singing a strange song. Along the shores the cloud waves break, as twin suns sink beneath the lake. Loki stops. What is this melody?
+p07@0.03,0.59,0.39,0.36 | cut | [wry] Down in Hell, Sister Sorrow is watching. Loki tarries? [beat] Yes, Sister Sorrow. He is discovering the way that this will hurt.
+p07@0.375,0.61,0.625,0.39 | push | [whispering] A story. One I've never heard. With powerful magic within.
+
+p08@0,0,0.65,0.24 | swap | [warm] So Loki shows up in disguise. A top hat, a fur coat, and a cane. Your voice. How do you know such music? [beat] My father was a dancer. My mother a singer. And I... have bad dreams.
+p08@0.65,0.026,0.28,0.465 | push | And Loki is quietly impressed. Such a gift. Rare in any realm. Mephisto did not say how long I had. And perhaps, perhaps there is a way to...
+p08@0.057,0.507,0.89,0.155 | cut | [wry] Sister Sorrow notices all of Paris shifting around his magic. Was this also your plan? Mephisto just says, hm.
+p08@0,0.673,1,0.327 | push | [mocking] Forgive my ill manners. I am the Viscount de Farbauti. And Farbauti, by the way, is the name of Loki's father in the old myths. I think I can spare more than a franc, boy. In return, all I ask... is everything.
+
+# --- THE OPERA HOUSE ---
+p09@0,0,1,0.267 | pan | [excited] He takes the boy to an opera house. Behold, the Palais Pandemonium! Your new artistic domain!
+p09@0,0.276,0.54,0.42 | push | [wry] Amazing what some dwarven spellcraft can do. Pardon? Nothing.
+p09@0.56,0.276,0.44,0.42 | push | Here you'll live. Sleep. Compose. We will fill this place with music. Dancing. And your story.
+p09@0,0.709,1,0.291 | swap | But there are just a few verses. Some dance steps. Nothing like a finished score yet! [beat] Then it's time to get to work, isn't it?
+
+p10@0.057,0.034,0.885,0.193 | pan | [ominous] And he works. Day and night. Beyond the lake, beneath a pallid mask, the king whom emperors have served.
+p10@0.057,0.235,0.89,0.22 | push | My sleep worsens. I do not think this labor is good for me. [beat] Oh, it certainly isn't. But the new pages are wonderful!
+p10@0.037,0.467,0.23,0.44 | push | [wry] He even has to dance the hero prince himself. And as for the villain, the King in Yellow...
+p10@0.287,0.467,0.433,0.44 | push | [warm] Loki brings in Jonathan Nilsson. A baritone, shipped fresh from Sweden, to dance the demon.
+p10@0.733,0.467,0.21,0.44 | cut | And Jonathan is a fan. I have read your score. You write with such strange beauty. [beat] I do?
+
+p11@0,0,1,0.355 | pan | [storyteller] Here's the story of the opera. At the end of the masquerade dance, the King in Yellow descends, and reveals the dreadful truth. He wears no mask at all.
+p11@0.028,0.358,0.944,0.185 | push | [excited] And our hero is driven mad, and dragged to the underworld. It should all be very pretty. In a horrible way.
+p11@0.028,0.553,0.507,0.415 | swap | [somber] Is there no saving him? No room for a happy ending? [beat] Oh no. He is quite doomed. Marked since birth.
+p11@0.55,0.553,0.42,0.415 | push | [wry] And Loki is watching from the shadows. I think he likes feeling sad. Ha. Well. It's very in fashion.
+
+# --- SISTER SORROW ---
+p12@0.055,0.03,0.89,0.175 | pan | [serious] But Sister Sorrow is done waiting. Mephisto loses patience, Loki. Your softness for the boy is...
+p12@0,0.215,1,0.223 | push | [angry] Soft?! And Loki grabs her by the throat. I have slain kings and gods and brothers alike! Brought ruin to my realm! Why?!
+p12@0.06,0.45,0.8,0.127 | push | [menacing] Because it made a good story. That is all that matters to me now.
+p12@0,0.586,1,0.394 | pan | [ominous] You are madder than the boy. [beat] Something is unlocking on this stage, in his song. Older and more powerful even than your master or I. I will see its curtain rise.
+
+p13@0.053,0,0.473,0.703 | pan | [warm] Full moon over Paris. The boy and Jonathan are up on the roof of the opera, sharing a bottle. I should be writing. Sheesh. Do you ever relax?
+p13@0.54,0.023,0.41,0.316 | push | So where does all this come from? My father was a dervish. He danced to meet God. Instead, he met my mother. And forsook all else.
+p13@0.544,0.348,0.405,0.355 | push | [storyteller] She was from Egypt. She told me they believed that one only lived so long as one's name was spoken. And so kings built monuments, and temples, and pyramids. To be remembered.
+p13@0,0.706,1,0.294 | pan | [warm] I am not rich. I can leave no monument. But I can do this. [beat] Your work is beautiful. But there are other ways to touch the world. Come. I'll show you.
+
+# --- THE MASK SLIPS ---
+p14@0.03,0.02,0.348,0.397 | push | [serious] But Loki doesn't like that. Rubbish. You are distracted. And wavering. [beat] Does it have to be perfect? Does it have to cost so much?
+p14@0.39,0,0.58,0.417 | cut | [angry] You wretched coward! You promised me everything! Through me, the whole world hears! You live forever!
+p14@0,0.42,1,0.415 | push | [menacing] Without me, you are back on that street, with an upturned hat of coins. Until history blows you away with the trash. Your choice.
+p14@0.057,0.839,0.89,0.115 | push | [whispering] You are not what you pretend. Are you? [beat] Oh. You finally noticed?
+
+p15@0,0,1,0.574 | push | [menacing] I am the teller of tales. Father of sirens and of song. Loki Laufeyson, Lord of Lies. And I know what it takes to make these stories live.
+p15@0.028,0.575,0.347,0.395 | push | [ominous] The envenomed sear that drips in every poet's eye. The hard-won chains. The mouths sewn shut. Those are Loki's own punishments from the myths. That's the price of a story, to him.
+p15@0.39,0.575,0.288,0.395 | push | [defiant] And the boy pushes back. That's it, isn't it? You think art is just pretty lies.
+p15@0.694,0.575,0.276,0.395 | cut | [menacing] You don't understand my work at all. But I will show you.
+
+# --- OPENING NIGHT ---
+p16@0,0,0.3,0.39 | pan | [excited] Opening night at last! Fireworks over the opera house.
+p16@0.32,0.017,0.236,0.395 | push | Jonathan goes looking for the boy backstage. Gala jitters? Where are you hiding?
+p16@0.574,0.03,0.372,0.405 | push | [ominous] But someone else is waiting up in the rafters. You poor, besotted thing. [beat] Who are you?
+p16@0,0.402,0.65,0.598 | push | [menacing] Sister Sorrow. One who knows the torment of caring for the hopeless damned. Let me offer you a small mercy. A blessing, for your big premiere.
+p16@0.622,0.465,0.35,0.509 | cut | Break a leg.
+
+p17@0,0,0.715,0.433 | push | [somber] Jonathan falls to the stage. The boy screams. No, no, no.
+p17@0,0,0.715,0.433 | pan | [wry] And Loki just sighs. Hm. Seems our silent producer has notes. Deadlines are tightening.
+p17@0.594,0.032,0.36,0.47 | push | [menacing] Yes, it is terrible, of course. A waste of talent. But for the sake of the art...
+p17@0,0.487,1,0.513 | push | The show must go on. Mustn't it?
+
+# --- THE PREMIERE ---
+p18@0,0,1,0.273 | swap | [mocking] Then Loki finds Sister Sorrow in the wings. I don't suppose you have a ticket? [beat] Your time is up, Loki.
+p18@0,0.288,1,0.187 | pan | [ominous] On stage, the boy is singing his heart out. Hear now the song the stars shall sing, beneath the tatters of the king.
+p18@0,0.487,1,0.298 | push | [angry] You dare interfere with my work! [beat] I do what I am commanded. Unlike you.
+p18@0,0.793,1,0.207 | push | [somber] Though life is spent, though voice is dead. And all I love must end.
+
+p19@0,0,1,0.214 | push | [menacing] You think I can be brought to heel? Outsmarted by the damned? Who was besting devils before the carpenter's little touring show?
+p19@0,0.223,0.378,0.435 | push | [ominous] Feel the rock and feel the chain. Feel flesh split and scar again, as venom stings thine eyes. He's singing Loki's own punishment.
+p19@0.394,0.223,0.606,0.435 | cut | [wry] And then Loki just... leaves. Tragic, really. Some of us had wit enough to make an exit plan. Now, if you'll excuse me.
+p19@0,0.67,1,0.33 | pan | [intense] Let every soul at last be sold. And all Earth tremble to behold. The Yellow King arise!
+
+p20@0,0,1,0.279 | push | [menacing] That's my cue.
+p20@0,0.285,1,0.455 | push | [excited] And Loki steps on stage, in full golden armor. You, sir, should unmask! [beat] Indeed? But I wear no mask. At last.
+p20@0,0.745,1,0.255 | push | [menacing] Hello, little artist. It is I. The god whom you have worshipped. Whose work drives all to madness.
+p21@0,0,0.68,0.62 | push | You have practiced my art. Plied my music. Danced my rites. You owe me your soul.
+
+p21@0.70,0.131,0.27,0.388 | push | [whispering] And the dagger goes in. [beat] My soul? Heh. Then you missed.
+p21@0.028,0.652,0.516,0.322 | pan | [excited] And the audience goes wild. Bravo! Bravo!
+p21@0.56,0.636,0.412,0.338 | push | [ominous] They think it's part of the show. Exquisite. A masterpiece. [beat] It is done, King of Shadows.
+
+# --- THE LOOPHOLE ---
+p22@0,0,1,0.477 | pan | [storyteller] Back in Hell. I have butchered the Khonshu descendant. [beat] The dagger is... empty, princeling of Asgard.
+p22@0.032,0.48,0.908,0.16 | push | [mocking] Take this dagger. Slay him with it. Capture his soul. I have done all three. My oath fulfilled. To the letter.
+p22@0.032,0.652,0.68,0.322 | swap | [wry] Our bargain is satisfied, old dragon. My crimes against Asgard erased. And I am free. I win. [beat] But if his soul is not in the dagger, then... where is it?!
+p22@0.736,0.652,0.234,0.322 | push | Ah. I thought you knew.
+
+p23@0,0.011,1,0.276 | pan | [storyteller] And then we jump forward. To the present day. The same opera, on a modern stage.
+p23@0,0.294,1,0.307 | push | When we began, you asked if I knew what it takes to tell a story. The penalties it inflicts. The chains it forges. The scars it leaves. I have always known.
+p23@0,0.616,1,0.367 | push | [somber] When told rightly, when all is hazarded, when nothing is spared... it takes a soul. [beat] And outside, the poster says The King in Yellow. Sold out. [sighs] Bravo.
+
+# --- THE LAST LORD OF DARKNESS ---
+p24@0.035,0.023,0.488,0.194 | push | [storyteller] And then the backup. The Last Lord of Darkness, by Marc Guggenheim and Michael Santa Maria. It's time to go, Sorana. We have much to do, you and I.
+gg26@0,0.67,1,0.31 | push | This is Sorana from the Green Goblin backup, and now she's telling her own story.
+p24@0.035,0.243,0.93,0.322 | pan | [somber] I had no idea what Mephisto meant by that. But I came to learn, in due course.
+p24@0.035,0.57,0.71,0.403 | push | For years, I was his instrument. A pawn in his many schemes.
+p24@0.755,0.57,0.208,0.403 | push | [intense] A weapon to be wielded, when it suited him.
+
+p25@0,0,1,0.387 | pan | [storyteller] Centuries ago, he sent me to the ancient city of Kun Lun.
+p25@0,0.33,0.56,0.33 | push | There was a master there named Guo. He had been a Lord of Darkness, before Mephisto slaughtered the order. But he still possessed their secrets.
+p25@0.29,0.387,0.687,0.286 | cut | [wry] Unfortunately, he did not come willingly.
+p25@0.29,0.682,0.687,0.292 | swap | You don't have to do this. [beat] I can't even remember the last time I did anything of my own volition.
+
+p26@0.037,0.026,0.68,0.313 | push | [warm] I sense much sorrow in you. A hard life, full of loss. Whatever is controlling you, I can help free you from it.
+p26@0.73,0.026,0.233,0.313 | push | [somber] I had no reason to doubt him. And every reason to believe him. And, for an instant, I was tempted.
+p26@0.037,0.348,0.926,0.32 | cut | [angry] No! Asking for help is how I became burdened in the first place.
+p26@0.344,0.676,0.618,0.301 | swap | I don't want to kill you. [beat] Don't concern yourself with that. I'm not.
+
+p27@0.028,0.018,0.333,0.432 | push | [ominous] There are many paths to Mephisto.
+p27@0.375,0.018,0.299,0.432 | cut | But only one is the most direct.
+p27@0.687,0.018,0.276,0.432 | push | [somber] The master was a good man. Rather, he had become one. But his past was not free from sin. So when he died, he went straight to Hell.
+p27@0.028,0.462,0.489,0.515 | push | I brought him before Mephisto, so that the King of Lies could ask his questions.
+p27@0.53,0.462,0.433,0.515 | push | [menacing] The master still required some persuasion.
+
+p28@0,0,0.4,0.24 | push | [somber] But he quickly surrendered his secrets. I didn't understand them at first.
+dm12@0,0.51,1,0.25 | cut | There was talk of the Lords of Darkness.
+p28@0.4,0.059,0.533,0.358 | push | [ominous] And a ritual.
+p28@0.4,0.425,0.537,0.2 | push | And daggers. The instruments that would ignite the Soul Forge.
+p28@0,0.628,1,0.346 | pan | [menacing] Sister Sorrow, you will find these daggers for me. [beat] Yes, my master. Power I would, God forgive me, help Mephisto obtain.
+
+# --- THE BREAKDOWN ---
+p29@0,0,1,1 | pan | To be continued, in Bring On the Bad Guys: Red Skull, issue one.
+p22@0.032,0.48,0.908,0.16 | push | So, what actually happened to that soul? Loki kept his oath to the letter. He took the dagger, he killed the boy with it, and he captured his soul.
+p13@0.544,0.348,0.405,0.355 | push | [serious] Just not in the dagger. He captured it in the opera. Remember what the boy said on the roof. You only live as long as your name is spoken.
+
+p23@0,0.616,1,0.367 | pan | [warm] A hundred and thirty years later, the show is still sold out. The boy poured his soul into that score, and it's still out there, where Mephisto can't touch it.
+p07@0,0,0.65,0.58 | cut | [wry] And if those lyrics sounded familiar, they're adapted from Cassilda's Song, in Robert W. Chambers' book The King in Yellow. Which came out in eighteen ninety-five. The same year this story is set.
+p04@0,0.4,1,0.6 | push | [somber] And the opening finally makes sense. The question was, have you learned a story's cost? And Loki's answer is: it takes a soul. Even if it isn't his own.
+p28@0,0.628,1,0.346 | cut | [serious] Meanwhile, the backup tells us how Mephisto found out about the daggers in the first place. Through Sister Sorrow, and a master who just wanted to help her.
+
+p20@0,0.285,1,0.455 | push | Let me know in the comments. Did Loki save that boy, or did he just use him for a better story? [beat] And if you missed them, my videos on Doom, Green Goblin and Abomination are on the channel. Red Skull is next. I'll see you there.
