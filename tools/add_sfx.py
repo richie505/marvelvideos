@@ -29,6 +29,9 @@ SOUND = {
     "stamp": (-12, 0.9, 0.6), "tick": (-24, 2.0, 0), "boom": (-11, 3.5, 0.9), "gunshot": (-12, 1.6, 0.7),
     "glass": (-14, 2.2, 0.4), "stab": (-12, 1.2, 0.6), "explosion": (-10, 4.5, 1.0), "demon": (-17, 3.0, 0),
     "heartbeat": (-14, 2.5, 0.25), "blade": (-16, 1.4, 0), "thud": (-13, 1.5, 0.5),
+    # from the user's Drive "Comic Audio Library/SFX"
+    "murmur": (-26, 6.0, 0), "monster_roar": (-15, 3.0, 0.3), "zombie_snarl": (-18, 3.0, 0),
+    "explosion_distant": (-12, 2.2, 0.6), "rifle_echo": (-13, 3.0, 0.5), "autogun": (-15, 2.5, 0.3),
 }
 HOT = {"dramatic", "intense"}; DARK = {"ominous", "menacing", "grim"}
 ENERGY = HOT | {"excited", "angry"}

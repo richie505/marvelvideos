@@ -291,7 +291,8 @@
   "match": "His burning face fills the room",
   "type": "sfx",
   "atWord": "face",
-  "sound": "demon"
+  "sound": "monster_roar",
+  "gain": -1
  },
  {
   "match": "I, Lord James Ravenglass",
@@ -346,7 +347,7 @@
   "match": "A firing squad. Nothing",
   "type": "sfx",
   "atWord": "firing",
-  "sound": "gunshot"
+  "sound": "rifle_echo"
  },
  {
   "match": "A firing squad. Nothing",
@@ -366,7 +367,8 @@
   "match": "The golems open fire",
   "type": "sfx",
   "atWord": "fire",
-  "sound": "gunshot"
+  "sound": "autogun",
+  "gain": -1
  },
  {
   "match": "Move!",
@@ -429,8 +431,8 @@
   "match": "The Mindless Ones have broken through",
   "type": "sfx",
   "atWord": "broken",
-  "sound": "thud",
-  "gain": -3
+  "sound": "zombie_snarl",
+  "gain": -1
  },
  {
   "match": "Back, creatures of the night",
@@ -511,5 +513,19 @@
   "sound": "boom",
   "gain": -2,
   "kick": 0.6
+ },
+ {
+  "type": "sfx",
+  "match": "Let us recite the invocation",
+  "atWord": "recite",
+  "sound": "murmur",
+  "gain": 0
+ },
+ {
+  "type": "sfx",
+  "match": "The Mindless Ones have broken through",
+  "atWord": "Mindless",
+  "sound": "monster_roar",
+  "gain": -6
  }
 ]
