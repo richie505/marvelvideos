@@ -1,0 +1,159 @@
+# DORMAMMU #1 (2025) "Bring On the Bad Guys" - "The Book of the Faltine" by Alex Paknadel, art Javier Pina, colors Erick Arciniega.
+# Backup "Into the Dark Dimension" by Marc Guggenheim, Michael Sta. Maria, Dono Sanchez-Almara (based on Lee/Ditko).
+# Page images: pages/dor2025_hd/pNN.png. shot | motion | narration   (blank line = new paragraph / new voice take)
+# Recap pages from earlier issues: dm10 (Doom), gg26 (Green Goblin), rs20/rs22 (Red Skull).
+# Motion graphics + SFX cues are keyed to narration in projects/dor2025.fx.json.
+
+# --- HOOK ---
+p11@0.05,0.05,0.9,0.5 | push | [ominous] A man summoned Dormammu, and asked him for one thing. Protect me. From all harm.
+p16@0,0,1,0.42 | cut | [wry] And Dormammu kept his word. This man has been shot, stabbed, drowned, gassed, and blown up. And he doesn't have a single scar.
+p19@0.3,0.29,0.7,0.22 | push | [menacing] There's just one problem. Dormammu never said where he would keep him safe.
+p01@0,0,1,1 | pan | This is Dormammu, issue one, from twenty twenty-five. Written by Alex Paknadel, with art by Javier Pina. It's part six of Marvel's Bring On the Bad Guys event, right after Doom, Green Goblin, Abomination, Loki and Red Skull.
+dm10@0,0.645,1,0.33 | push | Quick recap. Mephisto wants the Soul Forge, an ancient artifact that can control every soul on Earth.
+rs22@0,0.15,1,0.18 | pan | To power it, he needs the souls of the descendants of an old cult, the Lords of Darkness.
+gg26@0,0.67,1,0.31 | cut | And his servant, Sister Sorrow, is the one who hunts them down.
+rs20@0,0.57,1,0.21 | push | Last time, Red Skull traded a soul to Mephisto, for a shot at Captain America's.
+p02@0,0,1,0.41 | pull | Now it's Dormammu's turn. But this story isn't really told by Dormammu. It's told by the man who summoned him.
+
+# --- 1907 ---
+p02@0,0,1,0.41 | push | [storyteller] Whitehaven, England. Nineteen oh seven. When he was a boy, only one room in the house was off limits. His father's study.
+p02@0,0.42,0.27,0.5 | pan | His governess told him it was full of enchanted artifacts, from a hidden land.
+p02@0.27,0.45,0.45,0.5 | push | Kamar Taj. They once belonged to his Tibetan grandmother.
+p02@0.74,0.5,0.26,0.5 | push | [ominous] And one night, he opened the door.
+
+p03@0,0,1,0.59 | push | [excited] Inside, his father is fighting a hooded assassin, caught in a glowing green spell.
+p03@0,0.59,1,0.24 | push | [wry] And he's oddly polite about it. Close the door, there's a good chap. You know how lightly your mother sleeps.
+p03@0.3,0.35,0.7,0.27 | cut | [serious] One of dozens of assassins down the centuries, each one trying to wipe out their family line. With that same curious dagger.
+p03@0,0.84,1,0.15 | push | [somber] His father never told him why they kept coming. And his training in the mystic arts began the very next morning.
+
+# --- 1925 ---
+p04@0,0,0.63,0.48 | push | [storyteller] London. Nineteen twenty-five. The boy, James Ravenglass, is grown up now. A stage magician. And his girlfriend Agnes wants to see the dagger.
+p04@0.63,0.09,0.37,0.41 | push | [wry] It vanished from his father's things after the old goat died. Not to worry. I'll be seeing it again soon enough.
+p04@0,0.51,0.46,0.49 | swap | Is the Eternal Footman coming for the Warlock of Soho? [beat] Here's the truth of it, old thing. I am a very poor sorcerer.
+p04@0.46,0.51,0.54,0.49 | push | [menacing] A true magician wouldn't need followers. And he wouldn't look to Dormammu for protection.
+
+p05@0,0,0.52,0.64 | push | [disgusted] We're going to be summoning that? [beat] I'd be more respectful. The ancient Sumerians called him the Lord of Evil. But Dormammu is a true Prince of the Outer Dark.
+p05@0.53,0.02,0.47,0.6 | push | [menacing] Good, evil, all meaningless. The dread Dormammu is above our morality. He simply is.
+p05@0,0.53,0.55,0.47 | swap | You're certain this will work? [beat] Agnes, after tonight, we'll be able to go anywhere. Be whoever we want. I'm no sorcerer, but I know how to strike a bargain.
+p05@0.55,0.57,0.45,0.43 | push | [somber] He puts the peacock crown on his head. Poor Agnes. He should have told her to run.
+
+# --- SISTER SORROW ---
+p06@0,0,0.58,0.53 | pan | [ominous] But the summoning needs sacrifices. And outside the club, a hooded woman arrives. I have business within.
+p06@0.58,0.04,0.42,0.52 | push | [wry] The doorman tells her to get lost. We don't want your sort round here.
+p06@0,0.53,0.56,0.47 | push | [menacing] It's Sister Sorrow. All the hired killers I sent to wipe out this wearisome bloodline...
+p06@0.56,0.58,0.44,0.42 | cut | [menacing] How I've missed the direct approach. So she's the one who's been sending the assassins.
+
+# --- THE RITUAL ---
+p08@0,0,1,0.57 | push | [excited] Inside, James stands before a giant mirror, dressed in green, crowned with peacock feathers. Beloveds, initiates of the Order of the Peacock Quill. Tonight, the great work begins!
+p08@0,0.58,0.7,0.4 | pan | Nothing less than the summoning and binding of the Faltine. Dormammu himself!
+p08@0.5,0.59,0.5,0.12 | push | Let us recite the invocation... together.
+p08@0.6,0.72,0.4,0.26 | push | [ominous] But James only mouths along. He doesn't dare make a sound. The language is old. Older than tongues. Older than tides.
+
+p09@0,0,0.4,0.48 | push | [fearful] And when it's spoken, it comes alive. It reshapes the people saying it.
+p09@0.4,0.04,0.6,0.47 | pan | [somber] He spent seven years recruiting them. And now he's watching them die.
+p09@0,0.53,0.44,0.47 | push | [ominous] The mirror hisses behind him. He can sense Dormammu coming. But he can't bear to look.
+p09@0.44,0.53,0.31,0.47 | swap | [sad] Instead, his eyes find Agnes. Jimmy? [beat] Don't. Don't touch me.
+p09@0.75,0.55,0.25,0.45 | push | [somber] I'm sorry. It's only in that moment that he realizes he truly loved her.
+
+p10@0,0.02,1,0.19 | push | [ominous] Then a red hand grabs the dagger.
+p10@0,0.21,1,0.19 | cut | The mirror cracks.
+p10@0,0.41,1,0.18 | pan | [menacing] Who... dares...
+p10@0,0.6,1,0.18 | push | summon...
+p10@0,0.79,1,0.19 | cut | [angry] Dormammu?
+
+p11@0.05,0,0.9,0.81 | push | [menacing] His burning face fills the room. And James kneels. I, Lord James Ravenglass of Cumberland, First Frater of the Order of the Peacock Quill. I dare. And by the chains of Krakkan, I thrice bind thee!
+p11@0.4,0.35,0.6,0.25 | push | [wry] Your order seems... diminished, little peacock. Did you tell them the rite would take their meager allotment of days?
+p11@0,0.81,1,0.17 | push | [serious] We have business, dread one. I wish to be protected. From all harm.
+
+p12@0,0,0.33,0.51 | push | [menacing] He's bound Dormammu to him. Dormammu has no choice. And yet, his terrible smile doesn't waver. Very well, little peacock. We have a bargain.
+p12@0.33,0,0.67,0.53 | pan | [somber] The attempts on his life stop immediately. He should be happy. But all the gin in London can't blot out the memory of that smile.
+p12@0,0.54,1,0.12 | push | Until a chance meeting at the Midnight Follies cabaret turns it all around.
+p12@0.73,0.69,0.27,0.31 | push | [warm] Her name is Tilda. They elope in the spring of nineteen twenty-six.
+
+# --- THE AIRSHIP ---
+p13@0,0,1,0.23 | pan | [storyteller] By nineteen thirty, he has a good job, and a four year old son, Hugo. He books the family on the maiden voyage of the R one-oh-one. At the time, the largest airship in the world.
+p13@0.03,0.22,0.55,0.46 | push | [somber] Hugo whimpers as they board. He thinks the airship is a hungry monster.
+p13@0.56,0.2,0.44,0.48 | push | [ominous] And the steward has a burning face. Going all the way today, are we, sir? Hugo always saw the truth of things.
+p13@0,0.68,1,0.32 | pan | [somber] They set off to cheering crowds. It doesn't last.
+
+p14@0,0,1,0.37 | push | [ominous] In the early hours, the airship goes into the first of two steep dives. The first wakes Hugo.
+p14@0,0.32,1,0.34 | cut | [excited] The second brings it down in flames, in northern France. Fifty people die instantly. Including Hugo and Tilda.
+p14@0.04,0.66,0.58,0.33 | push | [sad] They found him sifting through the wreckage, looking for his boy.
+p14@0.65,0.68,0.35,0.32 | push | [ominous] And he walked out of the crash completely unscathed.
+
+# --- THE STUDY ---
+p15@0,0.02,1,0.31 | push | [storyteller] At first, the doctors are confused. Then they get excited.
+p15@0,0.33,1,0.18 | pan | And so he's brought here. For further study.
+p15@0,0.52,1,0.25 | push | [serious] He assumes it's British Intelligence. They try every method of execution they can think of.
+p15@0,0.77,1,0.23 | cut | [excited] A firing squad. Nothing.
+
+p16@0,0,1,0.42 | push | [somber] Decades later, he's an old man. I've been shot, stabbed, drowned, gassed, burned, and blown up more times than I can count. You even sealed me inside a barrel of acid once. Yet here I sit, lined but unscarred.
+p16@0,0.44,1,0.24 | swap | Your physical condition isn't in question here, James. I'm here to judge the psychological impact. [beat] Psychological? Yes.
+p16@0.25,0.69,0.55,0.31 | push | [ominous] I see him everywhere. Dormammu. Others too. Mindless, lumbering golems.
+p16@0.78,0.69,0.22,0.31 | push | [wry] They've come to gloat. You see, this is what I wanted.
+
+p17@0.15,0.02,0.7,0.2 | push | [serious] Dormammu swore to keep him safe from all harm. And he was as good as his word.
+p17@0,0.19,1,0.39 | swap | It might not be my place to say, but you don't seem all that angry about any of this, James. [beat] Why on earth would I be, doctor? I brought every atom of this down on my own head.
+p17@0,0.56,0.27,0.42 | push | [ominous] Then the doctor takes off her glasses.
+p17@0.27,0.6,0.73,0.4 | swap | [warm] Thank you for saying that. [beat] Agnes? You can't be here. I watched you...
+
+p18@0,0,0.3,0.42 | push | Later.
+p18@0.3,0,0.7,0.42 | push | [serious] Dormammu didn't protect you, James. He pulled you into his realm, and he's been torturing you ever since. [beat] This isn't real? [beat] No. I can take you home, if you'll let me.
+p18@0,0.44,0.66,0.38 | cut | [excited] But whatever you do...
+p18@0.66,0.44,0.34,0.38 | push | don't look back!
+p18@0,0.83,1,0.16 | cut | [excited] The golems open fire.
+
+p19@0,0,1,0.44 | push | [excited] Move!
+p19@0.3,0.29,0.7,0.22 | push | [menacing] Why are you running, little peacock? [beat] He's found us.
+p19@0,0.44,1,0.24 | pan | [menacing] I held up my end of the bargain. I vowed to keep you safe. And where could be safer, in all the hells...
+p19@0,0.64,1,0.36 | push | [fearful] No. All this time...
+
+p20@0,0,1,0.62 | pull | [menacing] Than the Dark Dimension?
+p20@0.24,0.62,0.56,0.36 | push | [excited] And he looks back. I told you not to look back! Agnes drags him through the mirror.
+
+p21@0,0,0.54,0.5 | push | [warm] Oh, thank you, Agnes. Thank you. [beat] I've got you, my darling. [beat] I'm young. I must have only been in that nightmare for a matter of...
+p21@0.55,0.07,0.23,0.43 | push | [ominous] Agnes?
+p21@0.78,0.07,0.22,0.43 | cut | [fearful] Agnes, your body's still here.
+p21@0,0.5,0.37,0.5 | push | [menacing] Oh, very good, James. I did wonder when you'd catch on.
+p21@0.35,0.5,0.3,0.5 | cut | [angry] And she stabs him in the back. With the dagger.
+p21@0.54,0.5,0.46,0.5 | push | [menacing] My name is Sister Sorrow, and I'm here for your soul.
+
+p22@0,0,1,0.45 | push | [menacing] But Dormammu isn't finished. You plucked one of my playthings from my realm, woman. Tell me why you should not suffer in his place, Sister Sorrow.
+p22@0.4,0.4,0.6,0.6 | swap | [serious] Lord Dormammu, I was tasked with claiming Ravenglass's soul for my master, Mephisto. Would you truly risk open war with the Prince of Lies, over a mere plaything? [beat] Perhaps not. But know this.
+
+# --- INTO THE DARK DIMENSION ---
+p23@0,0,1,0.42 | push | [menacing] Dormammu never forgets an insult. [beat] [storyteller] And that leads into the backup story. Several years later. Doctor Strange's first encounter with the dread Dormammu.
+p23@0.04,0.46,0.29,0.52 | push | [excited] The Mindless Ones have broken through. And Clea panics. We are all doomed!
+p23@0.34,0.46,0.32,0.52 | push | [menacing] I shall attend to you later, Earthling. For the moment, I see a more pressing problem.
+p23@0.67,0.46,0.29,0.52 | push | [excited] Back, creatures of the night! By the seven rings of Raggadorr!
+
+p24@0,0,1,0.31 | push | [excited] Stand still, dreaded one! Let the power of my amulet seep into you, adding to your own!
+p24@0,0.31,1,0.26 | pan | They cannot get any further! It holds! My barrier holds!
+p24@0,0.59,0.72,0.41 | swap | [angry] Curse you, mortal! Curse the fact that I needed your help! [beat] Truly, you are in my debt, Dormammu. I ask only two promises. One. No harm must come to this woman. Two. You must vow never to invade the Earth!
+p24@0.72,0.59,0.28,0.41 | push | [menacing] So be it! But I shall never rest until I have avenged this indignity.
+
+p25@0,0,1,0.22 | swap | What will now become of you, Clea? [beat] No, this is my world. It is here that I belong.
+p25@0,0.22,1,0.21 | push | [warm] Go, man of mystery. And whatever else happens, always know. I shall never forget you.
+p25@0,0.44,1,0.22 | push | [angry] I should kill you for your treachery, woman. But I am spent. Begone from my sight!
+p25@0,0.67,0.49,0.33 | push | Cursed woman. I should have struck her down when I had the chance.
+p25@0.49,0.67,0.51,0.33 | cut | [ominous] Dormammu... I would beg a moment of your time, my lord. It's Sister Sorrow.
+
+p26@0,0,0.47,0.36 | swap | [angry] Sister Sorrow. I am in no mood to deal with Mephisto's lapdog. [beat] Mind your tongue, demon, or I'll cut it out. As it happens, I'm not the woman you're familiar with.
+p26@0.47,0,0.53,0.36 | push | [ominous] I'm from your future. I know why Mephisto wanted Ravenglass's soul all those years ago. And I bring grim news of what's to come.
+p26@0,0.37,1,0.26 | swap | [serious] The Prince of Lies means to power the Soul Forge. [beat] That fool is still chasing the bloodlines of the Lords of Darkness? And do you really think I even care?
+p26@0,0.64,1,0.19 | push | [wry] I know you do. Despite the bargain you just struck with Stephen Strange, I know you want the Earth. It will be far harder to invade, if it's under Mephisto's control.
+p26@0,0.85,1,0.15 | swap | [menacing] I thought you were utterly loyal to the Prince of Lies. [beat] I owe him a debt. One that can never be repaid. Fortunately, however...
+
+p27@0,0,1,0.22 | push | [menacing] I've found a way to free myself.
+p27@0,0.24,1,0.22 | swap | It would seem that's what you need my help for. The Soul Forge is just an excuse. [beat] Very well. Refuse to help me. And watch in silence as Mephisto claims the prize you believe is rightfully yours.
+p27@0,0.48,1,0.23 | swap | [serious] You make a compelling argument. In your future, has Mephisto gotten the forge yet? [beat] Yes. And he has the means to power it. [beat] Then I doubt the two of us alone could defeat him.
+p27@0,0.72,1,0.28 | push | [menacing] Who says there are only two of us?
+
+# --- BREAKDOWN ---
+p03@0,0.84,1,0.15 | push | [serious] So, let's break this down. James Ravenglass comes from a Lord of Darkness bloodline, through his grandmother from Kamar Taj. That's why the assassins kept coming, with that same dagger. They were Sister Sorrow's hired killers, working for Mephisto.
+p11@0.05,0,0.9,0.81 | push | James summoned Dormammu to protect himself. And Dormammu kept the deal, word for word. He hid him in the safest place there is, the Dark Dimension. And tortured him there for decades.
+p21@0.54,0.5,0.46,0.5 | push | [menacing] So Sister Sorrow did what her killers never could. She posed as Agnes, pulled him out, and took his soul for the Soul Forge.
+p26@0.47,0,0.53,0.36 | push | [ominous] But here's the twist. This Sister Sorrow is from the future. She wants out of her debt to Mephisto. And she's quietly building a team to take him down. Starting with Dormammu.
+p27@0,0.72,1,0.28 | push | [wry] And who says there are only two of them? Remember, Loki already found a loophole. And Red Skull doesn't exactly like sharing.
+p28@0.72,0.03,0.28,0.95 | pan | [excited] Six villains. Six daggers. And every one of them leads to the same place.
+p28@0.02,0.12,0.7,0.78 | push | [ominous] Mephisto is next.

@@ -1,0 +1,515 @@
+[
+ {
+  "match": "This is Dormammu, issue one",
+  "type": "cover3d",
+  "title": "DORMAMMU #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "type": "recap",
+  "shots": [
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "type": "action",
+  "shots": [
+   39,
+   40,
+   41,
+   42,
+   43,
+   56,
+   62,
+   75,
+   76,
+   86,
+   94,
+   95
+  ]
+ },
+ {
+  "match": "Whitehaven, England. Nineteen oh seven",
+  "type": "counter",
+  "from": 2025,
+  "to": 1907,
+  "prefix": "",
+  "label": "WHITEHAVEN",
+  "atWord": "Nineteen"
+ },
+ {
+  "match": "London. Nineteen twenty-five",
+  "type": "counter",
+  "from": 1907,
+  "to": 1925,
+  "prefix": "",
+  "label": "LONDON",
+  "atWord": "Nineteen"
+ },
+ {
+  "match": "By nineteen thirty, he has a good job",
+  "type": "counter",
+  "from": 1925,
+  "to": 1930,
+  "prefix": "",
+  "label": "CARDINGTON",
+  "atWord": "nineteen"
+ },
+ {
+  "match": "We have business, dread one",
+  "type": "stamp",
+  "text": "FROM ALL HARM",
+  "atWord": "harm"
+ },
+ {
+  "match": "Very well, little peacock. We have a bargain",
+  "type": "stamp",
+  "text": "WE HAVE A BARGAIN",
+  "atWord": "bargain"
+ },
+ {
+  "match": "And he walked out of the crash",
+  "type": "stamp",
+  "text": "UNSCATHED",
+  "atWord": "unscathed"
+ },
+ {
+  "match": "don't look back!",
+  "type": "stamp",
+  "text": "DON'T LOOK BACK",
+  "atWord": "look"
+ },
+ {
+  "match": "My name is Sister Sorrow, and I'm here",
+  "type": "stamp",
+  "text": "SISTER SORROW",
+  "atWord": "Sorrow"
+ },
+ {
+  "match": "Who says there are only two of us",
+  "type": "stamp",
+  "text": "ONLY TWO?",
+  "atWord": "two"
+ },
+ {
+  "match": "Is the Eternal Footman",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Here's the truth"
+ },
+ {
+  "match": "You're certain this will work",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Agnes, after tonight"
+ },
+ {
+  "match": "Instead, his eyes find Agnes",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Don't"
+ },
+ {
+  "match": "Your physical condition isn't",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Psychological"
+ },
+ {
+  "match": "It might not be my place",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Why on earth"
+ },
+ {
+  "match": "Thank you for saying that",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Agnes? You"
+ },
+ {
+  "match": "Lord Dormammu, I was tasked",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Perhaps not"
+ },
+ {
+  "match": "Curse you, mortal",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Truly, you"
+ },
+ {
+  "match": "What will now become of you",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "No, this is"
+ },
+ {
+  "match": "Sister Sorrow. I am in no mood",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Mind your tongue"
+ },
+ {
+  "match": "The Prince of Lies means to power",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "That fool"
+ },
+ {
+  "match": "I thought you were utterly loyal",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "I owe him"
+ },
+ {
+  "match": "It would seem that's what you need",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Very well. Refuse"
+ },
+ {
+  "match": "You make a compelling argument",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Yes. And he"
+ },
+ {
+  "match": "A man summoned Dormammu",
+  "type": "sfx",
+  "atWord": "Dormammu",
+  "sound": "demon",
+  "gain": -2
+ },
+ {
+  "match": "A man summoned Dormammu",
+  "type": "sfx",
+  "atWord": "harm",
+  "sound": "heartbeat",
+  "gain": -3
+ },
+ {
+  "match": "This man has been shot",
+  "type": "sfx",
+  "atWord": "shot",
+  "sound": "gunshot",
+  "gain": -6
+ },
+ {
+  "match": "Dormammu never said where",
+  "type": "sfx",
+  "atWord": "where",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "Inside, his father is fighting",
+  "type": "sfx",
+  "atWord": "assassin",
+  "sound": "blade",
+  "gain": -3
+ },
+ {
+  "match": "One of dozens of assassins",
+  "type": "sfx",
+  "atWord": "dagger",
+  "sound": "stab",
+  "gain": -6
+ },
+ {
+  "match": "And one night, he opened the door",
+  "type": "sfx",
+  "atWord": "door",
+  "sound": "thud",
+  "gain": -5
+ },
+ {
+  "match": "How I've missed the direct approach",
+  "type": "sfx",
+  "atWord": "missed",
+  "sound": "stab",
+  "gain": -2
+ },
+ {
+  "match": "It's Sister Sorrow. All the hired",
+  "type": "sfx",
+  "atWord": "Sorrow",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "Inside, James stands before a giant mirror",
+  "type": "sfx",
+  "atWord": "begins",
+  "sound": "riser",
+  "gain": -4
+ },
+ {
+  "match": "And when it's spoken, it comes alive",
+  "type": "sfx",
+  "atWord": "alive",
+  "sound": "demon",
+  "gain": -3
+ },
+ {
+  "match": "The mirror hisses behind him",
+  "type": "sfx",
+  "atWord": "hisses",
+  "sound": "heartbeat",
+  "gain": -3
+ },
+ {
+  "match": "Then a red hand grabs the dagger",
+  "type": "sfx",
+  "atWord": "dagger",
+  "sound": "blade"
+ },
+ {
+  "match": "The mirror cracks",
+  "type": "sfx",
+  "atWord": "cracks",
+  "sound": "glass"
+ },
+ {
+  "match": "summon...",
+  "type": "sfx",
+  "atWord": "summon",
+  "sound": "riser",
+  "gain": -2
+ },
+ {
+  "match": "Dormammu?",
+  "type": "sfx",
+  "atWord": "Dormammu",
+  "sound": "explosion"
+ },
+ {
+  "match": "His burning face fills the room",
+  "type": "sfx",
+  "atWord": "face",
+  "sound": "demon"
+ },
+ {
+  "match": "I, Lord James Ravenglass",
+  "type": "sfx",
+  "atWord": "thrice",
+  "sound": "boom",
+  "gain": -5,
+  "kick": 0.4
+ },
+ {
+  "match": "Your order seems... diminished",
+  "type": "sfx",
+  "atWord": "diminished",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "And the steward has a burning face",
+  "type": "sfx",
+  "atWord": "burning",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "In the early hours, the airship",
+  "type": "sfx",
+  "atWord": "dives",
+  "sound": "riser",
+  "gain": -4
+ },
+ {
+  "match": "The second brings it down in flames",
+  "type": "sfx",
+  "atWord": "flames",
+  "sound": "explosion"
+ },
+ {
+  "match": "They found him sifting",
+  "type": "sfx",
+  "atWord": "boy",
+  "sound": "heartbeat",
+  "gain": -5
+ },
+ {
+  "match": "He assumes it's British Intelligence",
+  "type": "sfx",
+  "atWord": "execution",
+  "sound": "tick",
+  "gain": -6
+ },
+ {
+  "match": "A firing squad. Nothing",
+  "type": "sfx",
+  "atWord": "firing",
+  "sound": "gunshot"
+ },
+ {
+  "match": "A firing squad. Nothing",
+  "type": "sfx",
+  "atWord": "Nothing",
+  "sound": "thud",
+  "gain": -4
+ },
+ {
+  "match": "Then the doctor takes off her glasses",
+  "type": "sfx",
+  "atWord": "glasses",
+  "sound": "heartbeat",
+  "gain": -4
+ },
+ {
+  "match": "The golems open fire",
+  "type": "sfx",
+  "atWord": "fire",
+  "sound": "gunshot"
+ },
+ {
+  "match": "Move!",
+  "type": "sfx",
+  "atWord": "Move",
+  "sound": "explosion",
+  "gain": -3
+ },
+ {
+  "match": "Why are you running, little peacock",
+  "type": "sfx",
+  "atWord": "running",
+  "sound": "demon",
+  "gain": -3
+ },
+ {
+  "match": "Than the Dark Dimension",
+  "type": "sfx",
+  "atWord": "Dark",
+  "sound": "boom",
+  "gain": -3,
+  "kick": 0.6
+ },
+ {
+  "match": "And he looks back. I told you",
+  "type": "sfx",
+  "atWord": "looks",
+  "sound": "whoosh",
+  "gain": -3
+ },
+ {
+  "match": "Agnes, your body's still here",
+  "type": "sfx",
+  "atWord": "body's",
+  "sound": "heartbeat",
+  "gain": -2
+ },
+ {
+  "match": "And she stabs him in the back",
+  "type": "sfx",
+  "atWord": "stabs",
+  "sound": "stab"
+ },
+ {
+  "match": "But Dormammu isn't finished",
+  "type": "sfx",
+  "atWord": "finished",
+  "sound": "demon",
+  "gain": -2
+ },
+ {
+  "match": "Dormammu never forgets an insult",
+  "type": "sfx",
+  "atWord": "insult",
+  "sound": "boom",
+  "gain": -4,
+  "kick": 0.4
+ },
+ {
+  "match": "The Mindless Ones have broken through",
+  "type": "sfx",
+  "atWord": "broken",
+  "sound": "thud",
+  "gain": -3
+ },
+ {
+  "match": "Back, creatures of the night",
+  "type": "sfx",
+  "atWord": "Back",
+  "sound": "boom",
+  "gain": -6,
+  "kick": 0.3
+ },
+ {
+  "match": "Stand still, dreaded one",
+  "type": "sfx",
+  "atWord": "Stand",
+  "sound": "riser",
+  "gain": -4
+ },
+ {
+  "match": "They cannot get any further",
+  "type": "sfx",
+  "atWord": "holds",
+  "sound": "boom",
+  "gain": -4,
+  "kick": 0.5
+ },
+ {
+  "match": "I should kill you for your treachery",
+  "type": "sfx",
+  "atWord": "Begone",
+  "sound": "demon",
+  "gain": -3
+ },
+ {
+  "match": "Dormammu... I would beg a moment",
+  "type": "sfx",
+  "atWord": "moment",
+  "sound": "heartbeat",
+  "gain": -4
+ },
+ {
+  "match": "Mind your tongue, demon",
+  "type": "sfx",
+  "atWord": "cut",
+  "sound": "blade",
+  "gain": -4
+ },
+ {
+  "match": "I've found a way to free myself",
+  "type": "sfx",
+  "atWord": "free",
+  "sound": "riser",
+  "gain": -5
+ },
+ {
+  "match": "Who says there are only two of us",
+  "type": "sfx",
+  "atWord": "two",
+  "sound": "boom",
+  "gain": -3,
+  "kick": 0.5
+ },
+ {
+  "match": "Six villains. Six daggers",
+  "type": "sfx",
+  "atWord": "daggers",
+  "sound": "blade",
+  "gain": -3
+ },
+ {
+  "match": "Mephisto is next",
+  "type": "sfx",
+  "atWord": "Mephisto",
+  "sound": "demon"
+ },
+ {
+  "match": "Mephisto is next",
+  "type": "sfx",
+  "atWord": "next",
+  "sound": "boom",
+  "gain": -2,
+  "kick": 0.6
+ }
+]
