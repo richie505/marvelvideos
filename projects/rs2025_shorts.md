@@ -10,3 +10,16 @@ video's SFX track (sfx.wav) and its impact shakes, then music ducked at 0.09. Sc
 6. rsshort6  386.40-413.36 (27s)  "A SOUL FOR A SOUL"                Mephisto in the jeep mirror, the catch    music: 2_strange_stuff
 
 Full video: https://www.youtube.com/watch?v=7ESTLXdS6Fc
+
+## YouTube (titles, descriptions, tags applied via vidIQ 2026-12-23; matched to cuts by their first frame; schedules set by the user, unchanged)
+
+| # | Video | Title (vidIQ score) | Scheduled (UTC) |
+|---|---|---|---|
+| 1 | Qcs4ognnxVk | Red Skull Killed the Wrong Man and the Devil Noticed #redskull #marvel (94) | Dec 23 21:30 |
+| 2 | hiUK5tMxzsA | Red Skull Killed the Same Man Twice #redskull #marvel (87) | Dec 23 19:30 |
+| 3 | 38uZEccohsI | Red Skull Promised the Devil Captain America's Soul #redskull #marvel (87) | Dec 23 23:30 |
+| 4 | f79DTv52S4o | Red Skull Walked Into a Room Full of Clones #redskull #marvel (90) | Dec 23 20:30 |
+| 5 | rEj84NzKgM8 | He Trusted Red Skull. Big Mistake #redskull #marvel (86) | Dec 23 22:30 |
+| 6 | gu_CWc4rPcA | The Devil's Catch: Captain America Must Sign First #redskull #marvel (87) | Dec 24 00:30 |
+
+Description: one-line hook, credit line, full-video link, then hashtags (#shorts last). 12 tags each.
