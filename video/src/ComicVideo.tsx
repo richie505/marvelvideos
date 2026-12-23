@@ -340,7 +340,7 @@ const ShotLayer: React.FC<{
 };
 
 // Camera kick on an impact sound (stab, shot, blast, stamp): a short decaying shake, steady brightness.
-const shakeAt = (impacts: { f: number; amp: number }[], frame: number) => {
+export const shakeAt = (impacts: { f: number; amp: number }[], frame: number) => {
   let dx = 0, dy = 0, sc = 0;
   for (const im of impacts) {
     const t = frame - im.f;

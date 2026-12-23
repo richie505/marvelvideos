@@ -1,5 +1,5 @@
 import { AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Shot, ShotsFile } from "./ComicVideo";
+import { Shot, ShotsFile, shakeAt } from "./ComicVideo";
 import { Embers, LeakBurst, SpeedLines } from "./Fx";
 
 const HOT = new Set(["dramatic", "intense"]);
@@ -116,6 +116,7 @@ export const ComicShort: React.FC<ShortProps> = ({ project, data }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }}>
+      <AbsoluteFill style={{ transform: shakeAt(data.impacts ?? [], frame) }}>
       {data.shots.map((shot, i) => {
         const from = Math.round(shot.start * fps);
         const to = i === data.shots.length - 1 ? durationInFrames : Math.round(data.shots[i + 1].start * fps);
@@ -136,6 +137,7 @@ export const ComicShort: React.FC<ShortProps> = ({ project, data }) => {
           </Sequence>
         );
       })}
+      </AbsoluteFill>
       <div
         style={{
           position: "absolute",

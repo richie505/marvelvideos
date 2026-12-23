@@ -61,6 +61,11 @@ for i in range(len(script)):  # spread unmatched words evenly between their matc
 words = [{"text": t, "start": a, "end": b} for t, (a, b) in zip(script, times)]
 print(f"matched {len(known)}/{len(script)} script words; heard first/last: {heard[0]['text']!r} {heard[-1]['text']!r} at {heard[-1]['end']}")
 
-json.dump({"duration": dur, "hook": hook, "shots": shots, "words": words}, open(d_dir / "shots.json", "w"), indent=1)
+fps = 30
+impacts = [{"f": i["f"] - round(start * fps), "amp": i["amp"]} for i in data.get("impacts", []) if start * fps <= i["f"] < end * fps]
+# Sound effects: the matching slice of the long video's timed SFX track, mixed in after rendering.
+if (s_dir / "sfx.wav").exists():
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(start), "-t", str(dur), "-i", str(s_dir / "sfx.wav"), str(d_dir / "sfx.wav")], check=True)
+json.dump({"duration": dur, "hook": hook, "shots": shots, "words": words, "impacts": impacts}, open(d_dir / "shots.json", "w"), indent=1)
 print(f"{name}: {len(shots)} shots, {dur:.1f}s, {len(words)} words")
 print(" ".join(w["text"] for w in words))
