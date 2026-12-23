@@ -1,0 +1,148 @@
+# RED SKULL #1 (2025) "Bring On the Bad Guys" - "The Devil's in the Red" by Stephanie Phillips, art Tommaso Bianchi, colors Romulo Fajardo Jr.
+# Backup "The Soul Daggers" by Marc Guggenheim, Michael Sta. Maria, Dono Sanchez-Almara.
+# Page images: pages/rs2025_hd/pNN.png. shot | motion | narration   (blank line = new paragraph / new voice take)
+# Recap pages from earlier issues: dm10/dm12 (Doom), lk21 (Loki p21), gg26 (Green Goblin).
+# Motion graphics + SFX cues are keyed to narration in projects/rs2025.fx.json.
+
+# --- HOOK ---
+p03@0,0.25,1,0.55 | push | [ominous] Red Skull just killed a man named Reinhard Kramer. Stabbed him through the heart, and even said, forgive me.
+p04@0.08,0.72,0.92,0.28 | cut | [wry] There's just one problem. The devil says the man he killed... wasn't really Kramer.
+p01@0,0,1,1 | pan | This is Red Skull, issue one, from twenty twenty-five. Written by Stephanie Phillips, with art by Tommaso Bianchi. It's part five of Marvel's Bring On the Bad Guys event, right after Doom, Green Goblin, Abomination and Loki.
+dm10@0,0.645,1,0.33 | push | Quick recap. Mephisto wants the Soul Forge, an ancient artifact that can control every soul on Earth.
+dm12@0,0.51,1,0.25 | pan | To power it, he needs the souls of descendants of an old cult called the Lords of Darkness.
+lk21@0,0,0.68,0.62 | push | So he's been handing out enchanted daggers to villains who owe him. Last time, Loki took one... and found a loophole.
+gg26@0,0.67,1,0.31 | cut | And at Mephisto's side is Sister Sorrow, the girl who made a deal with the devil.
+p01@0.05,0.15,0.75,0.35 | pull | Now it's Red Skull's turn. And his story starts eighty years ago.
+
+# --- 1945 ---
+p04@0,0,0.47,0.38 | push | [storyteller] Nineteen forty-five. Kummersdorf, Germany. A Nazi weapons testing and research facility.
+p04@0.47,0,0.53,0.33 | cut | [serious] The war is almost over. And Red Skull is cutting through the guards to reach one man.
+p04@0.02,0.4,0.98,0.32 | pan | It's done. Reinhard Kramer is dead.
+p04@0.08,0.72,0.92,0.28 | push | [ominous] And a voice answers him. Is he?
+
+p05@0,0,1,0.22 | pan | [serious] Red Skull turns to a mirror. I kept my end of the bargain, Mephisto. Now it's your turn.
+p05@0,0.23,1,0.17 | push | [menacing] And Mephisto grins back from the glass. You agreed to capture the soul of Reinhard Kramer, Red Skull. But I sense no soul.
+p05@0,0.38,1,0.36 | swap | [angry] His blood is on the dagger. His body is right there. [beat] And yet, you have not collected the soul of Reinhard Kramer.
+p05@0,0.74,1,0.26 | cut | [angry] How is that possible? And Red Skull answers the only way he knows. He shoots the mirror.
+
+p06@0,0,1,0.22 | push | [ominous] Then, from the shadows, another voice. Kramer?
+p06@0,0.22,1,0.27 | cut | [excited] A second Reinhard Kramer. Alive, and shooting at him.
+p06@0,0.48,0.66,0.52 | pan | I always knew someone would come for me. And my research.
+p06@0.64,0.48,0.36,0.52 | push | [wry] I just never thought it would be an old ally like you, Johann. Johann Schmidt, by the way, is Red Skull's real name.
+
+p07@0,0,1,0.28 | push | [menacing] Red Skull doesn't even slow down.
+p07@0,0.28,0.85,0.2 | push | Alliances mean little... when the Devil comes to collect.
+p07@0,0.4,1,0.32 | cut | [excited] And he cuts the second Kramer down.
+p07@0,0.7,1,0.3 | push | [somber] Another body hits the floor.
+
+p08@0,0,0.4,0.55 | pan | [wry] I've now killed two Kramers. And yet...
+p08@0.35,0,0.33,0.55 | push | [menacing] I assume I still have not collected the soul you seek. [beat] You assume correctly.
+p08@0.65,0,0.35,0.55 | push | Reinhard was always one of the Reich's finest minds. A visionary. But he clearly mistook obsession for purpose, and let vanity lead him astray.
+p08@0,0.75,1,0.25 | cut | [menacing] Then find the real Reinhard. If you still want your own token of narcissism, Red Skull.
+
+p09@0,0,1,0.3 | push | [wry] I might have chosen the word legacy. [beat] Legacy, obsession, vanity... semantics. Hold a mirror to any of them, and you'll see the same ugly face.
+p09@0,0.3,0.47,0.31 | pan | [serious] You traffic in souls, not philosophy. The deal was made. The terms were clear. I'll find the true Reinhard, and bring you his soul.
+p09@0.47,0.3,0.53,0.31 | push | [menacing] And in time, I'll bring you the soul of Steve Rogers.
+p09@0,0.62,0.33,0.38 | push | [angry] I'll create a hell for Captain America that would make even you blush.
+p09@0.33,0.62,0.34,0.38 | pan | [serious] Then he figures it out. Kramer was never just cloning himself. That would be beneath his talents.
+p09@0.67,0.62,0.33,0.38 | push | No. He believed in refinement. In evolution.
+
+# --- THE CLONE LAB ---
+p10@0.1,0.35,0.9,0.55 | push | [ominous] He didn't want to preserve himself. He wanted to improve himself.
+p10@0,0,1,0.5 | pan | Hidden below the facility is a clone lab. Crackling with power, and full of tanks.
+
+p11@0,0,1,0.37 | pan | [storyteller] Kramer once spoke of the perfected Aryan form. Resilient. Brilliant. Unbreakable. Not for the Reich, but as proof that their vision could endure.
+p11@0.3,0.12,0.7,0.25 | push | [somber] Because the Allies are squeezing Germany like a constrictor. The Americans are breaking through in the west. Dresden is burning.
+p11@0,0.37,1,0.2 | pan | Narcissist. Visionary. Whatever you want to call him, Reinhard is nothing if not a believer.
+p11@0,0.56,1,0.44 | push | [ominous] He believes that if he can become proof of its excellence, the Reich will live on, in his image.
+
+p12@0,0,1,0.27 | push | [ominous] So Red Skull walks down into the basement.
+p12@0,0.27,1,0.25 | pan | [wry] Kramer? I just want to talk.
+p12@0,0.5,1,0.5 | cut | [excited] And the tanks shatter. The clones are awake.
+
+# --- THE CLONES ---
+p13@0,0,0.55,0.25 | cut | [excited] They're all Kramer. And they all want him dead.
+p13@0,0.24,1,0.27 | cut | He shoots one.
+p13@0.4,0.5,0.6,0.22 | cut | Stabs another.
+p13@0,0.72,0.45,0.28 | cut | Throws a third.
+p13@0.45,0.68,0.55,0.32 | push | [menacing] But they just keep coming.
+
+p14@0,0,0.2,0.5 | cut | [excited] It turns into a slaughter.
+p14@0.2,0,0.3,1 | pan | Blades, bullets, bodies everywhere. Red Skull is outnumbered, but never outmatched.
+p14@0.73,0,0.27,0.65 | push | [menacing] I'll kill them all, until I find the real you.
+p14@0.5,0.5,0.25,0.5 | push | Send as many clones as you'd like.
+p14@0.7,0.6,0.3,0.4 | push | [ominous] And a voice answers. You're right. I can't best you in battle, Red Skull.
+
+# --- THE DEAL ---
+p15@0,0,1,0.23 | push | [wry] It's the real Kramer this time. But you know I'm smarter.
+p15@0,0.23,1,0.24 | push | [menacing] Do you think that I wouldn't build all of this without a backup plan? And he's holding a detonator.
+p15@0,0.47,1,0.24 | swap | Your backup plan is self-destruction? [beat] I thought it would help to ensure my work never fell into the hands of the Allied forces. But you need to kill me.
+p15@0,0.71,1,0.29 | push | [ominous] If I take my own life, by my own hands, you won't get what you're after. Will you?
+
+p16@0,0,0.65,0.4 | swap | [angry] Kramer, I... [beat] Back up, or I press it. And drop your weapons. Both of them.
+p16@0,0.4,1,0.32 | pan | [wry] I've worked out enough to know you have no reason of your own to want me dead, Schmidt. Our history is rich, but never filled with malice.
+p16@0,0.7,0.5,0.3 | push | You don't take orders. Which means you've made some kind of deal. A bargain, with my life at the center. So, how about a counter-offer?
+p16@0.5,0.68,0.5,0.32 | push | [excited] Spare me, and together, we can use my research to create a perfect clone of the Fuhrer.
+
+p17@0,0,0.45,0.38 | push | [mocking] And Red Skull just laughs at him. No need to clone abject failure.
+p17@0.45,0,0.55,0.38 | swap | Adolf Hitler, a failure? He created the Red Skull! [beat] The Third Reich is falling to the Allies. It's only a matter of time before they reach Berlin.
+p17@0,0.38,1,0.25 | push | [angry] American and British flags will soar over what should have been a monument. Instead, it's an embarrassment.
+p17@0,0.62,0.5,0.38 | push | [menacing] But I have made a deal. You're correct. A deal that will do more for the cause than this war could ever accomplish.
+p17@0.5,0.62,0.5,0.38 | push | [ominous] Don't. I know you, Reinhard. You would do anything to preserve what the Fuhrer has built.
+
+p18@0,0,0.6,0.42 | swap | Preserve it, and perfect it. [beat] Your deal? It would do that? [beat] Yes. Your life will save Nazi Germany.
+p18@0.6,0,0.4,0.42 | push | [serious] And Kramer gives in. His research uses Atlantean technology, passed down in his family for generations. It can't be replicated. It must be protected. [beat] The remote. I will take care of it, Reinhard.
+p18@0,0.43,1,0.3 | push | [ominous] Kramer hands it over, and raises his arm in a salute.
+p18@0,0.65,1,0.35 | cut | [angry] And mid-salute, Red Skull stabs him.
+
+# --- THE ESCAPE ---
+p19@0,0,1,0.3 | pan | [storyteller] Outside, the snow is falling. Red Skull walks away from the castle.
+p19@0,0.3,1,0.3 | push | He presses the button.
+p19@0,0.58,1,0.42 | cut | [excited] And the whole facility goes up in flames.
+
+p20@0,0,1,0.22 | push | [menacing] Then Mephisto appears in the jeep's mirror. You promised to protect his research. [beat] You lied. [beat] Did I?
+p20@0,0.4,1,0.18 | push | [wry] And they say the Devil deals in deception.
+p20@0,0.57,1,0.21 | swap | [serious] You got what you wanted. Preach to someone else, Mephisto. [beat] Indeed. A soul for a soul. The soul of Steve Rogers, in exchange for the soul of a Lord of Darkness.
+p20@0,0.78,1,0.22 | push | [menacing] But the devil is in the details, isn't it? First, Steve Rogers must sign his soul to me.
+
+# --- NOW ---
+p21@0,0,1,0.5 | pan | [storyteller] And then we jump to the present day. A warehouse, full of crates.
+p21@0,0.5,0.55,0.23 | push | What's the file number again? R eighty-three. Some old World War Two relic. A guy bought it at auction this morning. Need to ship it out, pronto.
+p21@0.55,0.5,0.45,0.23 | push | [wry] Can't imagine having the kind of money you could just throw at old stuff like this.
+p21@0,0.73,0.4,0.27 | push | [ominous] And on the side of the crate, a name. Kramer Technologies.
+p21@0.4,0.73,0.6,0.27 | push | Where are we shipping it? New York City. Some fella named Schmidt.
+
+# --- THE SOUL DAGGERS ---
+p22@0,0,1,0.15 | push | [storyteller] Then comes the backup story, and Sister Sorrow tells us a fairy tale. Once upon a time...
+p22@0,0.15,1,0.18 | pan | there was an order of magic wielders, the Lords of Darkness, who sought control of the world through eldritch means.
+p22@0,0.33,1,0.2 | push | They performed a ritual, using five enchanted daggers.
+p22@0,0.52,1,0.24 | push | [somber] And then, they were all betrayed.
+p22@0,0.76,1,0.24 | cut | [ominous] And slain.
+
+p23@0,0,1,0.12 | pan | The daggers were lost to time, scattered across the globe.
+p23@0,0.1,0.5,0.2 | push | Some were valued.
+p23@0.5,0.1,0.5,0.2 | push | [menacing] Others, coveted. And look who's holding one. Red Skull.
+p23@0,0.3,1,0.7 | pan | [serious] My master bade me to find them all. The endeavor took centuries.
+
+p24@0,0,0.3,0.36 | push | [somber] And hardship.
+p24@0.3,0,0.7,0.36 | pan | I lurked in shadows, learning what I could.
+p24@0,0.36,1,0.3 | cut | [menacing] I struck in darkness, taking that which wasn't mine.
+p24@0,0.66,1,0.34 | swap | [wry] Excellent. You have done well, Sister Sorrow. [beat] Might I ask, what was the point of gathering these? You don't strike me as a man with a fondness for trinkets. [beat] But I am not a man. And these are no mere trinkets.
+
+p25@0,0,0.33,0.46 | push | [menacing] Guo, the master from Kun Lun, had one more secret to reveal.
+p25@0.33,0,0.33,0.46 | push | [wry] After some encouragement, of course.
+p25@0.66,0,0.34,0.46 | swap | These daggers are useless without the souls of the Lords of Darkness who forged them. [beat] But you told me all the dark lords were killed. [beat] They were. By me.
+p25@0,0.46,1,0.27 | pan | [somber] But in my enthusiasm, I made the mistake of destroying their very souls.
+p25@0,0.73,1,0.27 | push | [menacing] However, Guo has since revealed that the souls of their descendants would suffice, to empower the blades once more.
+
+p26@0,0,1,0.18 | push | [ominous] And so, I have a new task for you. Collect the souls of those descended from the Lords of Darkness. [beat] And then?
+p26@0,0.15,1,0.55 | push | [menacing] Then I will have all I need to bring my dominion over Hell... to Earth.
+p26@0,0.85,1,0.15 | pan | To be continued, in Bring On the Bad Guys: Dormammu.
+
+# --- THE BREAKDOWN ---
+p20@0,0.57,1,0.21 | push | [serious] So, let's break this down. Red Skull isn't paying off a debt. He's trading. Kramer's soul for Mephisto, and in return, the soul of Steve Rogers. But there's a catch. Steve has to sign his soul over to Mephisto first.
+p21@0.4,0.73,0.6,0.27 | push | [ominous] And that crate going to a man named Schmidt? That's Kramer's research. The same research Mephisto said Red Skull lied about protecting. Remember his answer. Did I?
+p23@0.5,0.1,0.5,0.2 | cut | [wry] The backup even shows Red Skull already holding one of the soul daggers, long before this deal.
+p26@0,0.15,1,0.55 | push | [ominous] And Mephisto's real goal is bigger than ever. Not just the Soul Forge. Hell, on Earth.
+
+p09@0,0.62,0.33,0.38 | push | Let me know in the comments. Will Red Skull actually get Captain America's soul? [beat] And if you missed them, my videos on Doom, Green Goblin, Abomination and Loki are on the channel. Dormammu is next. I'll see you there.

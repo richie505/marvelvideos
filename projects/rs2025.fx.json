@@ -1,0 +1,325 @@
+[
+ {
+  "match": "This is Red Skull, issue one",
+  "type": "cover3d",
+  "title": "RED SKULL #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "match": "Nineteen forty-five. Kummersdorf",
+  "type": "counter",
+  "from": 2025,
+  "to": 1945,
+  "prefix": "",
+  "label": "KUMMERSDORF",
+  "atWord": "Nineteen"
+ },
+ {
+  "match": "And then we jump to the present day",
+  "type": "counter",
+  "from": 1945,
+  "to": 2025,
+  "prefix": "",
+  "label": "NEW YORK",
+  "atWord": "present"
+ },
+ {
+  "match": "And a voice answers him. Is he",
+  "type": "stamp",
+  "text": "IS HE?",
+  "atWord": "Is"
+ },
+ {
+  "match": "Your backup plan is self-destruction",
+  "type": "stamp",
+  "text": "BACKUP PLAN",
+  "atWord": "backup"
+ },
+ {
+  "match": "Indeed. A soul for a soul",
+  "type": "stamp",
+  "text": "A SOUL FOR A SOUL",
+  "atWord": "soul"
+ },
+ {
+  "match": "Then I will have all I need",
+  "type": "stamp",
+  "text": "HELL ON EARTH",
+  "atWord": "Earth"
+ },
+ {
+  "match": "And on the side of the crate, a name",
+  "type": "stamp",
+  "text": "KRAMER TECH.",
+  "atWord": "Kramer"
+ },
+ {
+  "match": "His blood is on the dagger",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "And yet"
+ },
+ {
+  "match": "Your backup plan is self-destruction",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "I thought it would"
+ },
+ {
+  "match": "Kramer, I... [beat] Back up",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Back up"
+ },
+ {
+  "match": "Adolf Hitler, a failure",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "The Third Reich"
+ },
+ {
+  "match": "Preserve it, and perfect it",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Your deal"
+ },
+ {
+  "match": "You got what you wanted. Preach",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "Indeed"
+ },
+ {
+  "match": "Excellent. You have done well",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Might I ask"
+ },
+ {
+  "match": "These daggers are useless without",
+  "type": "swap",
+  "dir": "rtl",
+  "atPhrase": "But you told me"
+ },
+ {
+  "match": "Red Skull just killed a man named",
+  "type": "sfx",
+  "atWord": "Stabbed",
+  "sound": "stab"
+ },
+ {
+  "match": "Red Skull just killed a man named",
+  "type": "sfx",
+  "atWord": "forgive",
+  "sound": "heartbeat",
+  "gain": -2
+ },
+ {
+  "match": "The devil says the man he killed",
+  "type": "sfx",
+  "atWord": "devil",
+  "sound": "demon",
+  "gain": -2
+ },
+ {
+  "match": "And a voice answers him. Is he",
+  "type": "sfx",
+  "atWord": "Is",
+  "sound": "demon",
+  "gain": -3
+ },
+ {
+  "match": "And Mephisto grins back from the glass",
+  "type": "sfx",
+  "atWord": "grins",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "He shoots the mirror",
+  "type": "sfx",
+  "atWord": "shoots",
+  "sound": "gunshot"
+ },
+ {
+  "match": "He shoots the mirror",
+  "type": "sfx",
+  "atWord": "mirror",
+  "sound": "glass"
+ },
+ {
+  "match": "A second Reinhard Kramer. Alive",
+  "type": "sfx",
+  "atWord": "shooting",
+  "sound": "gunshot",
+  "gain": -2
+ },
+ {
+  "match": "And he cuts the second Kramer down",
+  "type": "sfx",
+  "atWord": "cuts",
+  "sound": "stab"
+ },
+ {
+  "match": "Another body hits the floor",
+  "type": "sfx",
+  "atWord": "body",
+  "sound": "thud"
+ },
+ {
+  "match": "Then find the real Reinhard",
+  "type": "sfx",
+  "atWord": "real",
+  "sound": "glass",
+  "gain": -6,
+  "kick": 0
+ },
+ {
+  "match": "Crackling with power",
+  "type": "sfx",
+  "atWord": "Crackling",
+  "sound": "riser",
+  "gain": -3,
+  "kick": 0
+ },
+ {
+  "match": "And the tanks shatter",
+  "type": "sfx",
+  "atWord": "shatter",
+  "sound": "glass"
+ },
+ {
+  "match": "He shoots one",
+  "type": "sfx",
+  "atWord": "shoots",
+  "sound": "gunshot"
+ },
+ {
+  "match": "Stabs another",
+  "type": "sfx",
+  "atWord": "Stabs",
+  "sound": "stab"
+ },
+ {
+  "match": "Throws a third",
+  "type": "sfx",
+  "atWord": "Throws",
+  "sound": "thud"
+ },
+ {
+  "match": "It turns into a slaughter",
+  "type": "sfx",
+  "atWord": "slaughter",
+  "sound": "blade"
+ },
+ {
+  "match": "Blades, bullets, bodies everywhere",
+  "type": "sfx",
+  "atWord": "bullets",
+  "sound": "gunshot",
+  "gain": -5
+ },
+ {
+  "match": "And he's holding a detonator",
+  "type": "sfx",
+  "atWord": "detonator",
+  "sound": "heartbeat"
+ },
+ {
+  "match": "And mid-salute, Red Skull stabs him",
+  "type": "sfx",
+  "atWord": "stabs",
+  "sound": "stab"
+ },
+ {
+  "match": "He presses the button",
+  "type": "sfx",
+  "atWord": "button",
+  "sound": "tick",
+  "gain": -2,
+  "kick": 0
+ },
+ {
+  "match": "And the whole facility goes up in flames",
+  "type": "sfx",
+  "atWord": "whole",
+  "sound": "explosion"
+ },
+ {
+  "match": "Then Mephisto appears in the jeep's mirror",
+  "type": "sfx",
+  "atWord": "Mephisto",
+  "sound": "demon",
+  "gain": -3
+ },
+ {
+  "match": "Some fella named Schmidt",
+  "type": "sfx",
+  "atWord": "Schmidt",
+  "sound": "boom",
+  "gain": -6,
+  "kick": 0.3
+ },
+ {
+  "match": "And slain",
+  "type": "sfx",
+  "atWord": "slain",
+  "sound": "blade"
+ },
+ {
+  "match": "I struck in darkness",
+  "type": "sfx",
+  "atWord": "struck",
+  "sound": "stab",
+  "gain": -3
+ },
+ {
+  "match": "They were. By me",
+  "type": "sfx",
+  "atWord": "By",
+  "sound": "boom",
+  "gain": -5,
+  "kick": 0.3
+ },
+ {
+  "match": "Then I will have all I need",
+  "type": "sfx",
+  "atWord": "dominion",
+  "sound": "demon"
+ },
+ {
+  "match": "Then I will have all I need",
+  "type": "sfx",
+  "atWord": "Earth",
+  "sound": "boom"
+ },
+ {
+  "type": "action",
+  "shots": [
+   16,
+   18,
+   23,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   70,
+   73,
+   94
+  ]
+ },
+ {
+  "type": "recap",
+  "shots": [
+   4,
+   5,
+   6,
+   7
+  ]
+ }
+]

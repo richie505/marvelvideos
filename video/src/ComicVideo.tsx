@@ -35,7 +35,7 @@ export type Shot = {
   fx?: Fx[];
 };
 
-export type ShotsFile = { duration: number; shots: Shot[]; env?: number[] };
+export type ShotsFile = { duration: number; shots: Shot[]; env?: number[]; impacts?: { f: number; amp: number }[] };
 
 export type ComicProps = {
   project: string;
@@ -217,18 +217,23 @@ const SOFT = new Set(["storyteller", "quietly", "serious"]);
 const isBig = (s: Shot) => HOT.has(s.mood ?? "") || DARK.has(s.mood ?? "");
 
 // How the shot comes in: from the narrator's pause, the scene, the action and the tone.
-type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip" | "rewind"; len: number; dir?: 1 | -1 };
+type Trans = { kind: "cut" | "fade" | "wipe" | "iris" | "zoom" | "whip" | "rewind" | "punch" | "slide" | "spin" | "split"; len: number; dir?: 1 | -1 };
+// energetic tones get the fast moves (whip / punch); the narrator's tags decide, not the panel
+const ENERGY = new Set(["dramatic", "intense", "excited", "angry"]);
 const transIn = (s: Shot, first: boolean, index = 0, sceneNo = 0): Trans => {
   const p = s.pause ?? 0;
+  const dir = (index % 2 ? -1 : 1) as 1 | -1;
   if (first) return { kind: "cut", len: 0 };
   if (s.recapEdge === "in") return { kind: "rewind", len: 14, dir: -1 };
   if (s.recapEdge === "out") return { kind: "rewind", len: 12, dir: 1 };
   if (s.recap) return { kind: "fade", len: 10 };
-  if (s.scene) return [{ kind: "wipe", len: 14 }, { kind: "iris", len: 16 }, { kind: "zoom", len: 14 }][sceneNo % 3] as Trans;
-  if ((s.action || HOT.has(s.mood ?? "")) && p < 0.6) return { kind: "whip", len: 8, dir: index % 2 ? -1 : 1 };
-  if (p < 0.2) return { kind: "cut", len: 0 };
-  if (p < 0.6) return DARK.has(s.mood ?? "") ? { kind: "zoom", len: 10 } : { kind: "fade", len: 5 };
-  return isBig(s) ? { kind: "wipe", len: 12 } : { kind: "fade", len: 12 };
+  if (s.scene)
+    return [{ kind: "wipe", len: 14 }, { kind: "spin", len: 16 }, { kind: "iris", len: 16 }, { kind: "split", len: 14 }, { kind: "zoom", len: 14 }][sceneNo % 5] as Trans;
+  if ((s.action || ENERGY.has(s.mood ?? "")) && p < 0.6)
+    return index % 3 === 2 ? { kind: "punch", len: 7 } : { kind: "whip", len: 8, dir };
+  if (p < 0.2) return index % 4 === 1 ? { kind: "slide", len: 9, dir } : { kind: "cut", len: 0 };
+  if (p < 0.6) return DARK.has(s.mood ?? "") ? { kind: "zoom", len: 10 } : index % 2 ? { kind: "slide", len: 10, dir } : { kind: "fade", len: 6 };
+  return isBig(s) ? { kind: "wipe", len: 12 } : index % 2 ? { kind: "split", len: 12 } : { kind: "fade", len: 12 };
 };
 
 const ShotLayer: React.FC<{
@@ -262,6 +267,14 @@ const ShotLayer: React.FC<{
           transform: `translateX(${(1 - p) * 60 * (tr.dir ?? 1)}%) skewX(${(1 - p) * 14 * (tr.dir ?? 1)}deg)`,
           filter: `blur(${(1 - p) * 14}px) hue-rotate(${(1 - p) * 90}deg)`,
         };
+      else if (tr.kind === "punch")
+        style = { transform: `scale(${1.35 - 0.35 * p})`, filter: `blur(${(1 - p) * 12}px)` };
+      else if (tr.kind === "slide")
+        style = { transform: `translateX(${(1 - p) * 100 * (tr.dir ?? 1)}%)`, boxShadow: "0 0 60px 20px rgba(0,0,0,0.85)" };
+      else if (tr.kind === "spin")
+        style = { opacity: Math.min(1, p * 2), transform: `rotate(${(1 - p) * -12}deg) scale(${1.4 - 0.4 * p})`, filter: `blur(${(1 - p) * 8}px)` };
+      else if (tr.kind === "split")
+        style = { clipPath: `inset(0 ${(1 - p) * 50}% 0 ${(1 - p) * 50}%)` };
       else if (tr.kind === "whip")
         style = { transform: `translateX(${(1 - p) * 100 * (tr.dir ?? 1)}%)`, filter: `blur(${(1 - p) * 18}px)` };
       else style = { opacity: p };
@@ -326,6 +339,20 @@ const ShotLayer: React.FC<{
   );
 };
 
+// Camera kick on an impact sound (stab, shot, blast, stamp): a short decaying shake, steady brightness.
+const shakeAt = (impacts: { f: number; amp: number }[], frame: number) => {
+  let dx = 0, dy = 0, sc = 0;
+  for (const im of impacts) {
+    const t = frame - im.f;
+    if (t < 0 || t > 14) continue;
+    const k = Math.pow(1 - t / 14, 2) * im.amp;
+    dx += k * 16 * Math.sin(t * 2.3);
+    dy += k * 10 * Math.cos(t * 2.9);
+    sc = Math.max(sc, k * 0.035);
+  }
+  return dx || dy ? `translate(${dx.toFixed(2)}px, ${dy.toFixed(2)}px) scale(${(1.03 + sc).toFixed(4)})` : undefined;
+};
+
 // Vignette that breathes with the narrator: tighter in the quiet, opening up as he speaks.
 const VoiceVignette: React.FC<{ env: number[] }> = ({ env }) => {
   const frame = useCurrentFrame();
@@ -371,7 +398,7 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
-      <AbsoluteFill style={{ opacity: fade }}>
+      <AbsoluteFill style={{ opacity: fade, transform: shakeAt(fx ? data.impacts ?? [] : [], frame) }}>
         {data.shots.map((shot, i) => {
           const { from, frames } = spans[i];
           const last = i === data.shots.length - 1;
@@ -414,7 +441,7 @@ export const ComicVideo: React.FC<ComicProps> = ({ project, music, musicVolume, 
               const { from, frames } = spans[i];
               const out: React.ReactNode[] = [];
               const tr = transIn(shot, i === 0, i, sceneNo[i]);
-              if (tr.kind === "whip")
+              if (tr.kind === "whip" || tr.kind === "punch")
                 out.push(
                   <Sequence key={`sl${i}`} from={from} durationInFrames={12} layout="none">
                     <SpeedLines frames={12} dir={tr.dir} seed={i} />

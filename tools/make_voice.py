@@ -223,7 +223,12 @@ def main():
         for j, b in enumerate(para):
             s = starts[spans[j]] if spans[j] < len(starts) else 0
             e = starts[spans[j + 1]] if j + 1 < len(para) else length
-            shots.append({**b, "start": round(offset + s, 3), "end": round(offset + e, 3)})
+            shot = {**b, "start": round(offset + s, 3), "end": round(offset + e, 3)}
+            if a.takes:  # each spoken word's start, relative to the shot (overlays and SFX hit on the word)
+                bt = TAG.sub(lambda m: " " * len(m.group()), b["text"])
+                shot["words"] = [round(starts[spans[j] + m.start()] - s, 2) for m in re.finditer(r"\S+", bt)
+                                 if norm(m.group()) and spans[j] + m.start() < len(starts)]
+            shots.append(shot)
         offset += length + GAP
 
     # concatenate chunks with a short breath between paragraphs

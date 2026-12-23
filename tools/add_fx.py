@@ -92,11 +92,16 @@ if a.fx:
             i = next((k for k in range(len(words)) if words[k:k + len(ph)] == ph), None)
             if i is None:
                 raise SystemExit(f"phrase not in line: {' '.join(ph)}")
-            f["at"] = round(i / max(1, len(words)) * (hit["end"] - hit["start"]), 2)
+            wt = hit.get("words")
+            f["at"] = round(wt[i] if wt and len(wt) == len(words) else i / max(1, len(words)) * (hit["end"] - hit["start"]), 2)
         if "atWord" in f:  # place the overlay where that word falls, by its share of the line
             words = norm(hit["text"]).split(); w = norm(f.pop("atWord")).split()[0]
             i = words.index(w) if w in words else 0
-            f["at"] = round(max(0.1, i / max(1, len(words)) * (hit["end"] - hit["start"]) - 0.2), 2)
+            wt = hit.get("words")
+            if wt and len(wt) == len(words):  # real word timing from the voice take
+                f["at"] = round(max(0.0, wt[i] - (0.0 if f["type"] == "sfx" else 0.12)), 2)
+            else:
+                f["at"] = round(max(0.1, i / max(1, len(words)) * (hit["end"] - hit["start"]) - 0.2), 2)
         hit.setdefault("fx", []).append(f)
         print("fx", f["type"], "->", hit["text"][:50])
 
