@@ -144,7 +144,7 @@
   "gain": -2
  },
  {
-  "match": "Can you feel it? [ominous] All over",
+  "match": "Can you feel it?",
   "type": "sfx",
   "atWord": "feel",
   "sound": "heartbeat",
@@ -263,7 +263,7 @@
   "gain": -1
  },
  {
-  "match": "Hold! The matter",
+  "match": "of the Forge. Hold!",
   "type": "sfx",
   "atWord": "Hold",
   "sound": "stamp",
