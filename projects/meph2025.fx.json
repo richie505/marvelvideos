@@ -1,0 +1,382 @@
+[
+ {
+  "match": "This is Mephisto, issue one",
+  "type": "cover3d",
+  "title": "MEPHISTO #1",
+  "subtitle": "2025 \u00b7 BRING ON THE BAD GUYS"
+ },
+ {
+  "type": "recap",
+  "shots": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "type": "action",
+  "shots": [
+   21,
+   38,
+   40,
+   47,
+   72,
+   73,
+   78,
+   80,
+   89,
+   99
+  ]
+ },
+ {
+  "match": "Eight billion of them",
+  "type": "counter",
+  "from": 0,
+  "to": 8,
+  "prefix": "",
+  "label": "BILLION SOULS",
+  "atWord": "billion"
+ },
+ {
+  "match": "Bring on the bad guys! Every villain",
+  "type": "stamp",
+  "text": "BRING ON THE BAD GUYS",
+  "atWord": "guys"
+ },
+ {
+  "match": "It begins.",
+  "type": "stamp",
+  "text": "IT BEGINS",
+  "atWord": "begins"
+ },
+ {
+  "match": "Is erased. Her contract",
+  "type": "stamp",
+  "text": "DEBT ERASED",
+  "atWord": "erased"
+ },
+ {
+  "match": "She tricked the devil",
+  "type": "sfx",
+  "atWord": "devil",
+  "sound": "demon",
+  "gain": -2
+ },
+ {
+  "match": "Eight billion of them",
+  "type": "sfx",
+  "atWord": "billion",
+  "sound": "riser",
+  "gain": -4
+ },
+ {
+  "match": "To pull it off, she needed an army",
+  "type": "sfx",
+  "atWord": "army",
+  "sound": "whoosh",
+  "gain": -3
+ },
+ {
+  "match": "Quick recap",
+  "type": "sfx",
+  "atWord": "recap",
+  "sound": "rewind",
+  "gain": -3
+ },
+ {
+  "match": "And Mephisto kept his word",
+  "type": "sfx",
+  "atWord": "lightning",
+  "sound": "boom",
+  "gain": -4
+ },
+ {
+  "match": "Which brings us to Hell",
+  "type": "sfx",
+  "atWord": "Hell",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "No. And Doom grabs her",
+  "type": "sfx",
+  "atWord": "grabs",
+  "sound": "thud",
+  "gain": -2
+ },
+ {
+  "match": "Sister Sorrow. Attend to me",
+  "type": "sfx",
+  "atWord": "Attend",
+  "sound": "demon",
+  "gain": -2
+ },
+ {
+  "match": "She leaps at him",
+  "type": "sfx",
+  "atWord": "leaps",
+  "sound": "swoosh_soft",
+  "gain": -2
+ },
+ {
+  "match": "He swats her out of the air",
+  "type": "sfx",
+  "atWord": "swats",
+  "sound": "thud",
+  "gain": 0
+ },
+ {
+  "match": "And she goes up in flames",
+  "type": "sfx",
+  "atWord": "flames",
+  "sound": "explosion",
+  "gain": -3
+ },
+ {
+  "match": "It begins.",
+  "type": "sfx",
+  "atWord": "begins",
+  "sound": "boom",
+  "gain": -2
+ },
+ {
+  "match": "Can you feel it? [ominous] All over",
+  "type": "sfx",
+  "atWord": "feel",
+  "sound": "heartbeat",
+  "gain": -3
+ },
+ {
+  "match": "All over the world. New York",
+  "type": "sfx",
+  "atWord": "world",
+  "sound": "murmur",
+  "gain": -6
+ },
+ {
+  "match": "I'm going to destroy the Forge",
+  "type": "sfx",
+  "atWord": "destroy",
+  "sound": "stamp",
+  "gain": -4
+ },
+ {
+  "match": "Bring on the bad guys! Every villain",
+  "type": "sfx",
+  "atWord": "Bring",
+  "sound": "riser",
+  "gain": -3
+ },
+ {
+  "match": "Doctor Doom. So powerful",
+  "type": "sfx",
+  "atWord": "Doom",
+  "sound": "stamp",
+  "gain": -6
+ },
+ {
+  "match": "The dread Dormammu",
+  "type": "sfx",
+  "atWord": "Dormammu",
+  "sound": "stamp",
+  "gain": -6
+ },
+ {
+  "match": "Loki. A literal god",
+  "type": "sfx",
+  "atWord": "Loki",
+  "sound": "stamp",
+  "gain": -6
+ },
+ {
+  "match": "The Red Skull. The human",
+  "type": "sfx",
+  "atWord": "Skull",
+  "sound": "stamp",
+  "gain": -6
+ },
+ {
+  "match": "The Green Goblin. Norman",
+  "type": "sfx",
+  "atWord": "Goblin",
+  "sound": "stamp",
+  "gain": -6
+ },
+ {
+  "match": "And the Abomination. As strong",
+  "type": "sfx",
+  "atWord": "Abomination",
+  "sound": "monster_roar",
+  "gain": -6
+ },
+ {
+  "match": "Have some! He blasts",
+  "type": "sfx",
+  "atWord": "blasts",
+  "sound": "explosion",
+  "gain": -2
+ },
+ {
+  "match": "Then the Abomination gets him in a headlock",
+  "type": "sfx",
+  "atWord": "headlock",
+  "sound": "monster_roar",
+  "gain": -3
+ },
+ {
+  "match": "Are in this very chamber",
+  "type": "sfx",
+  "atWord": "chamber",
+  "sound": "demon",
+  "gain": -4
+ },
+ {
+  "match": "You tax Doom's patience",
+  "type": "sfx",
+  "atWord": "patience",
+  "sound": "boom",
+  "gain": -2
+ },
+ {
+  "match": "And Dormammu zaps Loki",
+  "type": "sfx",
+  "atWord": "zaps",
+  "sound": "explosion_distant",
+  "gain": -2
+ },
+ {
+  "match": "The Red Skull has fled",
+  "type": "sfx",
+  "atWord": "fled",
+  "sound": "swoosh_soft",
+  "gain": -3
+ },
+ {
+  "match": "And then does what needs to be done",
+  "type": "sfx",
+  "atWord": "blasts",
+  "sound": "explosion",
+  "gain": -1
+ },
+ {
+  "match": "Hold! The matter",
+  "type": "sfx",
+  "atWord": "Hold",
+  "sound": "stamp",
+  "gain": -3
+ },
+ {
+  "match": "So Doom conjures",
+  "type": "sfx",
+  "atWord": "conjures",
+  "sound": "riser",
+  "gain": -4
+ },
+ {
+  "match": "sends every villain back",
+  "type": "sfx",
+  "atWord": "villain",
+  "sound": "whoosh",
+  "gain": -3
+ },
+ {
+  "match": "Now I remember. And he grabs",
+  "type": "sfx",
+  "atWord": "grabs",
+  "sound": "thud",
+  "gain": -1
+ },
+ {
+  "match": "And he's gone",
+  "type": "sfx",
+  "atWord": "gone",
+  "sound": "whoosh",
+  "gain": -4
+ },
+ {
+  "match": "What. Have. You. Done?",
+  "type": "sfx",
+  "atWord": "Done",
+  "sound": "boom",
+  "gain": -2
+ },
+ {
+  "match": "And now she wields it",
+  "type": "sfx",
+  "atWord": "wields",
+  "sound": "riser",
+  "gain": -4
+ },
+ {
+  "match": "put out the very fires",
+  "type": "sfx",
+  "atWord": "ashes",
+  "sound": "demon",
+  "gain": -2
+ },
+ {
+  "match": "Is erased. Her contract",
+  "type": "sfx",
+  "atWord": "flames",
+  "sound": "explosion_distant",
+  "gain": -4
+ },
+ {
+  "match": "It is the King of Lies you ser",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "I don't serve"
+ },
+ {
+  "match": "To deprive you of the thing yo",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Hmm. I must"
+ },
+ {
+  "match": "But she isn't done. The souls ",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "That's not untrue."
+ },
+ {
+  "match": "As the human expression goes. ",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "The army that"
+ },
+ {
+  "match": "Feh. Humans.",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "No, I am"
+ },
+ {
+  "match": "Surrender the Forge. Or I shal",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "You proceed under"
+ },
+ {
+  "match": "The matter is settled. The For",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "The Frau speaks"
+ },
+ {
+  "match": "Mephisto steps out of the shad",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Apparently, Doom figured"
+ },
+ {
+  "match": "Lucky for you, and the world, ",
+  "type": "swap",
+  "dir": "ltr",
+  "atPhrase": "Then what is"
+ }
+]

@@ -1,0 +1,158 @@
+# MEPHISTO #1 (2025) "Bring On the Bad Guys" finale - written by Marc Guggenheim, art Alvaro Lopez, colors Neeraj Menon, cover Lee Bermejo.
+# Page images: pages/meph2025_hd/pNN.png. shot | motion | narration   (blank line = new paragraph / new voice take)
+# Recap pages from earlier issues: dm05 (Doom), gg26 (Green Goblin), ab22/ab27 (Abomination), lk21 (Loki), rs22 (Red Skull), dr21 (Dormammu).
+# Motion graphics + SFX cues are keyed to narration in projects/meph2025.fx.json.
+
+# --- HOOK ---
+p25@0.5,0.02,0.47,0.46 | push | [ominous] She tricked the devil. The Prince of Lies himself. And now she controls every soul on Earth.
+p25@0.57,0.66,0.41,0.32 | cut | [menacing] Eight billion of them. And she's threatening to use them to put out the fires of Hell.
+p15@0,0,1,1 | pan | [excited] To pull it off, she needed an army. Doom. Dormammu. Loki. Red Skull. Abomination. And the Green Goblin. All in one room.
+p01@0,0.05,1,0.95 | pan | This is Mephisto, issue one, from twenty twenty-five. Written by Marc Guggenheim, with art by Alvaro Lopez. It's the grand finale of Marvel's Bring On the Bad Guys event. Seven issues, seven villains, one devil.
+
+# --- RECAP ---
+rs22@0,0.33,1,0.2 | push | [storyteller] Quick recap. Centuries ago, a cult called the Lords of Darkness built the Soul Forge, using five enchanted daggers. Whoever powers it controls every soul on Earth.
+dm05@0,0,1,0.22 | cut | Mephisto wants it. So he spent this whole event handing out soul daggers, to villains who owed him.
+ab22@0.04,0.595,0.92,0.382 | pan | The Abomination filled one.
+lk21@0,0,0.68,0.62 | cut | [wry] Loki took another... and found a loophole.
+dr21@0.54,0.5,0.46,0.5 | push | And doing the dirty work at his side was Sister Sorrow. Real name, Sorana.
+gg26@0,0.67,1,0.31 | push | [somber] A girl who made a deal with the devil, to save her father's soul.
+ab27@0.04,0.495,0.49,0.223 | pull | [bitter] And Mephisto kept his word. He freed her father. And then let the lightning take him. Freedom, not life. The devil always gets his due.
+
+# --- HELL ---
+p03@0,0,1,0.25 | push | [ominous] Which brings us to Hell. The final home of the damned.
+p03@0.04,0.26,0.45,0.28 | pan | [storyteller] Sister Sorrow walks past the souls of those whose sins earned them an eternity of punishment. And one of those sins is pride.
+p03@0.56,0.26,0.4,0.28 | push | There's a special place down here, for people who thought they could outwit Mephisto. Bargain with the devil, and come out ahead.
+p03@0.3,0.55,0.7,0.45 | push | [sad] She knows. She's guilty of that same sin. And yet, it's her father who burns. In infinite torment.
+
+p04@0.04,0.03,0.45,0.32 | push | [somber] For countless years, she's tried to free him. But Hell is Mephisto's prison. There is no escape.
+p04@0.51,0.03,0.45,0.32 | push | [angry] So all she has left... is revenge. She's waited for the perfect moment, to deny Mephisto the one thing he covets.
+p04@0,0.36,1,0.19 | pan | [tender] Patience, father. A small quantum of retribution is finally at hand. I've made another bargain...
+p04@0,0.56,1,0.15 | push | [menacing] With a different kind of devil. One known as Doctor Doom.
+
+# --- DOOM ---
+p04@0,0.72,1,0.25 | swap | [cold] It is the King of Lies you serve, isn't it? [beat] I don't serve Mephisto. We have an arrangement. It serves me.
+p05@0,0.03,1,0.23 | cut | [cold] No. And Doom grabs her by the throat.
+p05@0.04,0.24,0.45,0.26 | swap | [menacing] You attempt to deceive Doom. In truth, you chafe against this arrangement. Your heart holds nothing but venom for the Prince of Darkness.
+p05@0,0.51,1,0.2 | push | Perhaps we can come to an accord. [beat] I'm listening.
+p05@0.51,0.72,0.45,0.25 | push | [serious] Mephisto wants to repower the Soul Forge. He can't, yet. But once he does, he'll have dominion over every soul, in Hell and on Earth.
+
+p06@0.04,0.03,0.55,0.18 | push | [cold] And Doom cannot abide that kind of power in Mephisto's hands. So they strike a deal.
+p06@0.04,0.22,0.36,0.18 | pan | Doom gives her access to his technology. A platform...
+p06@0.42,0.22,0.54,0.18 | push | [excited] That lets her move through time. That's how she's been reaching all these villains, across history. And that's the Abomination, waiting in the background.
+p06@0,0.41,1,0.15 | pan | [ominous] Back in Hell, she kneels beside her father. And waits for her master's voice.
+p06@0,0.57,1,0.4 | push | [menacing] Sister Sorrow. Attend to me.
+
+# --- THE FIVE DAGGERS ---
+p07@0,0,1,0.29 | push | [wry] Most excellent. You have done well. All five daggers float before the Soul Forge. How much trouble did you have getting them? [beat] There were some challenges. But I overcame them.
+p07@0.03,0.3,0.27,0.26 | swap | [suspicious] So, she has to ask. You have all five daggers, each one filled with the souls of the Lords of Darkness's descendants.
+p07@0.71,0.3,0.27,0.26 | push | Why haven't you used them yet?
+p07@0.03,0.55,0.94,0.43 | push | [menacing] Because there's one final step. A ritual, on the altar of the original Lords of Darkness. Won't you accompany me?
+
+p08@0.03,0.02,0.62,0.28 | pan | [storyteller] And here we are. The former sanctum of the Lords of Darkness. The mystic powers are still strong here. Can you feel it?
+p08@0.66,0.02,0.31,0.28 | push | [awed] I can. They're radiating off the Soul Forge.
+p08@0.03,0.31,0.47,0.36 | push | It's as if the Forge wants to be powered. To finish what was started centuries ago.
+p08@0.03,0.66,0.94,0.32 | push | [ominous] Mephisto spreads his arms, and starts the chant. And Sister Sorrow lets him. Letting him begin the ritual was part of her bargain with Doom.
+
+# --- BETRAYAL ---
+p09@0,0,1,0.34 | push | [intense] But she's done honoring bargains made with devils. She leaps at him, staff first.
+p09@0.03,0.34,0.28,0.32 | cut | [wry] Oh, Sorana...
+p09@0.31,0.34,0.66,0.32 | cut | [menacing] He swats her out of the air without even looking. I'm disappointed in you.
+p09@0.03,0.66,0.94,0.32 | swap | [cold] Not that you'd betray me, of course. I assumed as much when I let your father perish. It was only a matter of time before you made a sloppy grab at vengeance.
+
+p10@0.03,0.02,0.34,0.29 | push | [menacing] But this? Now? Why make your stand over something as insignificant as the souls of mortals?
+p10@0.37,0.02,0.39,0.29 | swap | [defiant] To deprive you of the thing you desire. [beat] Hmm. I must say. As vendettas go...
+p10@0.76,0.02,0.21,0.29 | push | [wry] Kind of lame.
+p10@0.03,0.31,0.94,0.39 | pan | [ominous] Now, where was I? Oh yes. And the daggers spin around the Forge as he finishes the incantation.
+p10@0.03,0.71,0.94,0.27 | push | [annoyed] Then she tries again. Another desperate attack? Really?
+
+p11@0.03,0.02,0.94,0.3 | cut | [intense] Can't you see I'm busy? And she goes up in flames.
+p11@0.03,0.33,0.47,0.23 | push | [sad] She crashes to the floor, burning.
+p11@0.5,0.33,0.47,0.23 | push | [ominous] And Mephisto speaks the final words. Give me power over every soul, on Earth, and in Hell.
+p11@0.03,0.56,0.94,0.21 | push | [menacing] And...
+p11@0.03,0.77,0.94,0.21 | push | [menacing] It begins.
+
+# --- EVERY SOUL ON EARTH ---
+p12@0.03,0.03,0.94,0.23 | push | [menacing] Can you feel it?
+p12@0,0.27,0.31,0.73 | pan | [ominous] All over the world. New York...
+p12@0.33,0.27,0.34,0.73 | pan | Paris...
+p12@0.69,0.27,0.31,0.73 | pan | [ominous] Tokyo. Every soul on Earth begins to bend to his will. Their eyes turn red.
+p13@0,0,1,0.39 | push | [menacing] To me. And I don't mind saying... it feels good.
+p13@0.03,0.38,0.94,0.36 | swap | [defiant] But she isn't done. The souls of Hell and Earth stay in your control only as long as the Forge does. [beat] That's not untrue. Your point?
+p13@0.03,0.74,0.94,0.24 | push | [defiant] I'm going to destroy the Forge.
+
+p14@0.03,0.02,0.31,0.27 | push | [wry] Mephisto tries not to laugh.
+p14@0.35,0.02,0.62,0.27 | cut | [laughs] He fails.
+p14@0.03,0.29,0.94,0.45 | swap | [wry] As the human expression goes. You and what army? [beat] The army that I have assembled.
+p14@0.03,0.74,0.94,0.24 | push | [menacing] Doom...
+
+# --- BRING ON THE BAD GUYS ---
+p15@0,0,1,1 | pan | [excited] Bring on the bad guys! Every villain from this event, pulled out of time and into this chamber. She calls it a juvenile name for her army. Each of them connected to the daggers. And each of them refusing to be Mephisto's puppet.
+p16@0.03,0.02,0.47,0.32 | push | [dramatic] Doctor Doom. So powerful, he commands a nation.
+p16@0.5,0.02,0.47,0.32 | push | The dread Dormammu. Even more powerful than Doom, with dominion over an entire dimension.
+p16@0.03,0.34,0.47,0.32 | push | Loki. A literal god.
+p16@0.5,0.34,0.47,0.32 | push | [menacing] The Red Skull. The human embodiment of evil.
+p16@0.03,0.66,0.47,0.32 | push | The Green Goblin. Norman Osborn's twisted, deadly alter ego.
+p16@0.5,0.66,0.47,0.32 | push | And the Abomination. As strong as the Hulk, with Emil Blonsky's devious mind.
+
+# --- THE BRAWL ---
+p17@0.03,0.02,0.35,0.26 | push | [wry] Well. This is rather disappointing, I must say.
+p17@0.38,0.02,0.59,0.26 | push | [menacing] But you're too late. The Forge is powered. Every soul in Hell and on Earth is falling to my will. And it gives me power. Here...
+p17@0.03,0.28,0.94,0.43 | cut | [excited] Have some! He blasts the Goblin, who just cackles. Hah! Now we're cooking!
+p17@0.03,0.7,0.94,0.29 | push | [intense] Then the Abomination gets him in a headlock. I have him! And I will break the demon's neck.
+
+p18@0.03,0.02,0.37,0.35 | push | [menacing] Allow me. As one demon to another...
+p18@0.41,0.02,0.56,0.35 | push | [menacing] I think not. You all forget. Some of the souls I now control...
+p18@0.03,0.37,0.94,0.37 | pan | [ominous] Are in this very chamber. The Abomination's eyes go red. So do the Goblin's. And Loki's.
+p18@0.03,0.74,0.94,0.24 | pan | [wry] Three villains turn on the other two. And Doom just says, bah.
+
+p19@0.03,0.02,0.47,0.32 | cut | [cold] You tax Doom's patience with this trickery.
+p19@0.5,0.02,0.47,0.32 | swap | [wry] Feh. Humans. [beat] No, I am a god, foul creature.
+p19@0.03,0.34,0.94,0.27 | cut | [cold] You are pathetic. And Dormammu zaps Loki and the Goblin at once.
+p19@0.03,0.62,0.94,0.36 | pan | [suspicious] It's total chaos. And in the middle of it, Sister Sorrow looks around, and notices something. The Red Skull has fled.
+
+# --- RED SKULL ---
+p20@0.03,0.02,0.94,0.19 | push | [suspicious] Along with the Forge.
+p20@0.03,0.21,0.94,0.19 | pan | [wry] Just as she anticipated. Though, she admits, she expected Loki to be the one who betrayed her.
+p20@0.03,0.41,0.47,0.38 | swap | [cold] This was not our arrangement, Herr Skull.
+p20@0.5,0.41,0.47,0.38 | push | [menacing] Foolish woman. It was always my arrangement. Ever since you told me about the Forge, I knew I had to win it for the Fuhrer.
+p20@0.03,0.79,0.94,0.19 | swap | [defiant] Surrender the Forge. Or I shall destroy it. [beat] You proceed under a delusion of grandeur.
+
+p21@0.04,0.03,0.51,0.31 | pan | [menacing] Evidently pleased with yourself, for bringing together such a formidable group.
+p21@0.56,0.03,0.4,0.31 | push | [menacing] But I am fueled by momentous purpose. I am the living embodiment of the greatest nation history has ever known.
+p21@0,0.34,0.46,0.66 | cut | [cold] She listens for as long as she can stomach it. And then does what needs to be done. She blasts the Forge right out of his hands.
+p21@0.46,0.34,0.5,0.63 | push | [angry] Nein! Stupid cow! Do you have any idea what you've done? [beat] Yes.
+
+p22@0,0,1,0.28 | push | [serious] I've ended the danger of the Forge. Hold!
+p22@0.03,0.28,0.54,0.32 | swap | The matter is settled. The Forge is no more. [beat] The Frau speaks the truth. She burned it right out of my hands.
+p22@0.57,0.28,0.4,0.32 | push | [calm] I have achieved my objective. Further fighting is pointless.
+p22@0.03,0.6,0.4,0.38 | swap | [wry] That's only true if we don't decide to team up, as they say, and kill you.
+p22@0.44,0.6,0.54,0.38 | push | [menacing] You're welcome to try. But it will not go well for you.
+
+# --- DOOM'S MERCY ---
+p23@0.03,0.02,0.23,0.32 | push | [storyteller] So Doom conjures...
+p23@0.27,0.02,0.7,0.32 | pan | And sends every villain back to their own time. Loki gets the best exit line. Well, that was fun while it lasted.
+p23@0.03,0.34,0.27,0.28 | push | [cold] Now. Where did we leave off? Oh, yes.
+p23@0.3,0.34,0.67,0.28 | cut | [menacing] Now I remember. And he grabs her by the throat. Again.
+p23@0.03,0.63,0.94,0.35 | push | [cold] You were at Doom's mercy.
+
+p24@0.03,0.02,0.47,0.3 | swap | [cold] We made a bargain. Doom would spare your life, in exchange for your help getting the Forge. And you reneged. Foolish.
+p24@0.5,0.02,0.47,0.3 | push | [thoughtful] And yet... you did it to frustrate Mephisto's plans.
+p24@0.03,0.32,0.52,0.3 | push | [wry] And this amuses Doom. He lets her go.
+p24@0.55,0.32,0.42,0.3 | push | [cold] As does the thought, that there's a new piece on the board, who can keep Mephisto in check. And he's gone.
+p24@0.03,0.62,0.47,0.36 | swap | [suspicious] Mephisto steps out of the shadows. What did he mean by that? [beat] Apparently, Doom figured out what I've done, and finds it... intriguing.
+p24@0.5,0.62,0.47,0.36 | push | [angry] What. Have. You. Done?
+
+# --- THE TWIST ---
+p25@0.03,0.02,0.47,0.46 | push | [triumphant] I deceived the Prince of Lies himself. What looked like her destroying the Forge was really a transportation spell.
+p25@0.5,0.02,0.47,0.46 | push | [menacing] And now she wields it. With control over every soul on Earth.
+p25@0.03,0.48,0.94,0.17 | pan | [cold] You're welcome to try and take it from me. But there are over eight billion souls on Earth. And they are all under my command.
+p25@0.03,0.66,0.53,0.32 | swap | [calm] Lucky for you, and the world, I suppose, she has no interest in power. No appetite for controlling others. [beat] Then what is it you want? [beat] To finally be free of you. And left alone. [beat] Or?
+p25@0.57,0.66,0.41,0.32 | push | [menacing] Or I'll use the power under my control to put out the very fires of Hell itself. And all you'll rule over is ashes.
+
+p26@0.04,0.03,0.47,0.25 | push | [resigned] Very well. Your debt to me...
+p26@0.51,0.03,0.45,0.25 | cut | Is erased. Her contract goes up in flames.
+p26@0,0.29,1,0.18 | pan | [thoughtful] When she told Mephisto she just wanted to be free of him, she was telling the truth. To a point. She has no interest in controlling every soul on Earth.
+p26@0,0.49,1,0.51 | push | [tender] But there's one soul in Hell she's very interested in. And on a hilltop, under an open sky, Sorana finally holds her father again.
+
+# --- OUTRO ---
+p26@0,0.49,1,0.51 | pull | [thoughtful] And that's the end of Bring On the Bad Guys. Seven villains, and the real winner was the woman we met as Mephisto's servant. She outplayed the devil, and Doom just let her walk away, because a rival for Mephisto suits him fine. Now Sister Sorrow holds the Soul Forge, and every soul on Earth with it. Do you think she'll really leave it alone? Tell me in the comments. And if you liked this one, subscribe for more comic breakdowns.
